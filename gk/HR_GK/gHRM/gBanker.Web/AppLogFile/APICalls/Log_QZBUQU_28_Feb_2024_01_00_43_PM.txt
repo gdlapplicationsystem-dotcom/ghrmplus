@@ -1,0 +1,2 @@
+http://103.26.136.33:9191/api/v1/patient/patient-ids/card/789/430
+{"status":200,"collection":[{"pid":"087-20221161367","fullName":"Sabikunnahar(087-20221118789)","mobileNumber":"01931190623","id":61367},{"pid":"087-20230398763","fullName":"Rahima(087-20230328789)","mobileNumber":null,"id":98763}]}

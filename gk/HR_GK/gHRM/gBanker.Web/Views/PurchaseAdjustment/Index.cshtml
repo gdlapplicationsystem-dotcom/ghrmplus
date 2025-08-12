@@ -1,0 +1,39 @@
+﻿
+@{
+    ViewBag.Title = "Purchase Adjustment";
+    Layout = "~/Views/Shared/_AdminLteLayout.cshtml";
+
+    string ReceiveNo = null == ViewData["ReceiveNo"] ? "" : ViewData["ReceiveNo"].ToString();
+    string ReceiveDate = null == ViewData["ReceiveDate"] ? "" : ViewData["ReceiveDate"].ToString();
+    string ReceiveReference = null == ViewData["ReceiveReference"] ? "" : ViewData["ReceiveReference"].ToString();
+    string ReceiveReferenceNo = null == ViewData["ReceiveReferenceNo"] ? "" : ViewData["ReceiveReferenceNo"].ToString();
+    string ReceiveReferenceDate = null == ViewData["ReceiveReferenceDate"] ? "" : ViewData["ReceiveReferenceDate"].ToString();
+}
+
+@Html.ActionLink("Back to list", "Index", "Stock", null, new { @class = "btn btn-success btn-sm pull-right" })
+<br />
+<h2 class="page-title">Purchase Adjustment</h2>
+<br />
+
+<div>
+    <div style="font-size: 18px;">
+        <span>Receive Number: <b style="padding-left: 5px;">@ReceiveNo</b></span>
+        <span style="padding-left: 20px;">Receive Date: <b style="padding-left: 5px;">@ReceiveDate</b></span>
+        <span id="AdjustmentNoContainer" style="display: none;float: right;">Adjustment No: <b id="AdjustmentNo"></b></span>
+    </div>
+    <div id="adjustment-grid" style="margin-top: 15px;"></div>
+    <div class="pull-right" style="margin-top: 15px;">
+        <button type="button" id="btnSave" class="btn btn-success" onclick="Page.Save()">Save</button>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        var StockInId = @ViewBag.Id;
+        var SIDetailList = @Html.Raw(null == ViewBag.SIDetailList ? "[]" : ViewBag.SIDetailList);
+    </script>
+    @Scripts.Render("~/bundles/jqueryval")
+    @Scripts.Render("~/bundles/jqueryui")
+    @Scripts.Render("~/bundles/gbUtility")
+    @Scripts.Render("/Scripts/Inventory/purchase-adjustment.js?v=" + @gHRM.Core.Utilities.CommonHelper.DEV_VERSION())
+}

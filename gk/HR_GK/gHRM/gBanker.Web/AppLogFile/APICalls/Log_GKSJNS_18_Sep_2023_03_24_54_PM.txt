@@ -1,0 +1,2 @@
+http://158.178.224.106:9191/api/v1/health-center/api-id/262
+{"status":200,"object":{"id":534,"apiOfficeId":262,"name":"Savar (HC)","centerCode":"03","address":"Baltola, ashulia,nobinagor,savar.","officeLevel":4,"firstLevel":"1000","secondLevel":"01010","thirdLevel":"03","fourthLevel":"03","fifthLevel":null,"officeTypeId":5,"createdAt":null,"lastUpdatedAt":[2023,9,16,12,50,53,619000000],"active":true}}

@@ -1,0 +1,8 @@
+E:\Mahbub\HR_GK\gHRM\gBanker.Web\obj\Release\gHRM.Web.csproj.App.config
+E:\Mahbub\HR_GK\gHRM\gBanker.Web\obj\Release\gHRM.Web.csproj.AssemblyReference.cache
+E:\Mahbub\HR_GK\gHRM\gBanker.Web\obj\Release\gHRM.Web.Resource.resources
+E:\Mahbub\HR_GK\gHRM\gBanker.Web\obj\Release\gHRM.Web.Resource.bn.resources
+E:\Mahbub\HR_GK\gHRM\gBanker.Web\obj\Release\gHRM.Web.csproj.GenerateResource.cache
+E:\Mahbub\HR_GK\gHRM\gBanker.Web\obj\Release\RdlCompile.cache
+E:\Mahbub\HR_GK\gHRM\gBanker.Web\obj\Release\RdlCompile.compiled
+E:\Mahbub\HR_GK\gHRM\gBanker.Web\obj\Release\gHRM.Web.csproj.CoreCompileInputs.cache

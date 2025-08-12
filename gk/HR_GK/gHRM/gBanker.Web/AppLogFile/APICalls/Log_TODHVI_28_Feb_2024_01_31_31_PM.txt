@@ -1,0 +1,2 @@
+http://103.26.136.33:9191/api/v1/patient/patient-ids/card/078/430
+{"status":200,"collection":[{"pid":"087-20230177781","fullName":"Masuda(087-20230123078)","mobileNumber":"01924120180","id":77781},{"pid":"087-20220724327","fullName":"Jhuma(087-20230226078)","mobileNumber":null,"id":24327},{"pid":"087-20221051923","fullName":"Hasna(087-20221016078)","mobileNumber":null,"id":51923}]}

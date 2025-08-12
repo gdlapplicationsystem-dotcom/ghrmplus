@@ -1,0 +1,133 @@
+﻿@model List<gHRM.Web.ViewModels.Inventory.SupplierViewModel>
+@{
+    ViewBag.Title = "Supplier Profile";
+    Layout = "~/Views/Shared/_AdminLteLayout.cshtml";
+}
+<script src="~/Scripts/siteJs.js?v=@gHRM.Core.Utilities.CommonHelper.DEV_VERSION()"></script>
+<style>
+    @@import url('//netdna.bootstrapcdn.com/font-awesome/4.1.0/css/font-awesome.min.css');
+
+    .frmRow {
+        margin-bottom: 10px;
+    }
+
+    .accordion-toggle:after {
+        font-family: 'FontAwesome';
+        content: "\f078";
+        float: right;
+    }
+
+    .accordion-opened .accordion-toggle:after {
+        content: "\f054";
+    }
+
+
+    .k-grid-header, .k-grid-header .k-header {
+        /*      background-color: #00a65a;*/
+        color: red;
+        font-size: 13px;
+        font-weight: 600
+    }
+</style>
+@using (Html.BeginForm("test", "Apply", FormMethod.Post, new { enctype = "multipart/form-data", @class = "form-horizontal", id = "References" }))
+
+{
+    @Html.AntiForgeryToken()
+    <fieldset>
+        <div class="row">
+            <div class="col-lg-12">
+                <table style="width:100%">
+                    <thead style="background-color:gainsboro">
+                    <th style="font:300;font-size:medium; text-align:center" colspan="2"> Supplier Profile</th>
+
+                    </thead>
+
+                    <tr>
+                        <td style="font: 70; font-size: small; font-weight: bold; padding: 5px 0px 5px 0px ">
+                            Name: @Model.First().SupplierName
+                        </td>
+
+                        <td style="font: 70; font-size: small; padding: 5px 0px 5px 0px">Code: @Model.First().SupplierCode</td>
+                    </tr>
+                    <tr>
+                        <td style="font: 70; font-size: small; font-weight: bold; padding: 5px 0px 5px 0px ">Mobile No: @Model.First().MobileNo</td>
+
+                        <td style="font: 70; font-size: small; padding: 5px 0px 5px 0px"> Due: @Model.First().Balance</td>
+                    </tr>
+                    <tr>
+                        <td style="font: 70; font-size: small; padding: 5px 0px 5px 0px" colspan="2">Address: @Model.First().Address</td>
+                    </tr>
+
+                </table>
+
+            </div>
+
+        </div>
+
+    </fieldset>
+    <div>
+        &nbsp;
+        &nbsp;
+    </div>
+    <fieldset>
+        <div class="row">
+            <div class="col-lg-12" style="height:200px;overflow:auto;">
+                <table style="width:100%" border="1">
+                    <thead>
+                    <tr style="background-color:gainsboro">
+                        <th style="font:300;font-size:medium; text-align:center" colspan="4">Transaction Details</th>
+                    </tr>
+                    <tr>
+                        <th style="text-align:center;font: 70; font-size: small; font-weight: bold;">Date</th>
+                        <th style="text-align:center;font: 70; font-size: small; font-weight: bold;">Reference No</th>
+                        <th style="text-align:center;font: 70; font-size: small; font-weight: bold;">Due</th>
+                        <th style="text-align:center;font: 70; font-size: small; font-weight: bold;">Payment</th>
+                    </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var l in Model)
+                        {
+                            if (l.TransactionDate != null)
+                            {
+                                <tr>
+                                    <td style="text-align:center">@((l.TransactionDate??DateTime.Now).ToString("dd MMM yyyy")) </td>
+                                    <td style="text-align:center">@l.ReferenceNo</td>
+                                    <td style="text-align:center">@l.Debit</td>
+                                    <td style="text-align:center">@l.Credit</td>
+                                </tr>
+                            }
+                        }
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td style="font: 70; font-size: small; text-align: center; background-color: gainsboro; padding: 5px 0px 5px 0px" colspan="2">Due:</td>
+                            <td style="font: 70; font-size: small; text-align:center; padding: 5px 0px 5px 0px">@Model.Sum(x => x.Debit) </td>
+                            <td style="font: 70; font-size: small; text-align:center; padding: 5px 0px 5px 0px">@Model.Sum(x => x.Credit) </td>
+                        </tr>
+                    </tfoot>
+                </table>
+
+            </div>
+            @*<div class="col-lg-12">
+                <table style="width:98.288%" border="1">
+
+                    <tr style="text-align:center">
+
+                        <td style="font: 70; font-size: small; width:53.8%; background-color:gainsboro; padding: 5px 0px 5px 0px "></td>
+                        <td style="font: 70; font-size: small; width:42%; text-align:center; padding: 5px 0px 5px 0px">100</td>
+
+                    </tr>
+
+                </table>
+            </div>*@
+        </div>
+
+    </fieldset>
+}
+<input type="hidden" id="hdnID" />
+
+@section Scripts {
+    <script src="~/Assets/js/app/CommonMethod.js?v=@gHRM.Core.Utilities.CommonHelper.DEV_VERSION()"></script>
+    @Scripts.Render("~/bundles/jqueryui")
+    @Scripts.Render("~/bundles/jtable")
+}

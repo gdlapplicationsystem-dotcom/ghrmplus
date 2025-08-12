@@ -1,0 +1,267 @@
+﻿@model gHRM.Web.ViewModels.Inventory.StockOutsViewModel_transfer
+@{
+    ViewBag.Title = "Sale";
+    Layout = "~/Views/Shared/_AdminLteLayout.cshtml";
+}
+<style type="text/css">
+    .modal-backdrop {
+        z-index: 900;
+    }
+
+    .vertical-alignment-helper {
+        display: table;
+        height: 100%;
+        width: 100%;
+        pointer-events: none; /* This makes sure that we can still click outside of the modal to close it */
+    }
+
+    .vertical-align-center {
+        /* To center vertically */
+        display: table-cell;
+        vertical-align: middle;
+        pointer-events: none;
+    }
+
+    .modal-content {
+        /* Bootstrap sets the size of the modal in the modal-dialog class, we need to inherit it */
+        width: inherit;
+        max-width: inherit; /* For Bootstrap 4 - to avoid the modal window stretching full width */
+        height: inherit;
+        /* To center horizontally */
+        margin: 0 auto;
+        pointer-events: all;
+    }
+        /*.tableFixHead {
+            overflow: auto;
+            height: 200px;
+        }
+
+            .tableFixHead thead th, .tableFixHead tbody td, #tblTrxDetails thead th {
+                font-size: 11px !important;
+            }
+
+            .tableFixHead thead th {
+                position: sticky;
+                top: 0;
+                z-index: 1;
+            }
+    */
+        /* Just common table stuff. Really. */
+        #tblGrid {
+            border-collapse: collapse;
+            width: 100%;
+        }
+
+        th, td {
+            padding: -8px 0px;
+        }
+
+        th {
+            background: #edf4ff;
+        }
+
+        textarea {
+            resize: none;
+        }
+
+    #CustomerName,
+    #PIdSearch {
+        height: 25px;
+    }
+
+    .stockout-auto-code {
+        display: inline-block;
+        width: 40px;
+    }
+</style>
+@Html.ActionLink("Back to list", "StockOutDetail_transfer", "Stock", null, new { @class = "btn btn-success btn-sm pull-right" })
+<h2 class="page-title">Stock Transfer</h2>
+<br />
+@using (Html.BeginForm("StockOut_transfer", "Stock", FormMethod.Post, new { enctype = "multipart/form-data", @class = "form-horizontal global-submit-form" }))
+{
+    @Html.AntiForgeryToken()
+    <div class="container-fluid" style="padding: 0;">
+        <div class="row">
+            <div class="col-sm-3">
+                <div class="form-group">
+                    @Html.LabelFor(model => model.Store_Out_Date, new { @class = "control-label col-md-4 required" })
+                    <div class="col-md-8">
+                        @Html.TextBoxFor(model => model.Store_Out_Date, new { @class = "form-control" })
+                        @Html.ValidationMessageFor(model => model.Invoice_Number, "", new { @class = "text-danger", @autocomplete = "off" })
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-4">
+                <div class="form-group">
+                    @Html.LabelFor(model => model.Invoice_Number, new { @class = "control-label col-md-4" })
+                    <div class="col-md-8">
+                        @Html.TextBoxFor(model => model.Invoice_Number, new { @class = "form-control", @autocomplete = "off", @disabled = "disabled" })
+                        @Html.ValidationMessageFor(model => model.Invoice_Number, "", new { @class = "text-danger" })
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-5">
+                <div class="form-group">
+                    <div class="col-md-3">
+                        <label><input name="CusType" type="radio" value="customer" checked /> Health Center </label>                       
+                    </div>
+                    <div class="col-md-9" style="text-align: right;">
+                        @Html.DropDownListFor(model => model.Customer_Id, Model.CustomerLst, new { @class = "form-control" })
+        @Html.ValidationMessageFor(model => model.Entry_Type, "", new { @class = "text-danger" })
+                        @Html.HiddenFor(model => model.Customer_Id)
+                      
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="row">
+            <div class="col-md-12 col-sm-12">
+                <div class="col-md-10 col-sm-10">
+                    <table class="table table-striped responsive-utilities jambo_table bulk_action" id="tblGrid">
+                        <thead>
+                            <tr class="headings">
+                                <th class="column-title">Sl.</th>
+                                <th class="column-title" style="text-align: center;">Item Description</th>
+                                <th class="column-title" style="display: none; text-align: center;">Item Description</th>
+                                <th class="column-title" style="width: 70px; text-align: center;">Available Qty</th>
+                                <th class="column-title" style="text-align:center;">Qty</th>
+                                <th class="column-title" style="text-align: center;">Discount (%)</th>
+                                <th class="column-title" style="text-align: center;">Total</th>
+                                <th class="column-title"><a href='javascript:;' id='btnAddRow'><i class='fa fa-plus fa-2x'></i></a></th>
+                            </tr>
+                        </thead>
+                        <tbody id="tbody"></tbody>
+                    </table>
+                </div>
+                <div class="col-md-2 col-sm-2" style="padding-right: 0;">
+                    <div class="row">
+                        <div class="col-md-12 col-sm-12">
+                            <div class="form-group">
+                                @Html.LabelFor(model => model.Sub_Total, new { @class = "control-label col-md-5" })
+                                <div class="col-md-7">
+                                    @Html.TextBoxFor(model => model.Sub_Total, new { @class = "form-control", @onkeypress = "return validDecimalNumber(this,event);", @readonly = "readonly" })
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-md-12 col-sm-12">
+                            <div class="form-group">
+                                @Html.LabelFor(model => model.Subtotal_Discount, new { @class = "control-label col-md-5", @autocomplete = "off" })
+                                <div class="col-md-7">
+                                    @Html.TextBoxFor(model => model.Subtotal_Discount, new { @class = "form-control", @onkeypress = "return validDecimalNumber(this,event);" ,@readonly="readonly" })
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    @*<div class="row">
+                            <div class="col-md-12 col-sm-12">
+                                <div class="form-group">
+                                    @Html.LabelFor(model => model.Less_Amount, new { @class = "control-label col-md-5" })
+                                    <div class="col-md-7">
+                                        @Html.TextBoxFor(model => model.Less_Amount, new { @class = "form-control", @onkeypress = "return validDecimalNumber(this,event);", @autocomplete = "off" })
+                                    </div>
+                                </div>
+                            </div>
+                        </div>*@
+                    <div class="row">
+                        <div class="col-md-12 col-sm-12">
+                            <div class="form-group">
+                                <label class="control-label col-md-5">Net Amount</label>
+                                <div class="col-md-7">
+                                    @Html.TextBoxFor(model => model.Payable_Amount, new { @class = "form-control", @onkeypress = "return validDecimalNumber(this,event);", @readonly = "readonly" })
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    @*<div class="row">
+                            <div class="col-md-12 col-sm-12">
+                                <div class="form-group">
+                                    @Html.LabelFor(model => model.Adjustment_Amount, new { @class = "control-label col-md-5" })
+                                    <div class="col-md-7">
+                                        @Html.TextBoxFor(model => model.Adjustment_Amount, new { @class = "form-control", @onkeypress = "return validDecimalNumber(this,event);", @autocomplete = "off" })
+                                    </div>
+                                </div>
+                            </div>
+                        </div>*@
+                    <div class="row">
+                        <div class="col-md-12 col-sm-12">
+                            <div class="form-group">
+                                @Html.LabelFor(model => model.Paid_Amount, new { @class = "control-label col-md-5" })
+                                <div class="col-md-7">
+                                    @Html.TextBoxFor(model => model.Paid_Amount, new { @class = "form-control", @onkeypress = "return validDecimalNumber(this,event);", @autocomplete = "off", @readonly = "readonly" })
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-md-12 col-sm-12">
+                            <div class="form-group">
+                                @Html.LabelFor(model => model.Dues_Amount, new { @class = "control-label col-md-5" })
+                                <div class="col-md-7">
+                                    @Html.TextBoxFor(model => model.Dues_Amount, new { @class = "form-control", @onkeypress = "return validDecimalNumber(this,event);", @readonly = "readonly" })
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-md-12 col-sm-12">
+                            <div class="form-group">
+                                @Html.LabelFor(model => model.Return_Amount, new { @class = "control-label col-md-5" })
+                                <div class="col-md-7">
+                                    @Html.TextBoxFor(model => model.Return_Amount, new { @class = "form-control", @onkeypress = "return validDecimalNumber(this,event);", @readonly = "readonly" })
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="pull-right">
+            <button type="button" id="btnClear" class="btn btn-warning">Clear</button>&nbsp;&nbsp;
+            <button type="button" id="btnSale" class="btn btn-success">Transfer</button>&nbsp;&nbsp;
+            <button type="button" id="btnSaleAndPrint" class="btn btn-info">Transfer & Print</button>
+        </div>
+    </div>
+
+    <div class="modal" id="LotSaleModal" role="dialog" aria-hidden="true">
+        <div class="vertical-alignment-helper">
+            <div class="modal-dialog vertical-align-center" role="document">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title">
+                            <span id="LotSaleModalTitle"></span>
+                            <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                                <span aria-hidden="true">&times;</span>
+                            </button>
+                        </h5>
+                    </div>
+                    <div class="modal-body" style="padding: 0;">
+                        <div id="LotSaleGrid"></div>
+                    </div>
+                    <div class="modal-footer" style="padding-top: 0; padding-right: 25px;">
+                        <table style="width: 100%;">
+                            <tfoot>
+                                <tr>
+                                    <td style="padding: 2px 0;"><b>Total:</b></td>
+                                    <td><b><span id="LotSaleModalTotal"></span></b></td>
+                                </tr>
+                            </tfoot>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+}
+@section Scripts {
+    <script>
+        var ItemList = @Html.Raw(ViewBag.ItemList);
+    </script>
+    @Scripts.Render("~/bundles/jqueryui")
+    @Scripts.Render("~/bundles/jtable")
+    <script src="~/Assets/js/app/CommonMethod.js?v=@gHRM.Core.Utilities.CommonHelper.DEV_VERSION()"></script>
+    @Scripts.Render("/Scripts/Inventory/stock-out-transfer.js?v=" + @gHRM.Core.Utilities.CommonHelper.DEV_VERSION())@System.DateTime.Now
+}
+

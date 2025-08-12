@@ -1,0 +1,2 @@
+http://103.26.136.33:9191/api/v1/health-center/api-id/66
+{"status":200,"object":{"id":370,"apiOfficeId":66,"name":"Shikaripara Health Center (HC)","centerCode":"176","address":"N/A","officeLevel":4,"firstLevel":"1000","secondLevel":"01010","thirdLevel":"03","fourthLevel":"176","fifthLevel":null,"officeTypeId":6,"createdAt":null,"lastUpdatedAt":[2023,9,21,15,55,19,698000000],"active":true}}

@@ -1,0 +1,1550 @@
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\AutoMapper.Net4.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\gHRM.Web.dll.config
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\gHRM.Web.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\gHRM.Web.pdb
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\bn\gHRM.Web.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\AdminLte.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\Autofac.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\Autofac.Integration.Mvc.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\Autofac.Integration.WebApi.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\AutoMapper.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\BasicDataAccess.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\CrystalDecisions.CrystalReports.Engine.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\CrystalDecisions.ReportSource.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\CrystalDecisions.Shared.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\DotNetOpenAuth.AspNet.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\DotNetOpenAuth.Core.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\DotNetOpenAuth.OAuth.Consumer.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\DotNetOpenAuth.OAuth.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\DotNetOpenAuth.OpenId.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\DotNetOpenAuth.OpenId.RelyingParty.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\Elmah.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\EntityFramework.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\EntityFramework.SqlServer.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\EPPlus.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\gHRM.Core.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\gHRM.Data.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\gHRM.Service.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\Google.Apis.Auth.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\Google.Apis.Auth.PlatformServices.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\Google.Apis.Core.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\Google.Apis.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\Google.Apis.Gmail.v1.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\Google.Apis.PlatformServices.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\Itenso.TimePeriod.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\Kendo.DynamicLinq.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\Kendo.Mvc.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\log4net.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\Microsoft.AspNet.Identity.Core.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\Microsoft.AspNet.Identity.EntityFramework.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\Microsoft.AspNet.Identity.Owin.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\Microsoft.Data.Edm.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\Microsoft.Data.OData.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\Microsoft.Owin.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\Microsoft.Owin.Host.SystemWeb.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\Microsoft.Owin.Security.Cookies.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\Microsoft.Owin.Security.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\Microsoft.Owin.Security.Google.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\Microsoft.Owin.Security.OAuth.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\Microsoft.ReportViewer.Design.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\Microsoft.ReportViewer.WebDesign.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\Microsoft.ReportViewer.WebForms.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\Microsoft.ReportViewer.WinForms.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\Microsoft.SqlServer.Types.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\Microsoft.Web.Infrastructure.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\Microsoft.Web.WebPages.OAuth.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\MigraDoc.DocumentObjectModel.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\MigraDoc.Rendering.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\MigraDoc.RtfRendering.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\Newtonsoft.Json.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\Owin.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\PdfSharp.Charting.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\PdfSharp.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\RDLCReportRunner.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\System.Net.Http.Extensions.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\System.Net.Http.Formatting.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\System.Net.Http.Primitives.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\System.Spatial.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\System.Web.Cors.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\System.Web.Helpers.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\System.Web.Http.Cors.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\System.Web.Http.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\System.Web.Http.OData.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\System.Web.Http.WebHost.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\System.Web.Mvc.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\System.Web.Optimization.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\System.Web.Razor.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\System.Web.WebPages.Deployment.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\System.Web.WebPages.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\System.Web.WebPages.Razor.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\Utility.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\WebActivatorEx.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\WebGrease.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\WebMatrix.Data.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\WebMatrix.WebData.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\zxing.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\zxing.presentation.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\CrystalDecisions.ReportAppServer.DataDefModel.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\CrystalDecisions.ReportAppServer.ClientDoc.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\CrystalDecisions.ReportAppServer.Controllers.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\CrystalDecisions.ReportAppServer.CommLayer.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\CrystalDecisions.ReportAppServer.Prompting.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\Org.Mentalis.Security.Cryptography.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\EnvDTE.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\Microsoft.VisualStudio.Shell.Interop.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\Microsoft.VisualStudio.Shell.Interop.8.0.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\Microsoft.ReportViewer.Common.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\CrystalDecisions.ReportAppServer.CommonControls.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\Mono.Math.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\stdole.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\Microsoft.VisualStudio.OLE.Interop.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\Microsoft.VisualStudio.TextManager.Interop.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\Microsoft.VisualStudio.TextManager.Interop.8.0.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\Microsoft.ReportViewer.ProcessingObjectModel.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\Microsoft.ReportViewer.DataVisualization.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\Microsoft.MSXML.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\BasicDataAccess.pdb
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\BasicDataAccess.dll.config
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\gHRM.Data.pdb
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\gHRM.Data.dll.config
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\Utility.pdb
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\Utility.dll.config
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\gHRM.Core.pdb
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\gHRM.Core.dll.config
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\gHRM.Service.pdb
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\gHRM.Service.dll.config
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\AdminLte.pdb
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\AdminLte.xml
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\Autofac.xml
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\Autofac.Integration.Mvc.xml
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\Autofac.Integration.WebApi.xml
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\AutoMapper.pdb
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\AutoMapper.xml
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\AutoMapper.Net4.pdb
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\DotNetOpenAuth.AspNet.xml
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\DotNetOpenAuth.Core.xml
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\DotNetOpenAuth.OAuth.xml
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\DotNetOpenAuth.OAuth.Consumer.xml
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\DotNetOpenAuth.OpenId.xml
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\DotNetOpenAuth.OpenId.RelyingParty.xml
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\EntityFramework.xml
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\EntityFramework.SqlServer.xml
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\EPPlus.xml
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\Google.Apis.pdb
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\Google.Apis.xml
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\Google.Apis.Auth.pdb
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\Google.Apis.Auth.xml
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\Google.Apis.Core.pdb
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\Google.Apis.Core.xml
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\Google.Apis.Gmail.v1.pdb
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\Google.Apis.Gmail.v1.xml
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\log4net.xml
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\Microsoft.AspNet.Identity.Core.xml
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\Microsoft.AspNet.Identity.EntityFramework.xml
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\Microsoft.AspNet.Identity.Owin.xml
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\Microsoft.Data.Edm.xml
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\Microsoft.Data.OData.xml
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\Microsoft.Owin.xml
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\Microsoft.Owin.Host.SystemWeb.xml
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\Microsoft.Owin.Security.xml
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\Microsoft.Owin.Security.Cookies.xml
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\Microsoft.Owin.Security.Google.xml
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\Microsoft.Owin.Security.OAuth.xml
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\Microsoft.Web.WebPages.OAuth.xml
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\MigraDoc.DocumentObjectModel.xml
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\MigraDoc.Rendering.xml
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\MigraDoc.RtfRendering.xml
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\Newtonsoft.Json.xml
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\PdfSharp.xml
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\PdfSharp.Charting.xml
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\System.Net.Http.Extensions.xml
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\System.Net.Http.Formatting.xml
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\System.Net.Http.Primitives.xml
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\System.Spatial.xml
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\System.Web.Helpers.xml
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\System.Web.Http.xml
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\System.Web.Http.Cors.xml
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\System.Web.Http.OData.xml
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\System.Web.Http.WebHost.xml
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\System.Web.Mvc.xml
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\System.Web.Optimization.xml
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\System.Web.Razor.xml
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\System.Web.WebPages.xml
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\System.Web.WebPages.Deployment.xml
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\System.Web.WebPages.Razor.xml
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\WebMatrix.Data.xml
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\WebMatrix.WebData.xml
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\zxing.xml
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\zxing.presentation.xml
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\Org.Mentalis.Security.Cryptography.xml
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\Mono.Math.xml
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\de\Itenso.TimePeriod.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\de\Microsoft.Data.Edm.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\es\Microsoft.Data.Edm.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\fr\Microsoft.Data.Edm.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\it\Microsoft.Data.Edm.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\ja\Microsoft.Data.Edm.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\ko\Microsoft.Data.Edm.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\ru\Microsoft.Data.Edm.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\zh-Hans\Microsoft.Data.Edm.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\zh-Hant\Microsoft.Data.Edm.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\de\Microsoft.Data.OData.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\es\Microsoft.Data.OData.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\fr\Microsoft.Data.OData.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\it\Microsoft.Data.OData.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\ja\Microsoft.Data.OData.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\ko\Microsoft.Data.OData.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\ru\Microsoft.Data.OData.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\zh-Hans\Microsoft.Data.OData.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\zh-Hant\Microsoft.Data.OData.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\de\Microsoft.ReportViewer.Design.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\es\Microsoft.ReportViewer.Design.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\fr\Microsoft.ReportViewer.Design.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\it\Microsoft.ReportViewer.Design.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\ja\Microsoft.ReportViewer.Design.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\ko\Microsoft.ReportViewer.Design.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\pt\Microsoft.ReportViewer.Design.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\ru\Microsoft.ReportViewer.Design.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\zh-HANS\Microsoft.ReportViewer.Design.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\zh-HANT\Microsoft.ReportViewer.Design.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\de\Microsoft.ReportViewer.WebDesign.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\es\Microsoft.ReportViewer.WebDesign.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\fr\Microsoft.ReportViewer.WebDesign.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\it\Microsoft.ReportViewer.WebDesign.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\ja\Microsoft.ReportViewer.WebDesign.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\ko\Microsoft.ReportViewer.WebDesign.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\pt\Microsoft.ReportViewer.WebDesign.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\ru\Microsoft.ReportViewer.WebDesign.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\zh-CHS\Microsoft.ReportViewer.WebDesign.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\zh-CHT\Microsoft.ReportViewer.WebDesign.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\zh-HANS\Microsoft.ReportViewer.WebDesign.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\zh-HANT\Microsoft.ReportViewer.WebDesign.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\de\Microsoft.ReportViewer.WebForms.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\es\Microsoft.ReportViewer.WebForms.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\fr\Microsoft.ReportViewer.WebForms.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\it\Microsoft.ReportViewer.WebForms.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\ja\Microsoft.ReportViewer.WebForms.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\ko\Microsoft.ReportViewer.WebForms.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\pt\Microsoft.ReportViewer.WebForms.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\ru\Microsoft.ReportViewer.WebForms.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\zh-CHS\Microsoft.ReportViewer.WebForms.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\zh-CHT\Microsoft.ReportViewer.WebForms.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\zh-HANS\Microsoft.ReportViewer.WebForms.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\zh-HANT\Microsoft.ReportViewer.WebForms.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\de\Microsoft.ReportViewer.WinForms.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\es\Microsoft.ReportViewer.WinForms.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\fr\Microsoft.ReportViewer.WinForms.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\it\Microsoft.ReportViewer.WinForms.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\ja\Microsoft.ReportViewer.WinForms.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\ko\Microsoft.ReportViewer.WinForms.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\pt\Microsoft.ReportViewer.WinForms.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\ru\Microsoft.ReportViewer.WinForms.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\zh-HANS\Microsoft.ReportViewer.WinForms.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\zh-HANT\Microsoft.ReportViewer.WinForms.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\de\MigraDoc.DocumentObjectModel.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\de\MigraDoc.Rendering.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\de\MigraDoc.RtfRendering.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\de\PdfSharp.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\de\PdfSharp.Charting.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\de\System.Spatial.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\es\System.Spatial.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\fr\System.Spatial.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\it\System.Spatial.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\ja\System.Spatial.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\ko\System.Spatial.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\ru\System.Spatial.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\zh-Hans\System.Spatial.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\zh-Hant\System.Spatial.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\de\Microsoft.ReportViewer.Common.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\es\Microsoft.ReportViewer.Common.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\fr\Microsoft.ReportViewer.Common.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\it\Microsoft.ReportViewer.Common.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\ja\Microsoft.ReportViewer.Common.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\ko\Microsoft.ReportViewer.Common.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\pt\Microsoft.ReportViewer.Common.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\ru\Microsoft.ReportViewer.Common.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\zh-HANS\Microsoft.ReportViewer.Common.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\zh-HANT\Microsoft.ReportViewer.Common.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\zh-HANS\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\bin\zh-HANT\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\obj\Debug\gHRM.Web.csproj.App.config
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\obj\Debug\gHRM.Web.csproj.AssemblyReference.cache
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\obj\Debug\gHRM.Web.Resource.resources
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\obj\Debug\gHRM.Web.Resource.bn.resources
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\obj\Debug\gHRM.Web.csproj.GenerateResource.cache
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\obj\Debug\RdlCompile.cache
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\obj\Debug\RdlCompile.compiled
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\obj\Debug\gHRM.Web.csproj.CoreCompileInputs.cache
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\obj\Debug\bn\gHRM.Web.resources.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\obj\Debug\gHRM.Web.csproj.CopyComplete
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\obj\Debug\gHRM.Web.dll
+E:\Anik\Apps\gHRMPlus\gHRM\gBanker.Web\obj\Debug\gHRM.Web.pdb
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\AutoMapper.Net4.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\gHRM.Web.dll.config
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\gHRM.Web.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\gHRM.Web.pdb
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\bn\gHRM.Web.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\AdminLte.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Autofac.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Autofac.Integration.Mvc.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Autofac.Integration.WebApi.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\AutoMapper.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\BasicDataAccess.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\CrystalDecisions.CrystalReports.Engine.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\CrystalDecisions.ReportSource.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\CrystalDecisions.Shared.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\DotNetOpenAuth.AspNet.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\DotNetOpenAuth.Core.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\DotNetOpenAuth.OAuth.Consumer.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\DotNetOpenAuth.OAuth.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\DotNetOpenAuth.OpenId.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\DotNetOpenAuth.OpenId.RelyingParty.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Elmah.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\EntityFramework.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\EntityFramework.SqlServer.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\EPPlus.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\gHRM.Core.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\gHRM.Data.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\gHRM.Service.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Google.Apis.Auth.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Google.Apis.Auth.PlatformServices.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Google.Apis.Core.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Google.Apis.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Google.Apis.Gmail.v1.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Google.Apis.PlatformServices.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Itenso.TimePeriod.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Kendo.DynamicLinq.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Kendo.Mvc.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\log4net.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Microsoft.AspNet.Identity.Core.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Microsoft.AspNet.Identity.EntityFramework.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Microsoft.AspNet.Identity.Owin.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Microsoft.Data.Edm.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Microsoft.Data.OData.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Microsoft.Owin.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Microsoft.Owin.Host.SystemWeb.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Microsoft.Owin.Security.Cookies.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Microsoft.Owin.Security.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Microsoft.Owin.Security.Google.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Microsoft.Owin.Security.OAuth.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Microsoft.ReportViewer.Design.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Microsoft.ReportViewer.WebDesign.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Microsoft.ReportViewer.WebForms.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Microsoft.ReportViewer.WinForms.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Microsoft.SqlServer.Types.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Microsoft.Web.Infrastructure.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Microsoft.Web.WebPages.OAuth.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\MigraDoc.DocumentObjectModel.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\MigraDoc.Rendering.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\MigraDoc.RtfRendering.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Newtonsoft.Json.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Owin.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\PdfSharp.Charting.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\PdfSharp.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\RDLCReportRunner.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\System.Net.Http.Extensions.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\System.Net.Http.Formatting.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\System.Net.Http.Primitives.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\System.Spatial.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\System.Web.Cors.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\System.Web.Helpers.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\System.Web.Http.Cors.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\System.Web.Http.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\System.Web.Http.OData.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\System.Web.Http.WebHost.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\System.Web.Mvc.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\System.Web.Optimization.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\System.Web.Razor.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\System.Web.WebPages.Deployment.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\System.Web.WebPages.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\System.Web.WebPages.Razor.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Utility.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\WebActivatorEx.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\WebGrease.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\WebMatrix.Data.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\WebMatrix.WebData.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\zxing.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\zxing.presentation.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\CrystalDecisions.ReportAppServer.DataDefModel.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\CrystalDecisions.ReportAppServer.ClientDoc.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\CrystalDecisions.ReportAppServer.Controllers.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\CrystalDecisions.ReportAppServer.CommLayer.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\CrystalDecisions.ReportAppServer.Prompting.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Org.Mentalis.Security.Cryptography.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\EnvDTE.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Microsoft.VisualStudio.Shell.Interop.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Microsoft.VisualStudio.Shell.Interop.8.0.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Microsoft.ReportViewer.Common.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\CrystalDecisions.ReportAppServer.CommonControls.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Mono.Math.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\stdole.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Microsoft.VisualStudio.OLE.Interop.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Microsoft.VisualStudio.TextManager.Interop.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Microsoft.VisualStudio.TextManager.Interop.8.0.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Microsoft.ReportViewer.ProcessingObjectModel.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Microsoft.ReportViewer.DataVisualization.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Microsoft.MSXML.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\BasicDataAccess.pdb
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\BasicDataAccess.dll.config
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\gHRM.Data.pdb
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\gHRM.Data.dll.config
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Utility.pdb
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Utility.dll.config
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\gHRM.Core.pdb
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\gHRM.Core.dll.config
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\gHRM.Service.pdb
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\gHRM.Service.dll.config
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\AdminLte.pdb
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\AdminLte.xml
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Autofac.xml
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Autofac.Integration.Mvc.xml
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Autofac.Integration.WebApi.xml
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\AutoMapper.pdb
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\AutoMapper.xml
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\AutoMapper.Net4.pdb
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\DotNetOpenAuth.AspNet.xml
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\DotNetOpenAuth.Core.xml
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\DotNetOpenAuth.OAuth.xml
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\DotNetOpenAuth.OAuth.Consumer.xml
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\DotNetOpenAuth.OpenId.xml
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\DotNetOpenAuth.OpenId.RelyingParty.xml
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\EntityFramework.xml
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\EntityFramework.SqlServer.xml
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\EPPlus.xml
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Google.Apis.pdb
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Google.Apis.xml
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Google.Apis.Auth.pdb
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Google.Apis.Auth.xml
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Google.Apis.Core.pdb
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Google.Apis.Core.xml
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Google.Apis.Gmail.v1.pdb
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Google.Apis.Gmail.v1.xml
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\log4net.xml
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Microsoft.AspNet.Identity.Core.xml
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Microsoft.AspNet.Identity.EntityFramework.xml
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Microsoft.AspNet.Identity.Owin.xml
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Microsoft.Data.Edm.xml
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Microsoft.Data.OData.xml
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Microsoft.Owin.xml
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Microsoft.Owin.Host.SystemWeb.xml
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Microsoft.Owin.Security.xml
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Microsoft.Owin.Security.Cookies.xml
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Microsoft.Owin.Security.Google.xml
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Microsoft.Owin.Security.OAuth.xml
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Microsoft.Web.WebPages.OAuth.xml
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\MigraDoc.DocumentObjectModel.xml
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\MigraDoc.Rendering.xml
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\MigraDoc.RtfRendering.xml
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Newtonsoft.Json.xml
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\PdfSharp.xml
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\PdfSharp.Charting.xml
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\System.Net.Http.Extensions.xml
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\System.Net.Http.Formatting.xml
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\System.Net.Http.Primitives.xml
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\System.Spatial.xml
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\System.Web.Helpers.xml
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\System.Web.Http.xml
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\System.Web.Http.Cors.xml
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\System.Web.Http.OData.xml
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\System.Web.Http.WebHost.xml
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\System.Web.Mvc.xml
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\System.Web.Optimization.xml
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\System.Web.Razor.xml
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\System.Web.WebPages.xml
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\System.Web.WebPages.Deployment.xml
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\System.Web.WebPages.Razor.xml
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\WebMatrix.Data.xml
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\WebMatrix.WebData.xml
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\zxing.xml
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\zxing.presentation.xml
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Org.Mentalis.Security.Cryptography.xml
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Mono.Math.xml
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\de\Itenso.TimePeriod.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\de\Microsoft.Data.Edm.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\es\Microsoft.Data.Edm.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\fr\Microsoft.Data.Edm.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\it\Microsoft.Data.Edm.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\ja\Microsoft.Data.Edm.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\ko\Microsoft.Data.Edm.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\ru\Microsoft.Data.Edm.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\zh-Hans\Microsoft.Data.Edm.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\zh-Hant\Microsoft.Data.Edm.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\de\Microsoft.Data.OData.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\es\Microsoft.Data.OData.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\fr\Microsoft.Data.OData.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\it\Microsoft.Data.OData.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\ja\Microsoft.Data.OData.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\ko\Microsoft.Data.OData.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\ru\Microsoft.Data.OData.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\zh-Hans\Microsoft.Data.OData.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\zh-Hant\Microsoft.Data.OData.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\de\Microsoft.ReportViewer.Design.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\es\Microsoft.ReportViewer.Design.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\fr\Microsoft.ReportViewer.Design.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\it\Microsoft.ReportViewer.Design.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\ja\Microsoft.ReportViewer.Design.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\ko\Microsoft.ReportViewer.Design.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\pt\Microsoft.ReportViewer.Design.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\ru\Microsoft.ReportViewer.Design.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\zh-HANS\Microsoft.ReportViewer.Design.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\zh-HANT\Microsoft.ReportViewer.Design.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\de\Microsoft.ReportViewer.WebDesign.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\es\Microsoft.ReportViewer.WebDesign.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\fr\Microsoft.ReportViewer.WebDesign.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\it\Microsoft.ReportViewer.WebDesign.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\ja\Microsoft.ReportViewer.WebDesign.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\ko\Microsoft.ReportViewer.WebDesign.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\pt\Microsoft.ReportViewer.WebDesign.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\ru\Microsoft.ReportViewer.WebDesign.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\zh-CHS\Microsoft.ReportViewer.WebDesign.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\zh-CHT\Microsoft.ReportViewer.WebDesign.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\zh-HANS\Microsoft.ReportViewer.WebDesign.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\zh-HANT\Microsoft.ReportViewer.WebDesign.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\de\Microsoft.ReportViewer.WebForms.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\es\Microsoft.ReportViewer.WebForms.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\fr\Microsoft.ReportViewer.WebForms.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\it\Microsoft.ReportViewer.WebForms.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\ja\Microsoft.ReportViewer.WebForms.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\ko\Microsoft.ReportViewer.WebForms.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\pt\Microsoft.ReportViewer.WebForms.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\ru\Microsoft.ReportViewer.WebForms.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\zh-CHS\Microsoft.ReportViewer.WebForms.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\zh-CHT\Microsoft.ReportViewer.WebForms.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\zh-HANS\Microsoft.ReportViewer.WebForms.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\zh-HANT\Microsoft.ReportViewer.WebForms.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\de\Microsoft.ReportViewer.WinForms.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\es\Microsoft.ReportViewer.WinForms.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\fr\Microsoft.ReportViewer.WinForms.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\it\Microsoft.ReportViewer.WinForms.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\ja\Microsoft.ReportViewer.WinForms.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\ko\Microsoft.ReportViewer.WinForms.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\pt\Microsoft.ReportViewer.WinForms.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\ru\Microsoft.ReportViewer.WinForms.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\zh-HANS\Microsoft.ReportViewer.WinForms.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\zh-HANT\Microsoft.ReportViewer.WinForms.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\de\MigraDoc.DocumentObjectModel.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\de\MigraDoc.Rendering.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\de\MigraDoc.RtfRendering.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\de\PdfSharp.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\de\PdfSharp.Charting.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\de\System.Spatial.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\es\System.Spatial.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\fr\System.Spatial.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\it\System.Spatial.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\ja\System.Spatial.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\ko\System.Spatial.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\ru\System.Spatial.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\zh-Hans\System.Spatial.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\zh-Hant\System.Spatial.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\de\Microsoft.ReportViewer.Common.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\es\Microsoft.ReportViewer.Common.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\fr\Microsoft.ReportViewer.Common.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\it\Microsoft.ReportViewer.Common.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\ja\Microsoft.ReportViewer.Common.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\ko\Microsoft.ReportViewer.Common.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\pt\Microsoft.ReportViewer.Common.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\ru\Microsoft.ReportViewer.Common.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\zh-HANS\Microsoft.ReportViewer.Common.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\zh-HANT\Microsoft.ReportViewer.Common.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\zh-HANS\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\zh-HANT\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\obj\Debug\gHRM.Web.csproj.App.config
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\obj\Debug\gHRM.Web.csproj.AssemblyReference.cache
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\obj\Debug\gHRM.Web.Resource.resources
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\obj\Debug\gHRM.Web.Resource.bn.resources
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\obj\Debug\gHRM.Web.csproj.GenerateResource.cache
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\obj\Debug\RdlCompile.cache
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\obj\Debug\RdlCompile.compiled
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\obj\Debug\gHRM.Web.csproj.CoreCompileInputs.cache
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\obj\Debug\bn\gHRM.Web.resources.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\obj\Debug\gHRM.Web.csproj.CopyComplete
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\obj\Debug\gHRM.Web.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\obj\Debug\gHRM.Web.pdb
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Common.Logging.Core.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Common.Logging.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Quartz.dll
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Common.Logging.pdb
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Common.Logging.xml
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Common.Logging.Core.pdb
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Common.Logging.Core.xml
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Quartz.pdb
+E:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Quartz.xml
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\obj\Debug\gHRM.Web.csproj.App.config
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\obj\Debug\gHRM.Web.csproj.AssemblyReference.cache
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\obj\Debug\gHRM.Web.Resource.resources
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\obj\Debug\gHRM.Web.Resource.bn.resources
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\obj\Debug\gHRM.Web.csproj.GenerateResource.cache
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\obj\Debug\RdlCompile.cache
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\obj\Debug\RdlCompile.compiled
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\AutoMapper.Net4.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\gHRM.Web.dll.config
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\gHRM.Web.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\gHRM.Web.pdb
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\bn\gHRM.Web.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\AdminLte.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Autofac.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Autofac.Integration.Mvc.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Autofac.Integration.WebApi.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\AutoMapper.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\BasicDataAccess.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Common.Logging.Core.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Common.Logging.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\CrystalDecisions.CrystalReports.Engine.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\CrystalDecisions.ReportSource.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\CrystalDecisions.Shared.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\DotNetOpenAuth.AspNet.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\DotNetOpenAuth.Core.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\DotNetOpenAuth.OAuth.Consumer.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\DotNetOpenAuth.OAuth.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\DotNetOpenAuth.OpenId.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\DotNetOpenAuth.OpenId.RelyingParty.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Elmah.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\EntityFramework.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\EntityFramework.SqlServer.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\EPPlus.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\gHRM.Core.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\gHRM.Data.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\gHRM.Service.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Google.Apis.Auth.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Google.Apis.Auth.PlatformServices.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Google.Apis.Core.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Google.Apis.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Google.Apis.Gmail.v1.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Google.Apis.PlatformServices.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Itenso.TimePeriod.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Kendo.DynamicLinq.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Kendo.Mvc.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\log4net.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Microsoft.AspNet.Identity.Core.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Microsoft.AspNet.Identity.EntityFramework.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Microsoft.AspNet.Identity.Owin.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Microsoft.Data.Edm.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Microsoft.Data.OData.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Microsoft.Owin.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Microsoft.Owin.Host.SystemWeb.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Microsoft.Owin.Security.Cookies.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Microsoft.Owin.Security.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Microsoft.Owin.Security.Google.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Microsoft.Owin.Security.OAuth.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Microsoft.ReportViewer.Design.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Microsoft.ReportViewer.WebDesign.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Microsoft.ReportViewer.WebForms.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Microsoft.ReportViewer.WinForms.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Microsoft.SqlServer.Types.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Microsoft.Web.Infrastructure.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Microsoft.Web.WebPages.OAuth.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\MigraDoc.DocumentObjectModel.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\MigraDoc.Rendering.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\MigraDoc.RtfRendering.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Newtonsoft.Json.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Owin.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\PdfSharp.Charting.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\PdfSharp.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Quartz.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\RDLCReportRunner.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\System.Net.Http.Extensions.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\System.Net.Http.Formatting.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\System.Net.Http.Primitives.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\System.Spatial.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\System.Web.Cors.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\System.Web.Helpers.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\System.Web.Http.Cors.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\System.Web.Http.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\System.Web.Http.OData.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\System.Web.Http.WebHost.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\System.Web.Mvc.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\System.Web.Optimization.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\System.Web.Razor.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\System.Web.WebPages.Deployment.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\System.Web.WebPages.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\System.Web.WebPages.Razor.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Utility.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\WebActivatorEx.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\WebGrease.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\WebMatrix.Data.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\WebMatrix.WebData.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\zxing.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\zxing.presentation.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\CrystalDecisions.ReportAppServer.DataDefModel.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\CrystalDecisions.ReportAppServer.ClientDoc.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\CrystalDecisions.ReportAppServer.Controllers.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\CrystalDecisions.ReportAppServer.CommLayer.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\CrystalDecisions.ReportAppServer.Prompting.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Org.Mentalis.Security.Cryptography.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\EnvDTE.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Microsoft.VisualStudio.Shell.Interop.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Microsoft.VisualStudio.Shell.Interop.8.0.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Microsoft.ReportViewer.Common.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\CrystalDecisions.ReportAppServer.CommonControls.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Mono.Math.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\stdole.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Microsoft.VisualStudio.OLE.Interop.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Microsoft.VisualStudio.TextManager.Interop.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Microsoft.VisualStudio.TextManager.Interop.8.0.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Microsoft.ReportViewer.ProcessingObjectModel.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Microsoft.ReportViewer.DataVisualization.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Microsoft.MSXML.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\BasicDataAccess.pdb
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\BasicDataAccess.dll.config
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\gHRM.Data.pdb
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\gHRM.Data.dll.config
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Utility.pdb
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Utility.dll.config
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\gHRM.Core.pdb
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\gHRM.Core.dll.config
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\gHRM.Service.pdb
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\gHRM.Service.dll.config
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\AdminLte.pdb
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\AdminLte.xml
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Autofac.xml
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Autofac.Integration.Mvc.xml
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Autofac.Integration.WebApi.xml
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\AutoMapper.pdb
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\AutoMapper.xml
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\AutoMapper.Net4.pdb
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Common.Logging.pdb
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Common.Logging.xml
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Common.Logging.Core.pdb
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Common.Logging.Core.xml
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\DotNetOpenAuth.AspNet.xml
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\DotNetOpenAuth.Core.xml
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\DotNetOpenAuth.OAuth.xml
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\DotNetOpenAuth.OAuth.Consumer.xml
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\DotNetOpenAuth.OpenId.xml
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\DotNetOpenAuth.OpenId.RelyingParty.xml
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\EntityFramework.xml
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\EntityFramework.SqlServer.xml
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\EPPlus.xml
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Google.Apis.pdb
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Google.Apis.xml
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Google.Apis.Auth.pdb
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Google.Apis.Auth.xml
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Google.Apis.Core.pdb
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Google.Apis.Core.xml
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Google.Apis.Gmail.v1.pdb
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Google.Apis.Gmail.v1.xml
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\log4net.xml
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Microsoft.AspNet.Identity.Core.xml
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Microsoft.AspNet.Identity.EntityFramework.xml
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Microsoft.AspNet.Identity.Owin.xml
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Microsoft.Data.Edm.xml
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Microsoft.Data.OData.xml
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Microsoft.Owin.xml
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Microsoft.Owin.Host.SystemWeb.xml
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Microsoft.Owin.Security.xml
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Microsoft.Owin.Security.Cookies.xml
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Microsoft.Owin.Security.Google.xml
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Microsoft.Owin.Security.OAuth.xml
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Microsoft.Web.WebPages.OAuth.xml
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\MigraDoc.DocumentObjectModel.xml
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\MigraDoc.Rendering.xml
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\MigraDoc.RtfRendering.xml
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Newtonsoft.Json.xml
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\PdfSharp.xml
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\PdfSharp.Charting.xml
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Quartz.pdb
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Quartz.xml
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\System.Net.Http.Extensions.xml
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\System.Net.Http.Formatting.xml
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\System.Net.Http.Primitives.xml
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\System.Spatial.xml
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\System.Web.Helpers.xml
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\System.Web.Http.xml
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\System.Web.Http.Cors.xml
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\System.Web.Http.OData.xml
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\System.Web.Http.WebHost.xml
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\System.Web.Mvc.xml
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\System.Web.Optimization.xml
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\System.Web.Razor.xml
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\System.Web.WebPages.xml
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\System.Web.WebPages.Deployment.xml
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\System.Web.WebPages.Razor.xml
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\WebMatrix.Data.xml
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\WebMatrix.WebData.xml
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\zxing.xml
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\zxing.presentation.xml
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Org.Mentalis.Security.Cryptography.xml
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\Mono.Math.xml
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\de\Itenso.TimePeriod.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\de\Microsoft.Data.Edm.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\es\Microsoft.Data.Edm.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\fr\Microsoft.Data.Edm.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\it\Microsoft.Data.Edm.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\ja\Microsoft.Data.Edm.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\ko\Microsoft.Data.Edm.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\ru\Microsoft.Data.Edm.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\zh-Hans\Microsoft.Data.Edm.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\zh-Hant\Microsoft.Data.Edm.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\de\Microsoft.Data.OData.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\es\Microsoft.Data.OData.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\fr\Microsoft.Data.OData.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\it\Microsoft.Data.OData.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\ja\Microsoft.Data.OData.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\ko\Microsoft.Data.OData.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\ru\Microsoft.Data.OData.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\zh-Hans\Microsoft.Data.OData.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\zh-Hant\Microsoft.Data.OData.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\de\Microsoft.ReportViewer.Design.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\es\Microsoft.ReportViewer.Design.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\fr\Microsoft.ReportViewer.Design.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\it\Microsoft.ReportViewer.Design.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\ja\Microsoft.ReportViewer.Design.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\ko\Microsoft.ReportViewer.Design.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\pt\Microsoft.ReportViewer.Design.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\ru\Microsoft.ReportViewer.Design.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\zh-HANS\Microsoft.ReportViewer.Design.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\zh-HANT\Microsoft.ReportViewer.Design.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\de\Microsoft.ReportViewer.WebDesign.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\es\Microsoft.ReportViewer.WebDesign.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\fr\Microsoft.ReportViewer.WebDesign.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\it\Microsoft.ReportViewer.WebDesign.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\ja\Microsoft.ReportViewer.WebDesign.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\ko\Microsoft.ReportViewer.WebDesign.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\pt\Microsoft.ReportViewer.WebDesign.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\ru\Microsoft.ReportViewer.WebDesign.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\zh-CHS\Microsoft.ReportViewer.WebDesign.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\zh-CHT\Microsoft.ReportViewer.WebDesign.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\zh-HANS\Microsoft.ReportViewer.WebDesign.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\zh-HANT\Microsoft.ReportViewer.WebDesign.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\de\Microsoft.ReportViewer.WebForms.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\es\Microsoft.ReportViewer.WebForms.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\fr\Microsoft.ReportViewer.WebForms.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\it\Microsoft.ReportViewer.WebForms.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\ja\Microsoft.ReportViewer.WebForms.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\ko\Microsoft.ReportViewer.WebForms.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\pt\Microsoft.ReportViewer.WebForms.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\ru\Microsoft.ReportViewer.WebForms.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\zh-CHS\Microsoft.ReportViewer.WebForms.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\zh-CHT\Microsoft.ReportViewer.WebForms.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\zh-HANS\Microsoft.ReportViewer.WebForms.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\zh-HANT\Microsoft.ReportViewer.WebForms.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\de\Microsoft.ReportViewer.WinForms.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\es\Microsoft.ReportViewer.WinForms.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\fr\Microsoft.ReportViewer.WinForms.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\it\Microsoft.ReportViewer.WinForms.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\ja\Microsoft.ReportViewer.WinForms.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\ko\Microsoft.ReportViewer.WinForms.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\pt\Microsoft.ReportViewer.WinForms.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\ru\Microsoft.ReportViewer.WinForms.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\zh-HANS\Microsoft.ReportViewer.WinForms.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\zh-HANT\Microsoft.ReportViewer.WinForms.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\de\MigraDoc.DocumentObjectModel.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\de\MigraDoc.Rendering.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\de\MigraDoc.RtfRendering.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\de\PdfSharp.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\de\PdfSharp.Charting.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\de\System.Spatial.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\es\System.Spatial.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\fr\System.Spatial.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\it\System.Spatial.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\ja\System.Spatial.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\ko\System.Spatial.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\ru\System.Spatial.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\zh-Hans\System.Spatial.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\zh-Hant\System.Spatial.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\de\Microsoft.ReportViewer.Common.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\es\Microsoft.ReportViewer.Common.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\fr\Microsoft.ReportViewer.Common.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\it\Microsoft.ReportViewer.Common.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\ja\Microsoft.ReportViewer.Common.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\ko\Microsoft.ReportViewer.Common.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\pt\Microsoft.ReportViewer.Common.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\ru\Microsoft.ReportViewer.Common.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\zh-HANS\Microsoft.ReportViewer.Common.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\zh-HANT\Microsoft.ReportViewer.Common.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\zh-HANS\Microsoft.ReportViewer.DataVisualization.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\bin\zh-HANT\Microsoft.ReportViewer.DataVisualization.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\obj\Debug\gHRM.Web.csproj.CoreCompileInputs.cache
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\obj\Debug\bn\gHRM.Web.resources.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\obj\Debug\gHRM.Web.csproj.CopyComplete
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\obj\Debug\gHRM.Web.dll
+F:\Mahbub\JCF_gHRMPlusForMFI\gHRM\gBanker.Web\obj\Debug\gHRM.Web.pdb
+H:\TFS\gHRM\gBanker.Web\bin\AutoMapper.Net4.dll
+H:\TFS\gHRM\gBanker.Web\bin\gHRM.Web.dll.config
+H:\TFS\gHRM\gBanker.Web\bin\gHRM.Web.dll
+H:\TFS\gHRM\gBanker.Web\bin\gHRM.Web.pdb
+H:\TFS\gHRM\gBanker.Web\bin\bn\gHRM.Web.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\AdminLte.dll
+H:\TFS\gHRM\gBanker.Web\bin\Autofac.dll
+H:\TFS\gHRM\gBanker.Web\bin\Autofac.Integration.Mvc.dll
+H:\TFS\gHRM\gBanker.Web\bin\Autofac.Integration.WebApi.dll
+H:\TFS\gHRM\gBanker.Web\bin\AutoMapper.dll
+H:\TFS\gHRM\gBanker.Web\bin\BasicDataAccess.dll
+H:\TFS\gHRM\gBanker.Web\bin\Common.Logging.Core.dll
+H:\TFS\gHRM\gBanker.Web\bin\Common.Logging.dll
+H:\TFS\gHRM\gBanker.Web\bin\CrystalDecisions.CrystalReports.Engine.dll
+H:\TFS\gHRM\gBanker.Web\bin\CrystalDecisions.ReportSource.dll
+H:\TFS\gHRM\gBanker.Web\bin\CrystalDecisions.Shared.dll
+H:\TFS\gHRM\gBanker.Web\bin\DotNetOpenAuth.AspNet.dll
+H:\TFS\gHRM\gBanker.Web\bin\DotNetOpenAuth.Core.dll
+H:\TFS\gHRM\gBanker.Web\bin\DotNetOpenAuth.OAuth.Consumer.dll
+H:\TFS\gHRM\gBanker.Web\bin\DotNetOpenAuth.OAuth.dll
+H:\TFS\gHRM\gBanker.Web\bin\DotNetOpenAuth.OpenId.dll
+H:\TFS\gHRM\gBanker.Web\bin\DotNetOpenAuth.OpenId.RelyingParty.dll
+H:\TFS\gHRM\gBanker.Web\bin\Elmah.dll
+H:\TFS\gHRM\gBanker.Web\bin\EntityFramework.dll
+H:\TFS\gHRM\gBanker.Web\bin\EntityFramework.SqlServer.dll
+H:\TFS\gHRM\gBanker.Web\bin\EPPlus.dll
+H:\TFS\gHRM\gBanker.Web\bin\gHRM.Core.dll
+H:\TFS\gHRM\gBanker.Web\bin\gHRM.Data.dll
+H:\TFS\gHRM\gBanker.Web\bin\gHRM.Service.dll
+H:\TFS\gHRM\gBanker.Web\bin\Google.Apis.Auth.dll
+H:\TFS\gHRM\gBanker.Web\bin\Google.Apis.Auth.PlatformServices.dll
+H:\TFS\gHRM\gBanker.Web\bin\Google.Apis.Core.dll
+H:\TFS\gHRM\gBanker.Web\bin\Google.Apis.dll
+H:\TFS\gHRM\gBanker.Web\bin\Google.Apis.Gmail.v1.dll
+H:\TFS\gHRM\gBanker.Web\bin\Google.Apis.PlatformServices.dll
+H:\TFS\gHRM\gBanker.Web\bin\Itenso.TimePeriod.dll
+H:\TFS\gHRM\gBanker.Web\bin\Kendo.DynamicLinq.dll
+H:\TFS\gHRM\gBanker.Web\bin\Kendo.Mvc.dll
+H:\TFS\gHRM\gBanker.Web\bin\log4net.dll
+H:\TFS\gHRM\gBanker.Web\bin\Microsoft.AspNet.Identity.Core.dll
+H:\TFS\gHRM\gBanker.Web\bin\Microsoft.AspNet.Identity.EntityFramework.dll
+H:\TFS\gHRM\gBanker.Web\bin\Microsoft.AspNet.Identity.Owin.dll
+H:\TFS\gHRM\gBanker.Web\bin\Microsoft.Data.Edm.dll
+H:\TFS\gHRM\gBanker.Web\bin\Microsoft.Data.OData.dll
+H:\TFS\gHRM\gBanker.Web\bin\Microsoft.Owin.dll
+H:\TFS\gHRM\gBanker.Web\bin\Microsoft.Owin.Host.SystemWeb.dll
+H:\TFS\gHRM\gBanker.Web\bin\Microsoft.Owin.Security.Cookies.dll
+H:\TFS\gHRM\gBanker.Web\bin\Microsoft.Owin.Security.dll
+H:\TFS\gHRM\gBanker.Web\bin\Microsoft.Owin.Security.Google.dll
+H:\TFS\gHRM\gBanker.Web\bin\Microsoft.Owin.Security.OAuth.dll
+H:\TFS\gHRM\gBanker.Web\bin\Microsoft.ReportViewer.Design.dll
+H:\TFS\gHRM\gBanker.Web\bin\Microsoft.ReportViewer.WebDesign.dll
+H:\TFS\gHRM\gBanker.Web\bin\Microsoft.ReportViewer.WebForms.dll
+H:\TFS\gHRM\gBanker.Web\bin\Microsoft.ReportViewer.WinForms.dll
+H:\TFS\gHRM\gBanker.Web\bin\Microsoft.SqlServer.Types.dll
+H:\TFS\gHRM\gBanker.Web\bin\Microsoft.Web.Infrastructure.dll
+H:\TFS\gHRM\gBanker.Web\bin\Microsoft.Web.WebPages.OAuth.dll
+H:\TFS\gHRM\gBanker.Web\bin\MigraDoc.DocumentObjectModel.dll
+H:\TFS\gHRM\gBanker.Web\bin\MigraDoc.Rendering.dll
+H:\TFS\gHRM\gBanker.Web\bin\MigraDoc.RtfRendering.dll
+H:\TFS\gHRM\gBanker.Web\bin\Newtonsoft.Json.dll
+H:\TFS\gHRM\gBanker.Web\bin\Owin.dll
+H:\TFS\gHRM\gBanker.Web\bin\PdfSharp.Charting.dll
+H:\TFS\gHRM\gBanker.Web\bin\PdfSharp.dll
+H:\TFS\gHRM\gBanker.Web\bin\Quartz.dll
+H:\TFS\gHRM\gBanker.Web\bin\RDLCReportRunner.dll
+H:\TFS\gHRM\gBanker.Web\bin\System.Net.Http.Extensions.dll
+H:\TFS\gHRM\gBanker.Web\bin\System.Net.Http.Formatting.dll
+H:\TFS\gHRM\gBanker.Web\bin\System.Net.Http.Primitives.dll
+H:\TFS\gHRM\gBanker.Web\bin\System.Spatial.dll
+H:\TFS\gHRM\gBanker.Web\bin\System.Web.Cors.dll
+H:\TFS\gHRM\gBanker.Web\bin\System.Web.Helpers.dll
+H:\TFS\gHRM\gBanker.Web\bin\System.Web.Http.Cors.dll
+H:\TFS\gHRM\gBanker.Web\bin\System.Web.Http.dll
+H:\TFS\gHRM\gBanker.Web\bin\System.Web.Http.OData.dll
+H:\TFS\gHRM\gBanker.Web\bin\System.Web.Http.WebHost.dll
+H:\TFS\gHRM\gBanker.Web\bin\System.Web.Mvc.dll
+H:\TFS\gHRM\gBanker.Web\bin\System.Web.Optimization.dll
+H:\TFS\gHRM\gBanker.Web\bin\System.Web.Razor.dll
+H:\TFS\gHRM\gBanker.Web\bin\System.Web.WebPages.Deployment.dll
+H:\TFS\gHRM\gBanker.Web\bin\System.Web.WebPages.dll
+H:\TFS\gHRM\gBanker.Web\bin\System.Web.WebPages.Razor.dll
+H:\TFS\gHRM\gBanker.Web\bin\Utility.dll
+H:\TFS\gHRM\gBanker.Web\bin\WebActivatorEx.dll
+H:\TFS\gHRM\gBanker.Web\bin\WebGrease.dll
+H:\TFS\gHRM\gBanker.Web\bin\WebMatrix.Data.dll
+H:\TFS\gHRM\gBanker.Web\bin\WebMatrix.WebData.dll
+H:\TFS\gHRM\gBanker.Web\bin\zxing.dll
+H:\TFS\gHRM\gBanker.Web\bin\zxing.presentation.dll
+H:\TFS\gHRM\gBanker.Web\bin\CrystalDecisions.ReportAppServer.DataDefModel.dll
+H:\TFS\gHRM\gBanker.Web\bin\CrystalDecisions.ReportAppServer.ClientDoc.dll
+H:\TFS\gHRM\gBanker.Web\bin\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+H:\TFS\gHRM\gBanker.Web\bin\CrystalDecisions.ReportAppServer.Controllers.dll
+H:\TFS\gHRM\gBanker.Web\bin\CrystalDecisions.ReportAppServer.CommLayer.dll
+H:\TFS\gHRM\gBanker.Web\bin\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+H:\TFS\gHRM\gBanker.Web\bin\CrystalDecisions.ReportAppServer.Prompting.dll
+H:\TFS\gHRM\gBanker.Web\bin\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+H:\TFS\gHRM\gBanker.Web\bin\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+H:\TFS\gHRM\gBanker.Web\bin\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+H:\TFS\gHRM\gBanker.Web\bin\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+H:\TFS\gHRM\gBanker.Web\bin\Org.Mentalis.Security.Cryptography.dll
+H:\TFS\gHRM\gBanker.Web\bin\EnvDTE.dll
+H:\TFS\gHRM\gBanker.Web\bin\Microsoft.VisualStudio.Shell.Interop.dll
+H:\TFS\gHRM\gBanker.Web\bin\Microsoft.VisualStudio.Shell.Interop.8.0.dll
+H:\TFS\gHRM\gBanker.Web\bin\Microsoft.ReportViewer.Common.dll
+H:\TFS\gHRM\gBanker.Web\bin\CrystalDecisions.ReportAppServer.CommonControls.dll
+H:\TFS\gHRM\gBanker.Web\bin\Mono.Math.dll
+H:\TFS\gHRM\gBanker.Web\bin\stdole.dll
+H:\TFS\gHRM\gBanker.Web\bin\Microsoft.VisualStudio.OLE.Interop.dll
+H:\TFS\gHRM\gBanker.Web\bin\Microsoft.VisualStudio.TextManager.Interop.dll
+H:\TFS\gHRM\gBanker.Web\bin\Microsoft.VisualStudio.TextManager.Interop.8.0.dll
+H:\TFS\gHRM\gBanker.Web\bin\Microsoft.ReportViewer.ProcessingObjectModel.dll
+H:\TFS\gHRM\gBanker.Web\bin\Microsoft.ReportViewer.DataVisualization.dll
+H:\TFS\gHRM\gBanker.Web\bin\Microsoft.MSXML.dll
+H:\TFS\gHRM\gBanker.Web\bin\BasicDataAccess.pdb
+H:\TFS\gHRM\gBanker.Web\bin\BasicDataAccess.dll.config
+H:\TFS\gHRM\gBanker.Web\bin\gHRM.Data.pdb
+H:\TFS\gHRM\gBanker.Web\bin\gHRM.Data.dll.config
+H:\TFS\gHRM\gBanker.Web\bin\Utility.pdb
+H:\TFS\gHRM\gBanker.Web\bin\Utility.dll.config
+H:\TFS\gHRM\gBanker.Web\bin\gHRM.Core.pdb
+H:\TFS\gHRM\gBanker.Web\bin\gHRM.Core.dll.config
+H:\TFS\gHRM\gBanker.Web\bin\gHRM.Service.pdb
+H:\TFS\gHRM\gBanker.Web\bin\gHRM.Service.dll.config
+H:\TFS\gHRM\gBanker.Web\bin\AdminLte.pdb
+H:\TFS\gHRM\gBanker.Web\bin\AdminLte.xml
+H:\TFS\gHRM\gBanker.Web\bin\Autofac.xml
+H:\TFS\gHRM\gBanker.Web\bin\Autofac.Integration.Mvc.xml
+H:\TFS\gHRM\gBanker.Web\bin\Autofac.Integration.WebApi.xml
+H:\TFS\gHRM\gBanker.Web\bin\AutoMapper.pdb
+H:\TFS\gHRM\gBanker.Web\bin\AutoMapper.xml
+H:\TFS\gHRM\gBanker.Web\bin\AutoMapper.Net4.pdb
+H:\TFS\gHRM\gBanker.Web\bin\Common.Logging.pdb
+H:\TFS\gHRM\gBanker.Web\bin\Common.Logging.xml
+H:\TFS\gHRM\gBanker.Web\bin\Common.Logging.Core.pdb
+H:\TFS\gHRM\gBanker.Web\bin\Common.Logging.Core.xml
+H:\TFS\gHRM\gBanker.Web\bin\DotNetOpenAuth.AspNet.xml
+H:\TFS\gHRM\gBanker.Web\bin\DotNetOpenAuth.Core.xml
+H:\TFS\gHRM\gBanker.Web\bin\DotNetOpenAuth.OAuth.xml
+H:\TFS\gHRM\gBanker.Web\bin\DotNetOpenAuth.OAuth.Consumer.xml
+H:\TFS\gHRM\gBanker.Web\bin\DotNetOpenAuth.OpenId.xml
+H:\TFS\gHRM\gBanker.Web\bin\DotNetOpenAuth.OpenId.RelyingParty.xml
+H:\TFS\gHRM\gBanker.Web\bin\EntityFramework.xml
+H:\TFS\gHRM\gBanker.Web\bin\EntityFramework.SqlServer.xml
+H:\TFS\gHRM\gBanker.Web\bin\EPPlus.xml
+H:\TFS\gHRM\gBanker.Web\bin\Google.Apis.pdb
+H:\TFS\gHRM\gBanker.Web\bin\Google.Apis.xml
+H:\TFS\gHRM\gBanker.Web\bin\Google.Apis.Auth.pdb
+H:\TFS\gHRM\gBanker.Web\bin\Google.Apis.Auth.xml
+H:\TFS\gHRM\gBanker.Web\bin\Google.Apis.Core.pdb
+H:\TFS\gHRM\gBanker.Web\bin\Google.Apis.Core.xml
+H:\TFS\gHRM\gBanker.Web\bin\Google.Apis.Gmail.v1.pdb
+H:\TFS\gHRM\gBanker.Web\bin\Google.Apis.Gmail.v1.xml
+H:\TFS\gHRM\gBanker.Web\bin\log4net.xml
+H:\TFS\gHRM\gBanker.Web\bin\Microsoft.AspNet.Identity.Core.xml
+H:\TFS\gHRM\gBanker.Web\bin\Microsoft.AspNet.Identity.EntityFramework.xml
+H:\TFS\gHRM\gBanker.Web\bin\Microsoft.AspNet.Identity.Owin.xml
+H:\TFS\gHRM\gBanker.Web\bin\Microsoft.Data.Edm.xml
+H:\TFS\gHRM\gBanker.Web\bin\Microsoft.Data.OData.xml
+H:\TFS\gHRM\gBanker.Web\bin\Microsoft.Owin.xml
+H:\TFS\gHRM\gBanker.Web\bin\Microsoft.Owin.Host.SystemWeb.xml
+H:\TFS\gHRM\gBanker.Web\bin\Microsoft.Owin.Security.xml
+H:\TFS\gHRM\gBanker.Web\bin\Microsoft.Owin.Security.Cookies.xml
+H:\TFS\gHRM\gBanker.Web\bin\Microsoft.Owin.Security.Google.xml
+H:\TFS\gHRM\gBanker.Web\bin\Microsoft.Owin.Security.OAuth.xml
+H:\TFS\gHRM\gBanker.Web\bin\Microsoft.Web.WebPages.OAuth.xml
+H:\TFS\gHRM\gBanker.Web\bin\MigraDoc.DocumentObjectModel.xml
+H:\TFS\gHRM\gBanker.Web\bin\MigraDoc.Rendering.xml
+H:\TFS\gHRM\gBanker.Web\bin\MigraDoc.RtfRendering.xml
+H:\TFS\gHRM\gBanker.Web\bin\Newtonsoft.Json.xml
+H:\TFS\gHRM\gBanker.Web\bin\PdfSharp.xml
+H:\TFS\gHRM\gBanker.Web\bin\PdfSharp.Charting.xml
+H:\TFS\gHRM\gBanker.Web\bin\Quartz.pdb
+H:\TFS\gHRM\gBanker.Web\bin\Quartz.xml
+H:\TFS\gHRM\gBanker.Web\bin\System.Net.Http.Extensions.xml
+H:\TFS\gHRM\gBanker.Web\bin\System.Net.Http.Formatting.xml
+H:\TFS\gHRM\gBanker.Web\bin\System.Net.Http.Primitives.xml
+H:\TFS\gHRM\gBanker.Web\bin\System.Spatial.xml
+H:\TFS\gHRM\gBanker.Web\bin\System.Web.Helpers.xml
+H:\TFS\gHRM\gBanker.Web\bin\System.Web.Http.xml
+H:\TFS\gHRM\gBanker.Web\bin\System.Web.Http.Cors.xml
+H:\TFS\gHRM\gBanker.Web\bin\System.Web.Http.OData.xml
+H:\TFS\gHRM\gBanker.Web\bin\System.Web.Http.WebHost.xml
+H:\TFS\gHRM\gBanker.Web\bin\System.Web.Mvc.xml
+H:\TFS\gHRM\gBanker.Web\bin\System.Web.Optimization.xml
+H:\TFS\gHRM\gBanker.Web\bin\System.Web.Razor.xml
+H:\TFS\gHRM\gBanker.Web\bin\System.Web.WebPages.xml
+H:\TFS\gHRM\gBanker.Web\bin\System.Web.WebPages.Deployment.xml
+H:\TFS\gHRM\gBanker.Web\bin\System.Web.WebPages.Razor.xml
+H:\TFS\gHRM\gBanker.Web\bin\WebMatrix.Data.xml
+H:\TFS\gHRM\gBanker.Web\bin\WebMatrix.WebData.xml
+H:\TFS\gHRM\gBanker.Web\bin\zxing.xml
+H:\TFS\gHRM\gBanker.Web\bin\zxing.presentation.xml
+H:\TFS\gHRM\gBanker.Web\bin\Org.Mentalis.Security.Cryptography.xml
+H:\TFS\gHRM\gBanker.Web\bin\Mono.Math.xml
+H:\TFS\gHRM\gBanker.Web\bin\de\Itenso.TimePeriod.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\de\Microsoft.Data.Edm.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\es\Microsoft.Data.Edm.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\fr\Microsoft.Data.Edm.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\it\Microsoft.Data.Edm.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\ja\Microsoft.Data.Edm.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\ko\Microsoft.Data.Edm.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\ru\Microsoft.Data.Edm.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\zh-Hans\Microsoft.Data.Edm.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\zh-Hant\Microsoft.Data.Edm.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\de\Microsoft.Data.OData.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\es\Microsoft.Data.OData.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\fr\Microsoft.Data.OData.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\it\Microsoft.Data.OData.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\ja\Microsoft.Data.OData.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\ko\Microsoft.Data.OData.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\ru\Microsoft.Data.OData.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\zh-Hans\Microsoft.Data.OData.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\zh-Hant\Microsoft.Data.OData.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\de\Microsoft.ReportViewer.Design.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\es\Microsoft.ReportViewer.Design.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\fr\Microsoft.ReportViewer.Design.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\it\Microsoft.ReportViewer.Design.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\ja\Microsoft.ReportViewer.Design.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\ko\Microsoft.ReportViewer.Design.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\pt\Microsoft.ReportViewer.Design.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\ru\Microsoft.ReportViewer.Design.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\zh-HANS\Microsoft.ReportViewer.Design.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\zh-HANT\Microsoft.ReportViewer.Design.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\de\Microsoft.ReportViewer.WebDesign.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\es\Microsoft.ReportViewer.WebDesign.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\fr\Microsoft.ReportViewer.WebDesign.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\it\Microsoft.ReportViewer.WebDesign.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\ja\Microsoft.ReportViewer.WebDesign.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\ko\Microsoft.ReportViewer.WebDesign.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\pt\Microsoft.ReportViewer.WebDesign.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\ru\Microsoft.ReportViewer.WebDesign.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\zh-CHS\Microsoft.ReportViewer.WebDesign.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\zh-CHT\Microsoft.ReportViewer.WebDesign.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\zh-HANS\Microsoft.ReportViewer.WebDesign.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\zh-HANT\Microsoft.ReportViewer.WebDesign.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\de\Microsoft.ReportViewer.WebForms.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\es\Microsoft.ReportViewer.WebForms.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\fr\Microsoft.ReportViewer.WebForms.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\it\Microsoft.ReportViewer.WebForms.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\ja\Microsoft.ReportViewer.WebForms.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\ko\Microsoft.ReportViewer.WebForms.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\pt\Microsoft.ReportViewer.WebForms.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\ru\Microsoft.ReportViewer.WebForms.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\zh-CHS\Microsoft.ReportViewer.WebForms.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\zh-CHT\Microsoft.ReportViewer.WebForms.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\zh-HANS\Microsoft.ReportViewer.WebForms.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\zh-HANT\Microsoft.ReportViewer.WebForms.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\de\Microsoft.ReportViewer.WinForms.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\es\Microsoft.ReportViewer.WinForms.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\fr\Microsoft.ReportViewer.WinForms.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\it\Microsoft.ReportViewer.WinForms.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\ja\Microsoft.ReportViewer.WinForms.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\ko\Microsoft.ReportViewer.WinForms.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\pt\Microsoft.ReportViewer.WinForms.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\ru\Microsoft.ReportViewer.WinForms.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\zh-HANS\Microsoft.ReportViewer.WinForms.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\zh-HANT\Microsoft.ReportViewer.WinForms.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\de\MigraDoc.DocumentObjectModel.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\de\MigraDoc.Rendering.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\de\MigraDoc.RtfRendering.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\de\PdfSharp.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\de\PdfSharp.Charting.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\de\System.Spatial.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\es\System.Spatial.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\fr\System.Spatial.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\it\System.Spatial.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\ja\System.Spatial.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\ko\System.Spatial.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\ru\System.Spatial.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\zh-Hans\System.Spatial.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\zh-Hant\System.Spatial.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\de\Microsoft.ReportViewer.Common.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\es\Microsoft.ReportViewer.Common.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\fr\Microsoft.ReportViewer.Common.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\it\Microsoft.ReportViewer.Common.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\ja\Microsoft.ReportViewer.Common.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\ko\Microsoft.ReportViewer.Common.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\pt\Microsoft.ReportViewer.Common.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\ru\Microsoft.ReportViewer.Common.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\zh-HANS\Microsoft.ReportViewer.Common.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\zh-HANT\Microsoft.ReportViewer.Common.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\zh-HANS\Microsoft.ReportViewer.DataVisualization.resources.dll
+H:\TFS\gHRM\gBanker.Web\bin\zh-HANT\Microsoft.ReportViewer.DataVisualization.resources.dll
+H:\TFS\gHRM\gBanker.Web\obj\Debug\gHRM.Web.csproj.App.config
+H:\TFS\gHRM\gBanker.Web\obj\Debug\gHRM.Web.csproj.AssemblyReference.cache
+H:\TFS\gHRM\gBanker.Web\obj\Debug\gHRM.Web.Resource.resources
+H:\TFS\gHRM\gBanker.Web\obj\Debug\gHRM.Web.Resource.bn.resources
+H:\TFS\gHRM\gBanker.Web\obj\Debug\gHRM.Web.csproj.GenerateResource.cache
+H:\TFS\gHRM\gBanker.Web\obj\Debug\RdlCompile.cache
+H:\TFS\gHRM\gBanker.Web\obj\Debug\RdlCompile.compiled
+H:\TFS\gHRM\gBanker.Web\obj\Debug\gHRM.Web.csproj.CoreCompileInputs.cache
+H:\TFS\gHRM\gBanker.Web\obj\Debug\bn\gHRM.Web.resources.dll
+H:\TFS\gHRM\gBanker.Web\obj\Debug\gHRM.Web.csproj.CopyComplete
+H:\TFS\gHRM\gBanker.Web\obj\Debug\gHRM.Web.dll
+H:\TFS\gHRM\gBanker.Web\obj\Debug\gHRM.Web.pdb
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\AutoMapper.Net4.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\gHRM.Web.dll.config
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\gHRM.Web.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\gHRM.Web.pdb
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\bn\gHRM.Web.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\AdminLte.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\Autofac.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\Autofac.Integration.Mvc.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\Autofac.Integration.WebApi.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\AutoMapper.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\BasicDataAccess.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\Common.Logging.Core.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\Common.Logging.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\CrystalDecisions.CrystalReports.Engine.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\CrystalDecisions.ReportSource.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\CrystalDecisions.Shared.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\DotNetOpenAuth.AspNet.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\DotNetOpenAuth.Core.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\DotNetOpenAuth.OAuth.Consumer.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\DotNetOpenAuth.OAuth.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\DotNetOpenAuth.OpenId.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\DotNetOpenAuth.OpenId.RelyingParty.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\Elmah.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\EntityFramework.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\EntityFramework.SqlServer.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\EPPlus.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\gHRM.Core.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\gHRM.Data.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\gHRM.Service.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\Google.Apis.Auth.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\Google.Apis.Auth.PlatformServices.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\Google.Apis.Core.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\Google.Apis.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\Google.Apis.Gmail.v1.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\Google.Apis.PlatformServices.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\Itenso.TimePeriod.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\Kendo.DynamicLinq.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\Kendo.Mvc.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\log4net.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\Microsoft.AspNet.Identity.Core.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\Microsoft.AspNet.Identity.EntityFramework.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\Microsoft.AspNet.Identity.Owin.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\Microsoft.Data.Edm.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\Microsoft.Data.OData.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\Microsoft.Owin.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\Microsoft.Owin.Host.SystemWeb.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\Microsoft.Owin.Security.Cookies.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\Microsoft.Owin.Security.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\Microsoft.Owin.Security.Google.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\Microsoft.Owin.Security.OAuth.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\Microsoft.ReportViewer.Design.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\Microsoft.ReportViewer.WebDesign.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\Microsoft.ReportViewer.WebForms.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\Microsoft.ReportViewer.WinForms.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\Microsoft.SqlServer.Types.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\Microsoft.Web.Infrastructure.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\Microsoft.Web.WebPages.OAuth.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\MigraDoc.DocumentObjectModel.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\MigraDoc.Rendering.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\MigraDoc.RtfRendering.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\Newtonsoft.Json.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\Owin.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\PdfSharp.Charting.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\PdfSharp.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\Quartz.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\RDLCReportRunner.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\System.Net.Http.Extensions.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\System.Net.Http.Formatting.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\System.Net.Http.Primitives.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\System.Spatial.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\System.Web.Cors.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\System.Web.Helpers.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\System.Web.Http.Cors.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\System.Web.Http.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\System.Web.Http.OData.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\System.Web.Http.WebHost.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\System.Web.Mvc.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\System.Web.Optimization.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\System.Web.Razor.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\System.Web.WebPages.Deployment.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\System.Web.WebPages.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\System.Web.WebPages.Razor.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\Utility.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\WebActivatorEx.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\WebGrease.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\WebMatrix.Data.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\WebMatrix.WebData.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\zxing.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\zxing.presentation.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\CrystalDecisions.ReportAppServer.DataDefModel.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\CrystalDecisions.ReportAppServer.ClientDoc.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\CrystalDecisions.ReportAppServer.Controllers.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\CrystalDecisions.ReportAppServer.CommLayer.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\CrystalDecisions.ReportAppServer.Prompting.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\Org.Mentalis.Security.Cryptography.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\EnvDTE.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\Microsoft.VisualStudio.Shell.Interop.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\Microsoft.VisualStudio.Shell.Interop.8.0.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\Microsoft.ReportViewer.Common.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\CrystalDecisions.ReportAppServer.CommonControls.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\Mono.Math.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\stdole.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\Microsoft.VisualStudio.OLE.Interop.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\Microsoft.VisualStudio.TextManager.Interop.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\Microsoft.VisualStudio.TextManager.Interop.8.0.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\Microsoft.ReportViewer.ProcessingObjectModel.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\Microsoft.ReportViewer.DataVisualization.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\Microsoft.MSXML.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\BasicDataAccess.pdb
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\BasicDataAccess.dll.config
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\gHRM.Data.pdb
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\gHRM.Data.dll.config
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\Utility.pdb
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\Utility.dll.config
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\gHRM.Core.pdb
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\gHRM.Core.dll.config
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\gHRM.Service.pdb
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\gHRM.Service.dll.config
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\AdminLte.pdb
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\AdminLte.xml
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\Autofac.xml
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\Autofac.Integration.Mvc.xml
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\Autofac.Integration.WebApi.xml
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\AutoMapper.pdb
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\AutoMapper.xml
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\AutoMapper.Net4.pdb
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\Common.Logging.pdb
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\Common.Logging.xml
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\Common.Logging.Core.pdb
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\Common.Logging.Core.xml
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\DotNetOpenAuth.AspNet.xml
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\DotNetOpenAuth.Core.xml
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\DotNetOpenAuth.OAuth.xml
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\DotNetOpenAuth.OAuth.Consumer.xml
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\DotNetOpenAuth.OpenId.xml
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\DotNetOpenAuth.OpenId.RelyingParty.xml
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\EntityFramework.xml
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\EntityFramework.SqlServer.xml
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\EPPlus.xml
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\Google.Apis.pdb
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\Google.Apis.xml
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\Google.Apis.Auth.pdb
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\Google.Apis.Auth.xml
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\Google.Apis.Core.pdb
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\Google.Apis.Core.xml
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\Google.Apis.Gmail.v1.pdb
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\Google.Apis.Gmail.v1.xml
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\log4net.xml
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\Microsoft.AspNet.Identity.Core.xml
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\Microsoft.AspNet.Identity.EntityFramework.xml
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\Microsoft.AspNet.Identity.Owin.xml
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\Microsoft.Data.Edm.xml
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\Microsoft.Data.OData.xml
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\Microsoft.Owin.xml
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\Microsoft.Owin.Host.SystemWeb.xml
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\Microsoft.Owin.Security.xml
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\Microsoft.Owin.Security.Cookies.xml
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\Microsoft.Owin.Security.Google.xml
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\Microsoft.Owin.Security.OAuth.xml
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\Microsoft.Web.WebPages.OAuth.xml
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\MigraDoc.DocumentObjectModel.xml
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\MigraDoc.Rendering.xml
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\MigraDoc.RtfRendering.xml
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\Newtonsoft.Json.xml
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\PdfSharp.xml
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\PdfSharp.Charting.xml
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\Quartz.pdb
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\Quartz.xml
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\System.Net.Http.Extensions.xml
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\System.Net.Http.Formatting.xml
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\System.Net.Http.Primitives.xml
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\System.Spatial.xml
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\System.Web.Helpers.xml
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\System.Web.Http.xml
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\System.Web.Http.Cors.xml
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\System.Web.Http.OData.xml
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\System.Web.Http.WebHost.xml
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\System.Web.Mvc.xml
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\System.Web.Optimization.xml
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\System.Web.Razor.xml
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\System.Web.WebPages.xml
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\System.Web.WebPages.Deployment.xml
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\System.Web.WebPages.Razor.xml
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\WebMatrix.Data.xml
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\WebMatrix.WebData.xml
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\zxing.xml
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\zxing.presentation.xml
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\Org.Mentalis.Security.Cryptography.xml
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\EnvDTE.xml
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\Mono.Math.xml
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\de\Itenso.TimePeriod.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\de\Microsoft.Data.Edm.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\es\Microsoft.Data.Edm.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\fr\Microsoft.Data.Edm.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\it\Microsoft.Data.Edm.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\ja\Microsoft.Data.Edm.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\ko\Microsoft.Data.Edm.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\ru\Microsoft.Data.Edm.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\zh-Hans\Microsoft.Data.Edm.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\zh-Hant\Microsoft.Data.Edm.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\de\Microsoft.Data.OData.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\es\Microsoft.Data.OData.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\fr\Microsoft.Data.OData.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\it\Microsoft.Data.OData.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\ja\Microsoft.Data.OData.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\ko\Microsoft.Data.OData.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\ru\Microsoft.Data.OData.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\zh-Hans\Microsoft.Data.OData.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\zh-Hant\Microsoft.Data.OData.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\de\Microsoft.ReportViewer.Design.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\es\Microsoft.ReportViewer.Design.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\fr\Microsoft.ReportViewer.Design.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\it\Microsoft.ReportViewer.Design.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\ja\Microsoft.ReportViewer.Design.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\ko\Microsoft.ReportViewer.Design.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\pt\Microsoft.ReportViewer.Design.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\ru\Microsoft.ReportViewer.Design.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\zh-HANS\Microsoft.ReportViewer.Design.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\zh-HANT\Microsoft.ReportViewer.Design.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\de\Microsoft.ReportViewer.WebDesign.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\es\Microsoft.ReportViewer.WebDesign.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\fr\Microsoft.ReportViewer.WebDesign.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\it\Microsoft.ReportViewer.WebDesign.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\ja\Microsoft.ReportViewer.WebDesign.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\ko\Microsoft.ReportViewer.WebDesign.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\pt\Microsoft.ReportViewer.WebDesign.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\ru\Microsoft.ReportViewer.WebDesign.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\zh-CHS\Microsoft.ReportViewer.WebDesign.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\zh-CHT\Microsoft.ReportViewer.WebDesign.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\zh-HANS\Microsoft.ReportViewer.WebDesign.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\zh-HANT\Microsoft.ReportViewer.WebDesign.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\de\Microsoft.ReportViewer.WebForms.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\es\Microsoft.ReportViewer.WebForms.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\fr\Microsoft.ReportViewer.WebForms.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\it\Microsoft.ReportViewer.WebForms.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\ja\Microsoft.ReportViewer.WebForms.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\ko\Microsoft.ReportViewer.WebForms.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\pt\Microsoft.ReportViewer.WebForms.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\ru\Microsoft.ReportViewer.WebForms.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\zh-CHS\Microsoft.ReportViewer.WebForms.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\zh-CHT\Microsoft.ReportViewer.WebForms.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\zh-HANS\Microsoft.ReportViewer.WebForms.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\zh-HANT\Microsoft.ReportViewer.WebForms.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\de\Microsoft.ReportViewer.WinForms.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\es\Microsoft.ReportViewer.WinForms.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\fr\Microsoft.ReportViewer.WinForms.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\it\Microsoft.ReportViewer.WinForms.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\ja\Microsoft.ReportViewer.WinForms.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\ko\Microsoft.ReportViewer.WinForms.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\pt\Microsoft.ReportViewer.WinForms.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\ru\Microsoft.ReportViewer.WinForms.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\zh-HANS\Microsoft.ReportViewer.WinForms.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\zh-HANT\Microsoft.ReportViewer.WinForms.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\de\MigraDoc.DocumentObjectModel.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\de\MigraDoc.Rendering.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\de\MigraDoc.RtfRendering.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\de\PdfSharp.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\de\PdfSharp.Charting.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\de\System.Spatial.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\es\System.Spatial.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\fr\System.Spatial.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\it\System.Spatial.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\ja\System.Spatial.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\ko\System.Spatial.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\ru\System.Spatial.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\zh-Hans\System.Spatial.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\zh-Hant\System.Spatial.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\de\Microsoft.ReportViewer.Common.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\es\Microsoft.ReportViewer.Common.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\fr\Microsoft.ReportViewer.Common.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\it\Microsoft.ReportViewer.Common.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\ja\Microsoft.ReportViewer.Common.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\ko\Microsoft.ReportViewer.Common.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\pt\Microsoft.ReportViewer.Common.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\ru\Microsoft.ReportViewer.Common.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\zh-HANS\Microsoft.ReportViewer.Common.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\zh-HANT\Microsoft.ReportViewer.Common.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\zh-HANS\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\bin\zh-HANT\Microsoft.ReportViewer.DataVisualization.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\obj\Debug\gHRM.Web.csproj.App.config
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\obj\Debug\gHRM.Web.csproj.AssemblyReference.cache
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\obj\Debug\gHRM.Web.Resource.resources
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\obj\Debug\gHRM.Web.Resource.bn.resources
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\obj\Debug\gHRM.Web.csproj.GenerateResource.cache
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\obj\Debug\gHRM.Web.csproj.CoreCompileInputs.cache
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\obj\Debug\bn\gHRM.Web.resources.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\obj\Debug\gHRM.Web.csproj.Up2Date
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\obj\Debug\gHRM.Web.dll
+E:\current works\dev\gHRM (2)\gHRM\gBanker.Web\obj\Debug\gHRM.Web.pdb

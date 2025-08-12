@@ -1,0 +1,66 @@
+﻿@model gHRM.Web.ViewModels.EducationDegreeViewModel
+
+@{
+    ViewBag.Title = "Education Degree Level Create";
+    Layout = "~/Views/Shared/_AdminLteLayout.cshtml";
+}
+
+@Html.ActionLink("Back to Degree Level List", "Index", null, new { @class = "btn btn-success btn-sm pull-right" })
+<br />
+<h2 class="page-title"> Education Degree Level Entry </h2>
+@using (Html.BeginForm("Create", "EmployeeDegree", FormMethod.Post, new { @class = "form-horizontal global-submit-form" }))
+{
+    @Html.AntiForgeryToken()
+    @Html.ValidationSummary(true, "", new { @class = "text-danger" })
+    <br />
+    <div class="row">
+        <div class="col-md-6">
+            <div class="form-group">
+                @Html.LabelFor(model => model.DegreeLevel, htmlAttributes: new { @class = "control-label  col-sm-4 required" })
+                <div class="col-sm-8">
+                    @Html.TextBoxFor(model => model.DegreeLevel, new { @class = "form-control", @autocomplete = "off" })
+                    @Html.ValidationMessageFor(model => model.DegreeLevel)
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="row">
+        <div class="col-md-6">
+            <div class="form-group">
+                @Html.LabelFor(model => model.DegreeCode, htmlAttributes: new { @class = "control-label  col-sm-4 required" })
+                <div class="col-sm-8">
+                    @Html.TextBoxFor(model => model.DegreeCode, new { @class = "form-control", @autocomplete = "off" })
+                    @Html.ValidationMessageFor(model => model.DegreeCode)
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="row">
+        <div class="col-md-6">
+            <div class="form-group">
+                @Html.LabelFor(model => model.DegreeName, htmlAttributes: new { @class = "control-label  col-sm-4 required" })
+                <div class="col-sm-8">
+                    @Html.EditorFor(model => model.DegreeName, new { htmlAttributes = new { @class = "form-control", @autocomplete = "off" } })
+                    @Html.ValidationMessageFor(model => model.DegreeName)
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="row">
+        <div class="col-md-10 col-md-offset-2">
+            <div class="form-group">
+                <div class="col-sm-8">
+                    <input type="submit" value="Save" id="btnSave" class="btn btn-primary" />
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="grid"></div>
+}
+
+
+@section Scripts {
+
+    @Scripts.Render("~/bundles/jqueryui")
+}

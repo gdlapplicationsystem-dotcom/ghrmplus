@@ -1,0 +1,276 @@
+﻿@model gHRM.Web.ViewModels.Inventory.ItemsViewModel
+
+@{
+    ViewBag.Title = "Item Update";
+    Layout = "~/Views/Shared/_AdminLteLayout.cshtml";
+}
+<style type="text/css">
+    th {
+        height: 40px;
+        vertical-align: top;
+        margin-top: 0px !important;
+        padding-top: 0px !important;
+    }
+
+    span.jtable-column-header-text {
+        margin-top: 0px !important;
+    }
+</style>
+
+@Html.ActionLink("Back to Item List", "Index", null, new { @class = "btn btn-success btn-sm pull-right" })
+&nbsp;
+<h2 class="page-title">Item Update</h2>
+<br />
+@using (Html.BeginForm("Edit", "Item", FormMethod.Post, new { enctype = "multipart/form-data", @class = "form-horizontal global-submit-form" }))
+{
+    @Html.AntiForgeryToken()
+    @Html.HiddenFor(model => model.Id)
+<div class="container-fluid">
+    <div class="row">
+        <div class="col-sm-6">
+            <div class="form-group">
+                @Html.LabelFor(model => model.CategoryId, new { @class = "control-label col-md-4 required" })
+                <div class="col-md-6">
+                    @*@Html.DropDownListFor(model => model.CategoryId, Model.CategoryList, new { @class = "form-control" })*@
+
+                    @*Partha Update - 02/07/2025*@
+                    @Html.DropDownListFor(model => model.CategoryId, Model.CategoryList, new { @class = "form-control", id = "CategoryId" })
+                    @Html.ValidationMessageFor(model => model.CategoryId, "", new { @class = "text-danger" })
+                </div>
+            </div>
+        </div>
+        <div class="col-sm-6">
+            <div class="form-group">
+                @Html.LabelFor(model => model.SubCategoryId, new { @class = "control-label col-md-4 required" })
+                <div class="col-md-6">
+                    @*@Html.DropDownListFor(model => model.SubCategoryId, Model.SubCategoryList, new { @class = "form-control" })*@
+
+                    @*Partha Update - 02/07/2025*@
+                    @Html.DropDownListFor(model => model.SubCategoryId, Model.SubCategoryList, new { @class = "form-control", id = "SubCategoryId" })
+                    @Html.ValidationMessageFor(model => model.SubCategoryId, "", new { @class = "text-danger" })
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="row">
+        <div class="col-sm-6">
+            <div class="form-group">
+                @Html.LabelFor(model => model.ManufacturerId, new { @class = "control-label col-md-4 required" })
+                <div class="col-md-6">
+                    @Html.DropDownListFor(model => model.ManufacturerId, Model.ManufacturerList, new { @class = "form-control" })
+                </div>
+            </div>
+        </div>
+        <div class="col-sm-6">
+            <div class="form-group">
+                @Html.LabelFor(model => model.GroupId, new { @class = "control-label col-md-4 required" })
+                <div class="col-md-6">
+                    @Html.DropDownListFor(model => model.GroupId, Model.ItemGroupList, new { @class = "form-control" })
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="row">
+        <div class="col-sm-6">
+            <div class="form-group">
+                @Html.LabelFor(model => model.TypeId, new { @class = "control-label col-md-4 required" })
+                <div class="col-md-6">
+                    @Html.DropDownListFor(model => model.TypeId, Model.ItemTypeList, new { @class = "form-control" })
+                </div>
+            </div>
+        </div>
+        <div class="col-sm-6">
+            <div class="form-group">
+                @Html.LabelFor(model => model.UnitId, new { @class = "control-label col-md-4 required" })
+                <div class="col-md-6">
+                    @Html.DropDownListFor(model => model.UnitId, Model.ItemUnitList, new { @class = "form-control" })
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="row">
+        <div class="col-sm-6">
+            <div class="form-group">
+                @Html.LabelFor(model => model.ItemName, new { @class = "control-label col-md-4 required" })
+                <div class="col-md-6">
+                    @Html.TextBoxFor(model => model.ItemName, new { @class = "form-control" })
+                </div>
+            </div>
+        </div>
+        <div class="col-sm-6">
+            <div class="form-group">
+                @Html.LabelFor(model => model.ItemNameLong, new { @class = "control-label col-md-4" })
+                <div class="col-md-6">
+                    @Html.TextBoxFor(model => model.ItemNameLong, new { @class = "form-control" })
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="row">
+        <div class="col-sm-6">
+            <div class="form-group">
+                @Html.LabelFor(model => model.ItemShortName, new { @class = "control-label col-md-4" })
+                <div class="col-md-6">
+                    @Html.TextBoxFor(model => model.ItemShortName, new { @class = "form-control" })
+                </div>
+            </div>
+        </div>
+        <div class="col-sm-6">
+            <div class="form-group">
+                @Html.LabelFor(model => model.ItemCode, new { @class = "control-label col-md-4" })
+                <div class="col-md-6">
+                    @Html.TextBoxFor(model => model.ItemCode, new { @class = "form-control", @readonly = "readonly" })
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="row" style="display: none;">
+        <div class="col-sm-6">
+            <div class="form-group">
+                @Html.LabelFor(model => model.ItemDetails, new { @class = "control-label col-md-4" })
+                <div class="col-md-6">
+                    @Html.TextBoxFor(model => model.ItemDetails, new { @class = "form-control" })
+                </div>
+            </div>
+        </div>
+        <div class="col-sm-6">
+            <div class="form-group">
+                @Html.LabelFor(model => model.StockQuantity, new { @class = "control-label col-md-4" })
+                <div class="col-md-6">
+                    @Html.TextBoxFor(model => model.StockQuantity, new { @class = "form-control" })
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="row" style="display: none;">
+        <div class="col-sm-6">
+            <div class="form-group">
+                @Html.LabelFor(model => model.MinStockLevel, new { @class = "control-label col-md-4" })
+                <div class="col-md-6">
+                    @Html.TextBoxFor(model => model.MinStockLevel, new { @class = "form-control" })
+                </div>
+            </div>
+        </div>
+        <div class="col-sm-6">
+            <div class="form-group">
+                @Html.LabelFor(model => model.MaxStockLevel, new { @class = "control-label col-md-4" })
+                <div class="col-md-6">
+                    @Html.TextBoxFor(model => model.MaxStockLevel, new { @class = "form-control" })
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="row" style="display: none;">
+        <div class="col-sm-6">
+            <div class="form-group">
+                @Html.LabelFor(model => model.ReOrderLevel, new { @class = "control-label col-md-4" })
+                <div class="col-md-6">
+                    @Html.TextBoxFor(model => model.ReOrderLevel, new { @class = "form-control" })
+                </div>
+            </div>
+        </div>
+        <div class="col-sm-6">
+            <div class="form-group">
+                @Html.LabelFor(model => model.MaxStockLevel, new { @class = "control-label col-md-4" })
+                <div class="col-md-6">
+                    @Html.TextBoxFor(model => model.MaxStockLevel, new { @class = "form-control" })
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="row" style="display: none;">
+        <div class="col-sm-6">
+            <div class="form-group">
+                @Html.LabelFor(model => model.BuyPrice, new { @class = "control-label col-md-4" })
+                <div class="col-md-6">
+                    @Html.TextBoxFor(model => model.BuyPrice, new { @class = "form-control" })
+                </div>
+            </div>
+        </div>
+        <div class="col-sm-6">
+            <div class="form-group">
+                @Html.LabelFor(model => model.RegularPrice, new { @class = "control-label col-md-4" })
+                <div class="col-md-6">
+                    @Html.TextBoxFor(model => model.RegularPrice, new { @class = "form-control" })
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="row" style="display: none;">
+        <div class="col-sm-6">
+            <div class="form-group">
+                @Html.LabelFor(model => model.SalePrice, new { @class = "control-label col-md-4" })
+                <div class="col-md-6">
+                    @Html.TextBoxFor(model => model.SalePrice, new { @class = "form-control" })
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row" style="display: none;">
+        <div class="col-sm-6">
+            <div class="form-group">
+                <label class="control-label col-sm-4">Is Show Stock?</label>
+                <div class="col-sm-7">
+                    <input type="checkbox" id="isShowStock" style="margin-top:12px;" />
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="row" style="display: none;">
+        <div class="col-sm-6">
+            <div class="form-group">
+                <label class="control-label col-sm-4">Is Manage Stock?</label>
+                <div class="col-sm-7">
+                    <input type="checkbox" id="IsManageStock" style="margin-top:12px;" />
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col-sm-12">
+            <div class="form-group form-action" style="padding:10px;margin:5px;">
+                <input type="submit" value="Update" id="btnUpdate" class="btn btn-success" onclick="UpdateItemManufacturer()" />
+            </div>
+        </div>
+    </div>
+</div>
+}
+
+@section Scripts {
+    @Scripts.Render("~/bundles/jqueryui")
+    @Scripts.Render("~/bundles/jtable")
+
+
+
+@*Partha Update - 02/07/2025*@
+<script type="text/javascript">
+    $(document).ready(function () {
+        $('#CategoryId').on('change', function () {
+            var selectedCatId = $(this).val();
+            var $subCategory = $('#SubCategoryId');
+
+            $subCategory.empty();
+            $subCategory.append($('<option>').val('').text('Loading...'));
+
+            $.ajax({
+                url: '/Item/GetSubCategory',
+                type: 'GET',
+                data: { catId: selectedCatId },
+                success: function (data) {
+                    $subCategory.empty();
+                    $subCategory.append($('<option>').val('').text('Please Select'));
+                    $.each(data, function (i, item) {
+                        $subCategory.append($('<option>').val(item.Value).text(item.Text));
+                    });
+                },
+                error: function () {
+                    $subCategory.empty();
+                    $subCategory.append($('<option>').val('').text('Error loading subcategories'));
+                }
+            });
+        });
+    });
+</script>
+}

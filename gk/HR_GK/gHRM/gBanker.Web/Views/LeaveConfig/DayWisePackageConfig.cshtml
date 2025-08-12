@@ -1,0 +1,269 @@
+﻿
+@{
+    ViewBag.Title = "Leave Configuration";
+    Layout = "~/Views/Shared/_AdminLteLayout.cshtml";
+}
+
+<script src="http://momentjs.com/downloads/moment.js?v=@gHRM.Core.Utilities.CommonHelper.DEV_VERSION()"></script>
+<script src="http://malsup.github.com/jquery.form.js?v=@gHRM.Core.Utilities.CommonHelper.DEV_VERSION()"></script>
+<link href="~/Content/css/bpopupStyle.css?v=@gHRM.Core.Utilities.CommonHelper.DEV_VERSION()" rel="stylesheet" />
+<script src="~/Scripts/jquery.bpopup.min.js?v=@gHRM.Core.Utilities.CommonHelper.DEV_VERSION()"></script>
+<style type="text/css">
+    table thead th {
+        padding: 1px 5px 5px 0
+    }
+
+    table tbody td {
+        padding: 1px 5px 5px 0
+    }
+
+    select {
+        padding: 3px;
+    }
+
+    #tbl {
+        background: #fff;
+    }
+
+
+    element.style {
+    }
+
+    #tbl {
+        background: #fff;
+    }
+
+    #tbl thead {
+        background: #0067ff;
+        color: #fff;
+    }
+
+    #tbl thead.table-bordered {
+        border: 1px solid #0067ff;
+    }
+
+    #tbl.table > thead > tr > th {
+        border-bottom: 1px solid #0067ff;
+    }
+
+    #tbl tbody.table-bordered {
+        border: 1px solid #ccc;
+    }
+
+    #tbl.table > tbody > tr > td {
+        padding: 4px 8px;
+        border-top: 1px solid #ccc;
+    }
+
+    #tbl.table > tbody > tr > td.layer-no {
+        padding: 10px;
+        width: 65px;
+    }
+</style>
+
+<script type="text/javascript">
+
+    function GridLoad() {
+        $("#grid").html("");
+        var dataSource = new kendo.data.DataSource({
+            type: "aspnetmvc-ajax",
+            pageSize: 25,
+            schema: {
+                data: "data", // records are returned in the "data" field of the response
+                total: "total" // total number of records is in the "total" field of the response
+            },
+            serverPaging: true,   // enable server paging
+            serverSorting: true,
+            serverFiltering: true,
+            transport: {
+                read: {
+                    url: '@Url.Action("LoadPackageXDay", "LeaveConfig", "http")',
+                    dataType: 'json',
+                }
+            }
+        });
+
+
+        $("#grid").kendoGrid({
+            dataSource: dataSource,
+            groupable: false,
+            reorderable: true,
+            filterable: true,
+            sortable: true,
+
+            selectable: false,
+            resizable: true,
+            pageable: {
+                refresh: true,
+                pageSizes: true,
+                buttonCount: 5
+            },
+            columns: [
+                 {
+                     field: "id",
+                     hidden: true,
+                     filterable: false
+                 },{
+                     field: "PackageName",
+                    title: "PackageName",
+                     filterable: true,
+                }
+                ,{
+                     field: "LayerNo",
+                    title: "LayerNo",
+                     filterable: true,
+                }
+                ,{
+                     field: "MinimumDay",
+                    title: "MinimumDay",
+                    // width: "120px",
+                     filterable: true,
+                },{
+                     field: "MaximumDay",
+                    title: "MaximumDay",
+                    // width: "120px",
+                     filterable: true,
+                }
+                ,{
+                     field: "LayerStatus",
+                    title: "LayerStatus",
+                     filterable: true,
+                },
+                {
+                    width: "50px",
+                    title: 'Action',
+                    template: function (data) {
+                        return "<a href='#' Onclick='InActive(" + '"' + data.id + '"' + ");'><i class='fa fa-close'</i></a>";
+                    }
+                }
+            ]
+        });
+    }
+    function reloadGrid() {
+        $('#grid').data('kendoGrid').dataSource.read();
+        $('#grid').data('kendoGrid').refresh();
+    }
+
+    function InActive(id) {
+        var data = GenerateAjaxRequist('/LeaveConfig/DayXPackageConfigDelete', JSON.stringify({ id: id }), "POST");
+        reloadGrid();
+        $("#dvMessage").attr('class', 'success');
+        $("#dvMessage").html(data.Message);
+        $("#dvMessage").show();
+        $("#dvMessage").toggle('fade', 1500);
+    }
+
+    $(document).ready(function () {
+        GridLoad();
+        var data = GenerateAjaxRequist('/LeaveConfig/GetPackage', null, "POST");
+        $("#NoOfLayer").blur(function () {
+            var noOfLayer = $(this).val();
+            var htm = "";
+            var statushtm = "<select name='LayerStatus' class='form-control'><option>Recommend</option><option>Approved</option></select>";
+            var packagehtm = "<select name='PackageID' class='form-control'>";
+            for (var i = 0; i < data.length; i++)
+                packagehtm += "<option value='"+data[i].PackageID+"'>"+data[i].PackageName+"</option>";
+            packagehtm+="</select>"
+            for (var i = 1; i <= noOfLayer; i++) {
+                htm+="<tr><td class='layer-no'>"+i+"</td><td>"+packagehtm+"</td><td>"+statushtm+"</td></tr>"
+            }
+            $("#tbl tbody").html(htm)
+        });
+
+        $("#btnSave").click(function (e) {
+            e.preventDefault();
+            $(this).hide()
+            var details = new Array();
+            $("#tbl tbody tr").each(function () {
+                var detailRow = {
+                    MinimumDay: $("#MinimumDay").val(),
+                    MaximumDay: $("#MaximumDay").val(),
+                    LayerNo:$(this).closest('tr').find('td').eq(0).text(),
+                    PackageID: $(this).closest('tr').find('td').eq(1).find("select[name='PackageID']").val(),
+                    LayerStatus: $(this).closest('tr').find('td').eq(2).find("select[name='LayerStatus']").val()
+                    };
+                    details.push(detailRow);
+            });
+            var result = "", msg = "", css = "failed";
+            var data = GenerateAjaxRequist('/LeaveConfig/DayXPackageConfigEntry', JSON.stringify({ model: details }), "POST");
+            if (data.Result == "OK") {
+                css = "success";
+                $("#MinimumDay,#MaximumDay,#NoOfLayer").val('');
+                $("#tbl tbody tr").html('')
+            }
+
+
+            $("#dvMessage").attr('class', css);
+            $("#dvMessage").html(data.Message);
+            $("#dvMessage").show();
+            $("#dvMessage").toggle('fade', 1500);
+            reloadGrid();
+            $(this).show();
+        });
+    });
+
+</script>
+
+
+&nbsp;
+<h2 class="page-title">Day wise Package Configuration</h2>
+&nbsp;
+@using (Html.BeginForm("DayXPackageConfigEntry", "LeaveConfig", FormMethod.Post, new { @class = "global-submit-form", @autocomplete = "off" }))
+{
+    @Html.AntiForgeryToken()
+
+    <div class="row">
+        <div class="col-md-4" style="margin-bottom: 10px;">
+            <div class="form-group row">
+                <label class="control-label col-sm-4 required">Minimum day</label>
+                <div class="col-sm-8">
+                    <input type="number" min="0" name="MinimumDay" id="MinimumDay" class="form-control" autocomplete="off" />
+                </div>
+            </div>
+            <div class="form-group row">
+                <label class="control-label col-sm-4 required">Maximum day</label>
+                <div class="col-sm-8">
+                    <input type="number" min="0" name="MaximumDay" id="MaximumDay" class="form-control" autocomplete="off" />
+                </div>
+            </div>
+            <div class="form-group row">
+                <label class="control-label col-sm-4 required">No of Layer</label>
+                <div class="col-sm-8">
+                    <input type="number" min="0" name="NoOfLayer" id="NoOfLayer" class="form-control" autocomplete="off" />
+                </div>
+            </div>
+        </div>
+        <div class="col-md-8">
+            <table id="tbl" class="table" width="100%">
+                <thead class="table-bordered">
+                    <tr>
+                        <th>Layer No</th>
+                        <th>Package</th>
+                        <th>Approval pattern</th>
+                    </tr>
+                </thead>
+                <tbody class="table-bordered"></tbody>
+            </table>
+        </div>
+        <div class="col-md-12">
+            <button type="button" class="btn btn-success pull-right" id="btnSave"> Save </button>
+        </div>
+    </div>
+}
+&nbsp;
+<div class="row">
+    <div class="col-md-12">
+        <div class="table-responsive">
+            <div id="grid"></div>
+        </div>
+    </div>
+</div>
+
+
+@section Scripts {
+
+    @Scripts.Render("~/bundles/jqueryui")
+    @Scripts.Render("~/bundles/jtable")
+    @Scripts.Render("~/bundles/alert")
+    <script src="~/Assets/js/app/CommonMethod.js?v=@gHRM.Core.Utilities.CommonHelper.DEV_VERSION()"></script>
+}

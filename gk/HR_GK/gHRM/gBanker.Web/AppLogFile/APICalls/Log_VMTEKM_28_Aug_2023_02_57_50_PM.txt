@@ -1,0 +1,2 @@
+http://103.26.136.33:9191/api/v1/health-center/api-id/282
+{"status":200,"object":{"id":541,"apiOfficeId":282,"name":"Jagorjholi Health Center (HC)","centerCode":"03.13","address":"কুমিল্লা","officeLevel":4,"firstLevel":"1000","secondLevel":"01010","thirdLevel":"04","fourthLevel":"03.13","fifthLevel":null,"officeTypeId":6,"createdAt":[2022,11,16,16,3,49,852000000],"lastUpdatedAt":[2022,11,16,16,3,49,852000000],"active":false}}

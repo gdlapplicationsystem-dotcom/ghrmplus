@@ -1,0 +1,2 @@
+http://158.178.224.106:9191/api/v1/health-center/api-id/34
+{"status":200,"object":{"id":520,"apiOfficeId":34,"name":"Saharail  Health Centre (HC)","centerCode":"0301","address":"PS: ???????, PS-EN:Singair, District:?????????, District-EN:Manikgonj","officeLevel":4,"firstLevel":"1000","secondLevel":"1001","thirdLevel":"03","fourthLevel":"0301","fifthLevel":null,"officeTypeId":6,"createdAt":null,"lastUpdatedAt":[2022,4,24,14,28,52,867000000],"active":true}}

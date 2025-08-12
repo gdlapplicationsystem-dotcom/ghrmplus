@@ -1,0 +1,2 @@
+http://103.26.136.124:9191/api/v1/health-center/api-id/19
+{"status":200,"object":{"id":341,"apiOfficeId":19,"name":"Ajgana Health Centre ","centerCode":"001","address":null,"officeLevel":4,"firstLevel":"1000","secondLevel":"01010","thirdLevel":"01","fourthLevel":"001","fifthLevel":null,"officeTypeId":6,"createdAt":null,"lastUpdatedAt":[2022,6,5,11,34,15,745000000],"active":true}}

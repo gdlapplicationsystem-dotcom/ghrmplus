@@ -1,0 +1,2 @@
+E:\Mahbub\HR_GK\gHRM\gBanker.Data\obj\Release\gHRM.Data.csproj.AssemblyReference.cache
+E:\Mahbub\HR_GK\gHRM\gBanker.Data\obj\Release\gHRM.Data.csproj.CoreCompileInputs.cache

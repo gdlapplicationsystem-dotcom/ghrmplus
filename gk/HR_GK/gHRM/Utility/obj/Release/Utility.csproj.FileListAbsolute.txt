@@ -1,0 +1,6 @@
+E:\Mahbub\HR_GK\gHRM\Utility\bin\Release\Utility.dll
+E:\Mahbub\HR_GK\gHRM\Utility\bin\Release\Utility.pdb
+E:\Mahbub\HR_GK\gHRM\Utility\obj\Release\Utility.csproj.AssemblyReference.cache
+E:\Mahbub\HR_GK\gHRM\Utility\obj\Release\Utility.csproj.CoreCompileInputs.cache
+E:\Mahbub\HR_GK\gHRM\Utility\obj\Release\Utility.dll
+E:\Mahbub\HR_GK\gHRM\Utility\obj\Release\Utility.pdb

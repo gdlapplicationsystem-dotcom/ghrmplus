@@ -1,0 +1,2 @@
+http://103.26.136.33:9191/api/v1/patient/patient-ids/card/087-2022051062/430
+{"status":200,"collection":[{"pid":"087-2022052207","fullName":"Suma(087-2022051062)","mobileNumber":"01712891347","id":2207}]}

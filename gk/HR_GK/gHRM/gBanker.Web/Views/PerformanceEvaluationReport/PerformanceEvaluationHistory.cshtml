@@ -1,0 +1,13 @@
+﻿@model gHRM.Web.ViewModels.PerformanceEvaluationViewModel
+@{
+    ViewBag.Title = "PerformanceEvaluationHistory";
+    var pvOfficeNevigation = new gHRM.Web.ViewModels.OfficeNevigationPartialViewModel();
+    pvOfficeNevigation.OfficeTypeList = Model.OfficeTypeList;
+    pvOfficeNevigation.ZoneList = Model.ZoneList;
+    pvOfficeNevigation.AreaList = Model.AreaList;
+    pvOfficeNevigation.UnitList = Model.UnitList;
+}
+
+<h2>PerformanceEvaluationHistory</h2>
+
+@Html.Partial("~/Views/Shared/_OfficeNevigationPane.cshtml", pvOfficeNevigation)

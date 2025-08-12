@@ -1,0 +1,76 @@
+﻿@model gHRM.Web.ViewModels.Cooperative.CooperativeConfigurationViewModel
+
+@{
+    ViewBag.Title = "Cooperative Configuration";
+    Layout = "~/Views/Shared/_AdminLteLayout.cshtml";
+}
+
+<div class="row">
+    <ol class="breadcrumb breadcrumb-arrow">
+        <li><a href="/CooperativeConfiguration">Cooperative Configuration</a></li>
+    </ol>
+</div>
+
+    &nbsp;
+<h2 class="page-title">Cooperative Configuration</h2>
+    &nbsp;
+<div class="container-fluid">
+    <div id="AjaxLoader" class="ajaxLoader"></div>
+    @using (Html.BeginForm("AddNew", "CooperativeConfiguration", FormMethod.Post, new { @role = "form", @class = "form-horizontal", @id = "add-or-edit-form" }))
+    {
+        @Html.ValidationSummary(true, "", new { @class = "text-danger" })
+        @Html.HiddenFor(model => model.CooperativeConfigurationId)
+           
+
+        <div class="row">
+            <div class="col-sm-6">
+                <div class="form-group">
+                    <label class="control-label col-sm-4 required"> Year </label>
+                    <div class="col-sm-8">
+                        @Html.DropDownListFor(model => model.CollectionYear, Model.YearList, new { @class = "form-control" })
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-sm-6">
+                <div class="form-group">
+                    <label class="control-label col-sm-4 required"> Month </label>
+                    <div class="col-sm-8">
+                        @Html.DropDownListFor(model => model.CollectionMonth, Model.MonthList, new { @class = "form-control" })
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="row">
+            <div class="col-sm-12">
+                <div class="form-group">
+                    <div class="form-group form-action" style="padding:10px;margin:5px;">
+                        <button type="button" class="btn btn-success" id="btnSearch">Search</button>
+                        &nbsp;
+                    </div>
+                </div>
+            </div>
+        </div>
+    }
+
+
+    <h2 class="page-title">Cooperative Configurations</h2><br>
+    <span class="text-blue"> Note: First Enter Collection Amount then Click Collect column button. you can also change this Collection Amount using Same Button. </span>
+   
+    <div class="grid-listing">
+        <!--To view Listings-->
+        <div id="grid"></div>
+    </div>
+
+</div>
+
+
+@section Scripts {
+    <script src="~/Assets/js/app/cooperative/cooperativeConfigurationManager.js?v=@gHRM.Core.Utilities.CommonHelper.DEV_VERSION()"></script>
+    @Scripts.Render("~/bundles/jqueryui")
+    @Scripts.Render("~/bundles/jtable")
+    @Scripts.Render("~/bundles/alert")
+}

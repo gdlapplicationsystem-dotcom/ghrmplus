@@ -1,0 +1,104 @@
+﻿@model gHRM.Web.ViewModels.PF.OrganizationSetupViewModel
+
+@{
+    ViewBag.Title = "Index";
+    Layout = "~/Views/Shared/_AdminLteLayout.cshtml";
+}
+
+<style>
+    .jtable > thead > tr {
+        height: 50px;
+    }
+</style>
+
+<script type="text/javascript">
+    $(document).ready(function () {
+
+       // loading organization
+        $('#grid2').jtable({
+            // title: 'Investor List',
+            paging: true,
+            pageSize: 5,
+            sorting: false,
+            defaultSorting: 'Name ASC',
+            actions: {
+                listAction: '/PFOrganizationSetup/GetOrganizationSetupList'
+            },
+            fields: {
+                Id: {
+                    key: true,
+                    list: false,
+                    create: false,
+                    edit: false
+                },
+                PFTypeName: {
+                    title: 'PF Type',
+                    width: '20%'
+                },
+                VoucherNo: {
+                    title: 'Voucher No',
+                    width: '10%'
+                },
+                YearStartDate: {
+                    title: 'Year Start Date',
+                    width: '10%'
+                },
+                YearEndDate: {
+                    title: 'Year End Date',
+                    width: '10%'
+                },
+                IsActive: {
+                    title: 'Active',
+                    width: '10%',
+                    display: function (data) {
+                        if (data.record.IsActive == true)
+                            return "Yes";
+                        if (data.record.IsActive == false)
+                            return "No";
+                    }
+                },                               
+                EditLink: {
+                    title: "Edit",
+                    width: '5%',
+                    display: function (data) {
+                        return "<div class='text-center'><a href='/PFOrganizationSetup/Edit/" + data.record.Id + "'><i title='edit' class='fa fa-pencil-square-o'></i></a></div>";
+                    }
+                }
+            }
+        });
+        reloadGrid2();
+        $("#filterColumn").change(function () {
+            if ($(this).val() === "ViewAll") {
+                $("#filterValue").val('');
+            }
+        });
+
+        function reloadGrid2() {
+            $('#grid2').jtable('load', { filterColumn: $('#filterColumn').val(), filterValue: $('#filterValue').val() });
+        }
+
+    });
+</script>
+
+@Html.ActionLink("Add Organization PF Setup", "Create", null, new { @class = "btn btn-success btn-sm pull-right" })
+&nbsp;
+<h2 class="page-title">Organization PF Setup List</h2>
+&nbsp;
+
+@using (Html.BeginForm())
+{
+    @Html.AntiForgeryToken()
+
+    <div class="form-horizontal">
+        @Html.ValidationSummary(true)     
+    </div>
+
+    <div class="row">
+        <div id="grid2">
+        </div>
+    </div>
+}
+
+@section Scripts {
+    @Scripts.Render("~/bundles/jqueryval")
+}

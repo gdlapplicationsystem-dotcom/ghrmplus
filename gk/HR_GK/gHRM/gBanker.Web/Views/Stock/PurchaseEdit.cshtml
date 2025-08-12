@@ -1,0 +1,472 @@
+﻿@model gHRM.Web.ViewModels.Inventory.PurchaseViewModel
+@{
+
+    Layout = "~/Views/Shared/_AdminLteLayout.cshtml";
+}
+<style type="text/css">
+
+    /* Just common table stuff. Really. */
+    #tblGrid {
+        border-collapse: collapse;
+        width: 100%;
+    }
+
+    th, td {
+        padding: -8px 0px;
+    }
+
+    th {
+        background: #edf4ff;
+    }
+
+    textarea {
+        resize: none;
+    }
+
+    /* Borders (if you need them) */
+    span.k-widget.k-autocomplete.k-header.form-control.k-state-default {
+        width: 100%;
+    }
+</style>
+<script type="text/javascript">
+    var sl = 0;
+    function DeleteRow(t, e) {
+        e.preventDefault();
+        t.parentElement.parentElement.remove()
+        sl = 0;
+        $("#tblGrid tbody tr").each(function () {
+            sl += 1;
+            $(this).closest('tr').find('td').eq(0).html(sl);
+        });
+
+    }
+    function validDecimalNumber(t, event) {
+        if ((event.keyCode < 48 || event.keyCode > 57) && event.keyCode != 46 && event.keyCode != 8) {
+            event.preventDefault();
+        }
+    }
+
+    function Calculation() {
+        var subtotal = 0;
+        $("#tblGrid tbody tr").each(function () {
+            var qty = $(this).closest('tr').find('td').eq(2).find("input[name='Quantity']").val();
+            qty = qty ? qty : 0;
+            var sale = $(this).closest('tr').find('td').eq(3).find("input[name='UnitPrice']").val();
+            sale = sale ? sale : 0;
+            var discount = $(this).closest('tr').find('td').eq(4).find("input[name='Discount']").val();
+            discount = discount ? discount : 0;
+            var total = (qty * sale) - discount;
+            $(this).closest('tr').find('td').eq(5).find("input[name='Total']").val(total);
+            subtotal += total;
+        });
+
+        $("#SubTotal").val(subtotal);
+        var disc = parseFloat($("#Discount").val() ? $("#Discount").val() : 0);
+        var carc = parseFloat($("#CarryingCost").val() ? $("#CarryingCost").val() : 0);
+        var due = subtotal - (disc + carc);
+        $("#TotalPrice").val(due)
+    }
+
+    function SupplierAutoComplete() {
+        $("#SupplierCode").kendoAutoComplete({
+            dataTextField: "SupplierName",
+            filter: "contains",
+            minLength: 3,
+            dataSource: new kendo.data.DataSource({
+                type: "aspnetmvc-ajax",
+                serverFiltering: true,
+                transport: {
+                    read: {
+                        url: "/Supplier/SupplierAutoComplete",
+                        dataType: 'json',
+                        data: function (options) {
+                            return { Term: options.filter.filters[0].value };
+                        }
+                    },
+                },
+                schema: { data: "data" }
+            }),
+            select: function (e) {
+                e.preventDefault()
+                var Item = this.dataItem(e.item.index());
+                $("#SupplierCode").val(Item.SupplierCode)
+                $("#SupplierName").val(Item.SupplierName)
+                $("#SupplierID").val(Item.SupplierID)
+            },
+            change: function (e) {
+                if (e.sender._oldText == "") {
+
+                }
+            }
+        });
+    }
+    function AutoComplete(TempId) {
+        $("[name='ItemName'][data-id='" + TempId + "']").kendoAutoComplete({
+            dataTextField: "ItemName",
+            filter: "contains",
+            minLength: 3,
+            dataSource: new kendo.data.DataSource({
+                type: "aspnetmvc-ajax",
+                serverFiltering: true,
+                transport: {
+                    read: {
+                        url: "/Item/AutocompleteItemForGJapan",
+                        dataType: 'json',
+                        data: function (options) {
+                            return { Term: options.filter.filters[0].value };
+                        }
+                    },
+                },
+                schema: { data: "data" }
+            }),
+            select: function (e) {
+                //debugger
+                var Item = this.dataItem(e.item.index());
+                var TempId = this.element.attr("data-id");
+                var Row = $("#tbody tr[data-id='" + TempId + "']");
+                Row.find("[name='ItemID']").val(Item.Id);
+            },
+            change: function (e) {
+                if (e.sender._oldText == "") {
+                    var TempId = this.element.attr("data-id");
+                    var Row = $("#tbody tr[data-id='" + TempId + "']");
+                    Row.find("[name='ItemID']").val('');
+                }
+            }
+        });
+    }
+
+
+    function hasDuplicates(array) {
+        return (new Set(array)).size !== array.length;
+    }
+
+     
+    $(document).ready(function () {
+        LoadDetail();
+        function LoadDetail() {
+         $.ajax({
+             url: "/Stock/PurchaseDetailsXId",
+             type: "GET",
+             data: { id: $("#Id").val() },
+             dataType: "json",
+             success: function (data) {
+                 $.each(data, function (key, val) {
+                     //debugger
+                     Page.AddRow(val.Id, val.ItemID, val.ItemCode,val.ItemName, val.Quantity, val.UnitPrice);
+                     //val.ItemID
+                     //val.Quantity
+                     //val.SalePrice
+                     //ItemCode
+                     //ItemName
+                     //(DetailId,itemID,itemCode,qty,unitPrice,salePrice)
+                     
+                 });
+                 //
+             },
+             error: function (err) {
+
+             }
+         });
+    }
+        SupplierAutoComplete();
+        $("#ReceiveDate,#ReferenceDate").datepicker(
+            {
+                dateFormat: "dd-M-yy",
+                showAnim: "scale",
+            });
+
+        var Page = {
+            TempId: 0,
+            GetNextTempId: function () {
+                Page.TempId++;
+                return Page.TempId;
+            },
+            Clear: function () {
+                sl = 0;
+                $("#tblGrid tbody,#tbody").html('');
+                $("input:not(#ReceiveNumber,#ReceiveDate)").val(0);
+                $("#ReceiveDate,#ReferenceDate,#ReceiveNumber,#ReferenceNo,#SupplierID,#SupplierCode,#SupplierName").val("");
+            },
+            AddRow: function (Id, ItemID, ItemCode,ItemName, Quantity, UnitPrice) {
+                var TempId = Page.GetNextTempId();
+                sl += 1;
+                $("#tbody").append("<tr data-id='" + TempId + "'><td class='grid-serial-no'>" + (sl) + "</td>" +
+                    "<td><input type='hidden' name='DetailID' value='" + Id + "'><input type='hidden' name='ItemID' value='" + ItemID + "'><input data-id='" + TempId + "' type='text' class='form-control input-sm' autocomplete='off' name='ItemName' value='" + ItemName + "' style='width: 300px;'/></td > " +
+                    "<td><input type='number' class='form-control input-sm' onkeypress='return validDecimalNumber(this,event);' name='Quantity' value='" + Quantity + "'/></td>" +
+                    "<td><input type='number' class='form-control input-sm' onkeypress='return validDecimalNumber(this,event);' name='UnitPrice' value='" + UnitPrice + "'/></td>" +
+                    "<td style='display:none'><input type='number' class='form-control input-sm' onkeypress='return validDecimalNumber(this,event);' name='Discount' value='0'/></td>" +
+                    "<td><input type='number' class='form-control input-sm' onkeypress='return validDecimalNumber(this,event);' name='Total' value='" + (Quantity * UnitPrice) + "' readonly='readonly'/></td>" +
+                    "<td><a href='javascript:;' id='btnDelete' onclick='DeleteRow(this,event)'><i class='fa fa-trash-o fa-2x'></i></a></td></tr>");
+                AutoComplete(TempId);
+                $("input[type='number']").bind("change keyup input", function () {
+                    Calculation()
+                });
+            }
+        };
+        $("#btnAddRow").click(function (e) {
+            e.preventDefault();
+            Page.AddRow(0,0,'','',0,0);
+        });
+        $("#Discount,#CarryingCost").bind("change keyup input", function () {
+            Calculation();
+        });
+        $("#Paid").change(function () {
+            //debugger
+            if ($("#TotalPrice").val() < $(this).val()) $(this).val('')
+        });
+        $("#btnClear").click(function () {
+            Page.Clear();
+            sl = 0;
+        });
+        $("#btnPurchase,#btnPurchaseAndPrint").click(function (e) {
+            e.preventDefault();
+            var isprint = false;
+            if ($(this).prop("id") == "btnPurchaseAndPrint") isprint = true;
+            var failed = "", success = "";
+            if (!$("#ReceiveDate").val()) failed = "Date is Required"
+            else if (!$("#ReceiveNumber").val()) failed = "Receive no is Required"
+            else if (!$("#ReferenceNo").val()) failed = "Reference no is Required"
+            else if (!$("#ReferenceDate").val()) failed = "Reference date is Required"
+            if (failed) {
+                $("#dvMessage").removeClass().addClass("failed").text(failed).show();
+                $("#dvMessage").delay(1000).fadeOut(1);
+            }
+            else {
+                var master = {
+                    Id: $("#Id").val(),
+                    ReceiveNumber: $("#ReceiveNumber").val(),
+                    ReceiveDate: $("#ReceiveDate").val(),
+                    ReferenceNo: $("#ReferenceNo").val(),
+                    ReferenceDate: $("#ReferenceDate").val(),
+                    Description: $("#Description").val(),
+                    SupplierID: $("#SupplierID").val(),
+                    SubTotal: $("#SubTotal").val(),
+                    CarryingCost: $("#CarryingCost").val(),
+                    Discount: $("#Discount").val(),
+                    TotalPrice: $("#TotalPrice").val(),
+                    Paid: $("#Paid").val(),
+                };
+                var details = new Array();
+                $("#tblGrid tbody tr").each(function () {
+                    var detailRow = {
+                        Id: $(this).closest('tr').find('td').eq(1).find("input[name='DetailID']").val(),
+                        ItemID: $(this).closest('tr').find('td').eq(1).find("input[name='ItemID']").val(),
+                        //ItemID: $(this).closest('tr').find('td').eq(1).find("input[name='ItemName']").val(),
+                        Quantity: $(this).closest('tr').find('td').eq(2).find("input[name='Quantity']").val(),
+                        UnitPrice: $(this).closest('tr').find('td').eq(3).find("input[name='UnitPrice']").val(),
+                        UnitDiscunt: $(this).closest('tr').find('td').eq(4).find("input[name='Discount']").val(),
+                        Total: $(this).closest('tr').find('td').eq(5).find("input[name='Total']").val(),
+                    };
+                    details.push(detailRow);
+                });
+                var result = "", msg = "", css = "failed";
+
+                if (details.filter(function (x) { return x.ItemID == 0 || !x.ItemID }).length > 0) msg = "Item properly not select";
+                else if (details.filter(function (x) { return x.Quantity == 0 || !x.Quantity }).length > 0) msg = "Quantity is required";
+                else if (details.filter(function (x) { return x.UnitPrice == 0 || !x.UnitPrice }).length > 0) msg = "Unit Price is required";
+                else if (hasDuplicates(details.map(function (value, index) { return value.ItemID; }))) msg = "Duplicate Item found";
+                if (msg) {
+                    $("#dvMessage").attr('class', css);
+                    $("#dvMessage").html(msg);
+                    $("#dvMessage").show();
+                    $("#dvMessage").toggle('fade', 2000);
+                }
+                else {
+                    $.ajax({
+                        url: "/Stock/PurchaseUpdate",
+                        type: "POST",
+                        data: { model: master, dModel: details },
+                        dataType: "json",
+                        success: function (resp) {
+                            $("#loading").hide();
+                            result = resp.Result;
+                            msg = resp.Message;
+                            if (result == "OK")
+                                css = "success";
+                            $("#dvMessage").attr('class', css);
+                            $("#dvMessage").html(msg);
+                            $("#dvMessage").show();
+                            if (result == "OK") {
+                                $("#dvMessage").toggle('fade', 1500);
+
+                                $("#btnClear").click();
+                                if (isprint)
+                                    window.open("/InventoryReport/GetPurchaseReport?id=" + resp.mid + "", 'mywindow', 'fullscreen=yes, scrollbars=auto');
+                                
+                            }
+                        },
+                        error: function (err) {
+                            $("#loading").hide();
+                            var msg = err.responseText;
+                            $("#dvMessage").attr('class', css);
+                            $("#dvMessage").html(msg);
+                            $("#dvMessage").show();
+                            //$("#dvMessage").toggle('fade',1500);
+                        }
+                    })
+                }
+
+                // StockOut
+            }
+        });
+    });
+</script>
+@Html.ActionLink("Back to list", "PurchaseDetail", "Stock", null, new { @class = "btn btn-success btn-sm pull-right" })
+<h2 class="page-title">Purchase</h2>
+<br />
+@using (Html.BeginForm("Purchase", "Stock", FormMethod.Post, new { enctype = "multipart/form-data", @class = "form-horizontal global-submit-form" }))
+{
+    @Html.AntiForgeryToken()
+    @Html.HiddenFor(model=>model.Id)
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-sm-3">
+                <div class="form-group">
+                    @Html.LabelFor(model => model.ReceiveNumber, new { @class = "control-label col-md-5 required" })
+                    <div class="col-md-7">
+                        @Html.TextBoxFor(model => model.ReceiveNumber, new { @class = "form-control", @readonly = "true" })
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-3">
+                <div class="form-group">
+                    @Html.LabelFor(model => model.ReceiveDate, new { @class = "control-label col-md-5 required" })
+                    <div class="col-md-7">
+                        @Html.TextBoxFor(model => model.ReceiveDate, new { @class = "form-control", @autocomplete = "off" })
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-3">
+                <div class="form-group">
+                    @Html.LabelFor(model => model.ReferenceNo, new { @class = "control-label col-md-5 required" })
+                    <div class="col-md-7">
+                        @Html.TextBoxFor(model => model.ReferenceNo, new { @class = "form-control", @autocomplete = "off" })
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-3">
+                <div class="form-group">
+                    @Html.LabelFor(model => model.ReferenceDate, new { @class = "control-label col-md-5 required" })
+                    <div class="col-md-7">
+                        @Html.TextBoxFor(model => model.ReferenceDate, new { @class = "form-control", @autocomplete = "off" })
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        <div class="row">
+            <div class="col-sm-6">
+                <div class="form-group">
+                    <label class="control-label col-md-2">Remark</label>
+                    <div class="col-md-10">
+                        @Html.TextAreaFor(model => model.Description, new { @class = "form-control", @style = "height: 35px;" })
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-sm-3">
+                <div class="form-group">
+                    <label class="control-label col-md-5">Supplier</label>
+                    <div class="col-md-7">
+                        <input type="text" id="SupplierCode" name="SupplierCode" class="form-control" autocomplete="off" placeholder="Supplier Code" />
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-3">
+                @Html.HiddenFor(model => model.SupplierID)
+                <div class="form-group">
+                    <div class="col-md-12">
+                        <input type="text" id="SupplierName" name="SupplierName" class="form-control" autocomplete="off" readonly="readonly" placeholder="Supplier name" />
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-md-12 col-sm-12">
+                <div class="col-md-10 col-sm-10">
+                    <table class="table table-striped responsive-utilities jambo_table bulk_action" id="tblGrid">
+                        <thead>
+                            <tr class="headings">
+                                <th class="column-title">Sl.</th>
+                                <th class="column-title" style="text-align:center;">Item</th>
+                                <th class="column-title" style="text-align:center;">Qty</th>
+                                <th class="column-title" style="text-align: center;">Unit Price</th>
+                                <th class="column-title" style="text-align: center;display:none">Discount</th>
+                                <th class="column-title" style="text-align: center;">Total</th>
+                                <th class="column-title"><a href='javascript:;' id='btnAddRow'><i class='fa fa-plus fa-2x'></i></a></th>
+                            </tr>
+                        </thead>
+                        <tbody id="tbody"></tbody>
+                    </table>
+                </div>
+                <div class="col-md-2 col-sm-2">
+                    <div class="row">
+                        <div class="">
+                            <div class="form-group">
+                                @Html.LabelFor(model => model.SubTotal, new { @class = "control-label col-md-5" })
+                                <div class="col-md-7">
+                                    @Html.TextBoxFor(model => model.SubTotal, new { @class = "form-control", @onkeypress = "return validDecimalNumber(this,event);", @readonly = "readonly" })
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="">
+                            <div class="form-group">
+                                @Html.LabelFor(model => model.Discount, new { @class = "control-label col-md-5", @autocomplete = "off" })
+                                <div class="col-md-7">
+                                    @Html.TextBoxFor(model => model.Discount, new { @class = "form-control", @onkeypress = "return validDecimalNumber(this,event);" })
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row" style="display:none">
+                        <div class="">
+                            <div class="form-group">
+                                @Html.LabelFor(model => model.CarryingCost, new { @class = "control-label col-md-5" })
+                                <div class="col-md-7">
+                                    @Html.TextBoxFor(model => model.CarryingCost, new { @class = "form-control", @onkeypress = "return validDecimalNumber(this,event);", @autocomplete = "off" })
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="">
+                            <div class="form-group">
+                                @Html.LabelFor(model => model.TotalPrice, new { @class = "control-label col-md-5" })
+                                <div class="col-md-7">
+                                    @Html.TextBoxFor(model => model.TotalPrice, new { @class = "form-control", @onkeypress = "return validDecimalNumber(this,event);", @readonly = "readonly" })
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="">
+                            <div class="form-group">
+                                @Html.LabelFor(model => model.Paid, new { @class = "control-label col-md-5" })
+                                <div class="col-md-7">
+                                    @Html.TextBoxFor(model => model.Paid, new { @class = "form-control", @onkeypress = "return validDecimalNumber(this,event);", @autocomplete = "off" })
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-md-8"></div>
+            <div class="col-md-4 text-right">
+                <button type="button" id="btnClear" class="btn btn-warning" style="display:none">Clear</button>&nbsp;&nbsp;&nbsp;&nbsp;
+                <button type="button" id="btnPurchase" class="btn btn-success">Update</button>&nbsp;&nbsp;&nbsp;&nbsp;
+                <button type="button" id="btnPurchaseAndPrint" class="btn btn-info">update & Print</button>
+            </div>
+        </div>
+    </div>
+}
+@section Scripts {
+    @Scripts.Render("~/bundles/jqueryui")
+    @Scripts.Render("~/bundles/jtable")
+    <script src="~/Assets/js/app/CommonMethod.js?v=@gHRM.Core.Utilities.CommonHelper.DEV_VERSION()"></script>
+}
+

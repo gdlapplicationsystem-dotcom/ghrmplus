@@ -1,0 +1,2 @@
+http://103.26.136.124:9191/api/v1/health-center/api-id/159
+{"status":200,"object":{"id":400,"apiOfficeId":159,"name":"Laharimohonpur health center (HC)","centerCode":"066","address":null,"officeLevel":4,"firstLevel":"1000","secondLevel":"01010","thirdLevel":"08","fourthLevel":"066","fifthLevel":null,"officeTypeId":6,"createdAt":null,"lastUpdatedAt":[2022,6,5,15,13,42,390000000],"active":true}}

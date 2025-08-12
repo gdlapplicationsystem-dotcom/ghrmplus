@@ -1,0 +1,2 @@
+http://158.178.224.106:9191/api/v1/health-center/api-id/14
+{"status":200,"object":{"id":509,"apiOfficeId":14,"name":"Grameen kalyan hoq-blu samajik hospital. (RO)","centerCode":"16","address":null,"officeLevel":3,"firstLevel":"1000","secondLevel":"01010","thirdLevel":"16","fourthLevel":"16","fifthLevel":null,"officeTypeId":5,"createdAt":null,"lastUpdatedAt":[2022,4,24,14,28,52,295000000],"active":true}}

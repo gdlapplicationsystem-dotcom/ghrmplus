@@ -1,0 +1,755 @@
+﻿@model gHRM.Web.ViewModels.Payroll.PRWorkAreaViewModel_Admin
+<div class="row">
+    <ol class="breadcrumb breadcrumb-arrow">
+        <li><a href="/PRProcess">PRProcess</a></li>
+        <li><a href="/PRProcess/MonthlySalaryApprove">MonthlySalaryApprove</a></li>
+    </ol>
+</div>
+
+@{
+    ViewBag.Title = "Payroll Process";
+    Layout = "~/Views/Shared/_AdminLteLayout.cshtml";
+}
+
+<script type="text/javascript">
+
+    function PrintSalaryBeforeApprovalReportPDF(year, month, officeTypeId, salaryApprovalDate) {
+        url = '/PRSalaryReport/PrintSalaryBeforeApprovalReportPDF?Year=' + year + '&Month=' + month + '&officeTypeId=' + 0 + '&salaryDate=' + salaryApprovalDate;
+        window.open(url, 'mywindow', 'fullscreen=yes, scrollbars=auto');
+    }
+
+    function PrintSalaryBeforeApprovalReportExel(year, month, officeTypeId, salaryApprovalDate) {
+        url = '/PRSalaryReport/PrintSalaryBeforeApprovalReportExel?Year=' + year + '&Month=' + month + '&officeTypeId=' + 0 + '&salaryDate=' + salaryApprovalDate;
+        window.open(url, 'mywindow', 'fullscreen=yes, scrollbars=auto');
+    }
+
+    function PrintRejectedEmployeesSalaryReportPDF(year, month) {
+        url = '/PRSalaryReport/PrintRejectedEmployeesSalaryReportPDF?Year=' + year + '&Month=' + month;
+        window.open(url, 'mywindow', 'fullscreen=yes, scrollbars=auto');
+    }
+
+    function PrintApprovedSalaryReportPDF(year, month) {
+        url = '/PRSalaryReport/PrintApprovedSalaryReportPDF?Year=' + year + '&Month=' + month;
+        window.open(url, 'mywindow', 'fullscreen=yes, scrollbars=auto');
+    }
+
+    function PrintApprovedSalaryReportExel(year, month) {
+        url = '/PRSalaryReport/PrintApprovedSalaryReportExel?Year=' + year + '&Month=' + month;
+        window.open(url, 'mywindow', 'fullscreen=yes, scrollbars=auto');
+    }
+
+
+    function MonthlyEmpSalaryReject(year, month, salaryApprovalDate, officeTypeId, officeId) {
+        $.ajax({
+            type: 'GET',
+            contentType: "application/json; charset=utf-8",
+            url: '@Url.Action("MonthlySalaryApprovalReject", "PRProcess", "http")', //Process1(string empType, string month, string Year1, string Process1Date )
+            data: { salaryMonth: month, salaryYear: year, salaryApprovalDate: salaryApprovalDate, officeTypeId: officeTypeId, officeId: officeId },
+            dataType: 'json',
+            async: true,
+            success: function (data) {
+                $.alert.open("Message", data);
+            },
+            error: function (request, status, error) {
+                $.alert.open("Message", "data");
+            }
+        });
+    }
+
+
+    function MonthlyEmpSalaryApproval(year, month, salaryApprovalDate, officeTypeId, officeId ) {
+        $("#AjaxLoader").show();
+        $.ajax({
+            type: 'GET',
+            contentType: "application/json; charset=utf-8",
+            url: '@Url.Action("MonthlySalaryApproveProcess", "PRProcess", "http")',
+            data: { salaryMonth: month, salaryYear: year, salaryApprovalDate: salaryApprovalDate, officeTypeId: officeTypeId, officeId: officeId },
+            dataType: 'json',
+            async: true,
+            success: function (data) {
+                $.alert.open("Message", data);
+                $("#AjaxLoader").hide();
+            },
+            error: function (request, status, error) {
+                $.alert.open("Message", "data");
+                $("#AjaxLoader").hide();
+            }
+        });
+
+    }// End of Function
+
+    function SummaryPreview(year, month, officeTypeId, officeId) {
+
+        $('#previewGridKendo').html("");
+        var dataSource = new kendo.data.DataSource({
+            type: "aspnetmvc-ajax",
+            pageSize: 25,
+            schema: {
+                data: "data", // records are returned in the "data" field of the response
+                total: "total" // total number of records is in the "total" field of the response
+            },
+            serverPaging: true,   // enable server paging
+            serverSorting: true,
+            serverFiltering: true,
+            transport: {
+                read: {
+                    //url: baseURL + '/ProcessCategory/GetProcessCategoryList?QueryOption=' + 1,
+                    url: '@Url.Action("SalarySummaryPreviewAfterSendForApproval", "PRProcess", "http")',
+                    dataType: 'json',
+                    data: { year: year, month: month, officeTypeId: officeTypeId, officeId: officeId }
+                }
+            }
+        });
+
+        $("#previewGridKendo").kendoGrid({
+            dataSource: dataSource,
+            groupable: false,
+            reorderable: true,
+            filterable: true,
+            sortable: true,
+
+            selectable: false,
+            resizable: true,
+            pageable: {
+                refresh: true,
+                pageSizes: true,
+                buttonCount: 5
+            },
+            columns: [
+                {
+                    field: "EmployeeId",
+                    hidden: true,
+                    filterable: false
+                },
+                {
+                    field: "EmployeeCode",
+                    title: "Code",
+                    width: "40px",
+                    filterable: true,
+                },
+                {
+                    field: "EmployeeName",
+                    title: "Name",
+                    width: "100px",
+                    filterable: true,
+                },
+                {
+                    field: "Department",
+                    title: "Department",
+                    width: "100px",
+                    filterable: true,
+                },
+                {
+                    field: "Designation",
+                    title: "Designation",
+                    width: "100px",
+                    filterable: true,
+                },
+                {
+                    field: "TotalEarning",
+                    title: "Total Earning",
+                    width: "50px",
+                    filterable: false,
+                },
+                {
+                    field: "TotalDeduction",
+                    title: "Total Deduction",
+                    width: "50px",
+                    filterable: false,
+                },
+                {
+                    field: "NetPayable",
+                    title: "Net Payable",
+                    width: "50px",
+                    filterable: false,
+                },
+            {
+                title: "HoldSalary",
+                width: "50px",
+                template: function (dataItem) {
+                    return "<a href='#' title='Hold Salary' OnClick='HoldSalary(" + dataItem.EmployeeId + ");'><i class='fa fa-pause'></i></a>";
+                }
+            }
+            ]
+        });
+    }
+
+    function HoldSalary(EmployeeId) {
+        if (EmployeeId > 0) {
+            var SalaryYear = $("#SalaryYear").val();
+            var SalaryMonth = $("#SalaryMonth").val();
+            $.alert.open('confirm', "Are you sure you want to Hold this Employee's salary ?", function (button) {
+                if (button == 'yes') {
+                    $.ajax({
+                        type: 'GET',
+                        contentType: "application/json; charset=utf-8",
+                        url: '@Url.Action("HoldSalaryFinalApproval", "PRProcess", "http")',
+                        data: { EmployeeId: EmployeeId, Year: SalaryYear, Month: SalaryMonth },
+                        dataType: 'json',
+                        async: false,
+                        success: function (data) {
+                            if (data.result == 0) {
+                                $.alert.open("success", data.message);
+                            }
+                            if (data.result == 1) {
+                                $('#previewGridKendo').jtable('load');
+                                //$('#grid2').jtable('load');
+                            }
+
+                        },
+                        error: function (request, status, error) {
+                            $.alert.open(request.statusText + "/" + request.statusText + "/" + error);
+                        }
+                    });
+                }
+                return true;
+            });
+        } else {
+            $.alert.open("Error", "Invalid Employee Id");
+        }
+    }
+
+    $(document).ready(function () {
+
+
+    var _OfficeTypeId = '@Model.OfficeTypeId';
+
+    if (parseInt(_OfficeTypeId) > 0) {
+        $("#OfficeTypeId").val(_OfficeTypeId).trigger('change');
+
+        if (parseInt(_OfficeTypeId) == 1) {
+            $("#PVHeadOfficeId").val('');
+        }
+        else if (parseInt(_OfficeTypeId) == 3) {
+            $("#PVProjectId").val('@Model.PVProjectId'); // ← provide value
+        }
+        else if (parseInt(_OfficeTypeId) == 4) {
+            $("#ZoneId").val('@Model.ZoneId');
+        }
+        else if (parseInt(_OfficeTypeId) == 5) {
+            $("#ZoneId").val('@Model.ZoneId').trigger('change');
+            $("#AreaId").val('');
+        }
+        else if (parseInt(_OfficeTypeId) == 6) {
+            $("#ZoneId").val('@Model.ZoneId').trigger('change');
+            $("#AreaId").val('@Model.AreaId').trigger('change');
+            $("#UnitId").val('@Model.UnitId');
+        }
+    } else {
+        $("#OfficeTypeId").val("");
+    }
+
+
+        // $("#ZoneDiv").hide();
+
+        //$("#OfficeTypeId").change(function () {
+        //    var OfficeTypeId = $("#OfficeTypeId").val();
+        //    if (OfficeTypeId == 4) {
+        //        $("#ZoneDiv").show();
+        //    } else {
+        //        $("#ZoneDiv").hide();
+        //    }
+
+        //    GetRelatedOfficeXOfficeType($(this).val())
+        //});
+
+
+        function GetRelatedOfficeXOfficeType(OfficeTypeId) {
+            if (OfficeTypeId > 0) {
+                $.ajax({
+                    type: 'GET',
+                    contentType: "application/json; charset=utf-8",
+                    url: '/PRProcess/GetRelatedOfficeXOfficeType',
+                    data: { OfficeTypeId: OfficeTypeId },
+                    dataType: 'json',
+                    async: false,
+                    success: function (data) {
+                        var htm = "";
+                        for (var i = 0; i < data.length; i++) {
+
+                            htm += "<option " + (data[1].Selected ? "Selected='Selected'" : "") + " value='" + data[i].Value + "'>" + data[i].Text + "</option>"
+                        }
+                        $("#OfficeId").html(htm)
+
+                    },
+                    error: function (request, status, error) {
+                        $.alert.open(request.statusText + "/" + request.statusText + "/" + error);
+                    }
+                });
+            }
+        }
+
+
+        $("#SalaryApprovalDate").datepicker(
+           {
+               dateFormat: "dd-M-yy",
+               showAnim: "scale",
+               changeMonth: true,
+               changeYear: true,
+               yearRange: "1920:2100"
+           });
+
+        $("#SalaryApprovalDate").datepicker('setDate', new Date());
+
+        $("#btnSummaryPreview").click(function () {
+            var year = $("#SalaryYear").val();
+            var month = $("#SalaryMonth").val();
+            var officeTypeId = $('#OfficeTypeId').val();
+            //var officeId = $('#OfficeId').val();
+
+            var officeId = '0';  // $('#OfficeId').val();
+
+            console.log(officeTypeId);
+            if (officeTypeId != "") {
+                if (officeTypeId == 1) {
+                    officeId = $("#PVHeadOfficeId").val();
+                } else if (officeTypeId == 3) {
+                    officeId = $("#PVProjectId").val();
+                }
+                else if (officeTypeId == 4) {
+                    officeId = $("#ZoneId").val();
+                }
+                else if (officeTypeId == 5) {
+                    officeId = $("#AreaId").val();
+                }
+                else if (officeTypeId == 6) {
+                    officeId = $("#UnitId").val();
+                    if (officeId == '0' || officeId == '') {
+                        officeId = $("#AreaId").val();
+                    }
+                }
+            }
+            console.log(officeId);
+
+            if (officeId == '')
+                officeId = 0;
+
+            if (year != "" && year != '0' && month != "" && month != '0' && officeTypeId != "" && officeTypeId != '0' ) {
+                SummaryPreview(year, month, officeTypeId, officeId);
+            } else {
+                $.alert.open("Error", "Please Insert Required Fields");
+            }
+        });
+
+        $("#btnMonthlySalaryReject").click(function () {
+
+            var year = $("#SalaryYear").val();
+            var month = $("#SalaryMonth").val();
+            var salaryRejectDate = $("#SalaryApprovalDate").val();
+
+            var officeTypeId = $('#OfficeTypeId').val();
+            //var officeId = $('#OfficeId').val();
+
+            var officeId = '0';  // $('#OfficeId').val();
+
+            console.log(officeTypeId);
+            if (officeTypeId != "") {
+                if (officeTypeId == 1) {
+                    officeId = $("#PVHeadOfficeId").val();
+                } else if (officeTypeId == 3) {
+                    officeId = $("#PVProjectId").val();
+                }
+                else if (officeTypeId == 4) {
+                    officeId = $("#ZoneId").val();
+                }
+                else if (officeTypeId == 5) {
+                    officeId = $("#AreaId").val();
+                }
+                else if (officeTypeId == 6) {
+                    officeId = $("#UnitId").val();
+                    if (officeId == '0' || officeId == '') {
+                        officeId = $("#AreaId").val();
+                    }
+                }
+            }
+            console.log(officeId);
+
+            if (officeId == '')
+                officeId = 0;
+
+
+            if (year != "" && year != '0' && month != "" && month != '0' && salaryRejectDate != "" && officeTypeId != "" && officeTypeId != '0' ) {
+                $.alert.open('confirm', "Are you sure you want to Reject salary?", function (button) {
+                    if (button == 'yes') {
+                        MonthlyEmpSalaryReject(year, month, salaryRejectDate, officeTypeId, officeId);
+                    }
+                });
+            } else {
+                $.alert.open("Error", "Please Insert Required Fields");
+            }
+        });
+
+        $("#btnMonthlySalaryApproval").click(function () {
+            var year = $("#SalaryYear").val();
+            var month = $("#SalaryMonth").val();
+            var officeTypeId = $("#OfficeTypeId").val();
+           // var officeId = $("#OfficeId").val();
+
+            var officeId = '0';  // $('#OfficeId').val();
+
+            console.log(officeTypeId);
+            if (officeTypeId != "") {
+                if (officeTypeId == 1) {
+                    officeId = $("#PVHeadOfficeId").val();
+                } else if (officeTypeId == 3) {
+                    officeId = $("#PVProjectId").val();
+                }
+                else if (officeTypeId == 4) {
+                    officeId = $("#ZoneId").val();
+                }
+                else if (officeTypeId == 5) {
+                    officeId = $("#AreaId").val();
+                }
+                else if (officeTypeId == 6) {
+                    officeId = $("#UnitId").val();
+                    if (officeId == '0' || officeId == '') {
+                        officeId = $("#AreaId").val();
+                    }
+                }
+            }
+            console.log(officeId);
+
+            if (officeId == '')
+                officeId = 0;
+
+            var salaryApprovalDate = $("#SalaryApprovalDate").val();
+            if (year != "" && year != '0' && month != "" && month != '0' && salaryApprovalDate != "" && officeTypeId != "" && officeTypeId != '0'  ) {
+                $.alert.open('confirm', "Are you sure you want to Approve salary?", function (button) {
+                    if (button == 'yes') {
+                        MonthlyEmpSalaryApproval(year, month, salaryApprovalDate, officeTypeId, officeId);
+                    }
+                });
+            }
+            else {
+                $.alert.open("Error", "Please Insert Required Fields");
+                return false;
+            }
+        });
+
+        $("#btnPrint").click(function () {
+            var type = $("#ReportType").val();
+            var year = $("#SalaryYear").val();
+            var month = $("#SalaryMonth").val();
+            var salaryApprovalDate = $("#SalaryApprovalDate").val();
+            var officeTypeId = $("#OfficeTypeId").val();
+
+            var officeId = '0';  // $('#OfficeId').val();
+
+            console.log(officeTypeId);
+            if (officeTypeId != "") {
+                if (officeTypeId == 1) {
+                    officeId = $("#PVHeadOfficeId").val();
+                } else if (officeTypeId == 3) {
+                    officeId = $("#PVProjectId").val();
+                }
+                else if (officeTypeId == 4) {
+                    officeId = $("#ZoneId").val();
+                }
+                else if (officeTypeId == 5) {
+                    officeId = $("#AreaId").val();
+                }
+                else if (officeTypeId == 6) {
+                    officeId = $("#UnitId").val();
+                    if (officeId == '0' || officeId == '') {
+                        officeId = $("#AreaId").val();
+                    }
+                }
+            }
+            console.log(officeId);
+
+            if (officeId == '')
+                officeId = 0;
+
+
+
+            if (type == "1") {
+                if (year != "" && year != '0' && month != "" && month != '0') {
+                    PrintSalaryBeforeApprovalReportPDF(year, month, officeTypeId, salaryApprovalDate);
+                } else {
+                    $.alert.open("Error", "Please Insert Required Fields");
+                }
+            }
+
+            if (type == "2") {
+                if (year != "" && year != '0' && month != "" && month != '0') {
+                    PrintSalaryBeforeApprovalReportExel(year, month, officeTypeId, salaryApprovalDate);
+                } else {
+                    $.alert.open("Error", "Please Insert Required Fields");
+                }
+            }
+
+            if (type == "3") {
+                if (year != "" && year != '0' && month != "" && month != '0') {
+                    PrintRejectedEmployeesSalaryReportPDF(year, month);
+                } else {
+                    $.alert.open("Error", "Please Insert Required Fields");
+                }
+            }
+
+            if (type == "4") {
+                if (year != "" && year != '0' && month != "" && month != '0') {
+                    PrintApprovedSalaryReportPDF(year, month);
+                } else {
+                    $.alert.open("Error", "Please Insert Required Fields");
+                }
+            }
+
+            if (type == "5") {
+                if (year != "" && year != '0' && month != "" && month != '0') {
+                    PrintApprovedSalaryReportExel(year, month);
+                } else {
+                    $.alert.open("Error", "Please Insert Required Fields");
+                }
+            }
+        });
+
+
+        $("#HeadOfficeDiv").hide();
+        $("#ProjectDiv").hide();
+        $("#ZoneDiv").hide();
+        $("#AreaDiv").hide();
+        $("#UnitDiv").hide();
+
+       // GetAllOfficeType();
+        //GetAllZoneOffice();
+
+        $("#OfficeTypeId").change(function () {
+
+            var officeType = $("#OfficeTypeId").val();
+            if (officeType != "") {
+                $("#ZoneId").val('');
+                $("#AreaId").html('<option value="">Please Select</option>');
+                $("#UnitId").html('<option value="">Please Select</option>');
+
+                if (officeType == 1) {
+                    GetHeadOfficeByOfficeType();
+                    $("#HeadOfficeDiv").show();
+
+                    $("#ProjectDiv").hide();
+                    $("#ZoneDiv").hide();
+                    $("#AreaDiv").hide();
+                    $("#UnitDiv").hide();
+                } else if (officeType == 3) { //project
+                    $("#HeadOfficeDiv").hide();
+
+                    GetProjectsByOfficeType();
+                    $("#ProjectDiv").show();
+                    $("#ZoneDiv").hide();
+                    $("#AreaDiv").hide();
+                    $("#UnitDiv").hide();
+
+                } else if (officeType == 4) { //zone
+                    $("#HeadOfficeDiv").hide();
+                    $("#ProjectDiv").hide();
+
+                    $("#AreaDiv").hide();
+                    $("#UnitDiv").hide();
+                    $("#ZoneDiv").show();
+                } else if (officeType == 5) { //area
+                    $("#HeadOfficeDiv").hide();
+                    $("#ProjectDiv").hide();
+                    $("#UnitDiv").show();
+
+                    $("#ZoneDiv").show();
+                    $("#AreaDiv").show();
+                } else if (officeType == 6) { //field
+                    $("#HeadOfficeDiv").hide();
+                    $("#ProjectDiv").hide();
+                    $("#UnitDiv").show();
+                    $("#ZoneDiv").show();
+                    $("#AreaDiv").show();
+                }
+            } else {
+                $("#HeadOfficeDiv").hide();
+                $("#ProjectDiv").hide();
+                $("#ZoneDiv").hide();
+                $("#AreaDiv").hide();
+                //$("#AreaId").html('<option value="">Please Select</option>');
+                $("#UnitDiv").hide();
+                //$("#UnitId").html('<option value="">Please Select</option>');
+            }
+        });
+
+
+        $("#ZoneId").change(function () {
+            var zoneId = $("#ZoneId").val();
+            var ddlArea = $("#AreaId");
+            var officeTypeId = $("#OfficeTypeId").val();
+
+            if (zoneId !== "" && (officeTypeId == 5 || officeTypeId == 6)) {
+                $('#AjaxLoader').show();
+
+                var url = '';
+                if (officeTypeId == 5) {
+                    url = '/Office/getAllAreaIdByZoneCode_login';
+                } else if (officeTypeId == 6) {
+                    url = '/Office/getAllAreaIdByZoneCode_login2';
+                }
+
+                $.ajax({
+                    type: "GET",
+                    url: url,
+                    data: {
+                        ZoneId: zoneId,
+                        loggedInOfficeId: parseInt("@SessionHelper.LoginUserOfficeID")
+                    },
+                    dataType: "json",
+                    success: function (data) {
+                        $('#AjaxLoader').hide();
+                        ddlArea.empty();
+                        if (data.length > 0) {
+                            $.each(data, function (i, option) {
+                                ddlArea.append('<option value="' + option.Value + '">' + option.Text + '</option>');
+                            });
+                            $('#AreaId').change();
+                        } else {
+                            ddlArea.append('<option value="">Please Select</option>');
+                        }
+                        $("#UnitId").html('<option value="">Please Select</option>');
+                    },
+                    error: function () {
+                        $('#AjaxLoader').hide();
+                        $.alert.open('error', 'Error fetching area list.');
+                    }
+                });
+            } else {
+                ddlArea.html('<option value="">Please Select</option>');
+                $("#UnitId").html('<option value="">Please Select</option>');
+            }
+        });
+
+
+
+            $("#AreaId").change(function () {
+                var areaId = $("#AreaId").val();
+                var ddlUnit = $("#UnitId");
+                var officeTypeId = $("#OfficeTypeId").val();
+
+                // Clear the dropdown initially
+                ddlUnit.html('');
+
+                if (areaId !== "" && (officeTypeId == 5 || officeTypeId == 6)) {
+                    $('#AjaxLoader').show();
+
+                    // Set correct URL based on officeTypeId
+                    var url = (officeTypeId == 6)
+                        ? '/Office/getAllUnitIdByAreaCode'
+                        : '/Office/getAllUnitIdByAreaCode_Region';
+
+                    $.ajax({
+                        type: "GET",
+                        url: url,
+                        data: { AreaId: areaId },
+                        dataType: "json",
+                        success: function (data) {
+                            $('#AjaxLoader').hide();
+                            if (data.length > 0) {
+                                $.each(data, function (i, option) {
+                                    ddlUnit.append('<option value="' + option.Value + '">' + option.Text + '</option>');
+                                });
+                            }
+                        },
+                        error: function () {
+                            $('#AjaxLoader').hide();
+                            $.alert.open('error', 'Error loading units.');
+                        }
+                    });
+                }
+            });
+
+
+        $("#SalaryYear").change(function () {
+            getGeneratedSalaryDate();
+        })
+
+        $("#SalaryMonth").change(function () {
+            getGeneratedSalaryDate();
+        })
+
+    });// End Document Rready
+
+
+
+    function getGeneratedSalaryDate() {
+        var month = $("#SalaryMonth").val();
+        var year = $("#SalaryYear").val();
+        if (!(month > 0 && year > 0)) {
+            return;
+        }
+
+        var salaryDay = $("#SalaryApprovalDate").val();
+       // const dateString = "30-Apr-2025";
+        var day = salaryDay.split("-")[0];
+        console.log(day); // Output: "30"
+
+        var monthName = $("#SalaryMonth option:selected").text();
+
+        if (monthName != "" && monthName != "Please Select") {
+            monthName = monthName.substring(0, 3);
+        }
+
+        var generatedDate = day + "-" + monthName + "-" + year;
+        $("#SalaryApprovalDate").val(generatedDate);
+    }
+
+</script>
+
+<h2 class="page-title">Monthly Salary Approve</h2>
+&nbsp;
+@using (Html.BeginForm())
+{
+    <div class="form-horizontal">
+        @Html.ValidationSummary(true, "", new { @class = "text-danger" })
+        <div class="container-fluid">
+
+            <div id="AjaxLoader" class="ajaxLoader"></div>
+
+            @Html.Partial("_SalaryApproveOfficePartial_admin", Model)
+
+            <div class="row">
+                <div class="col-sm-12">
+                    <div class="form-group">
+                        <div class="form-group form-action" style="padding-top:10px ;padding-left:10px;margin:5px;">
+                            <input type="button" value="Summary Before Approval" id="btnSummaryPreview" class="btn btn-primary" /> &nbsp;&nbsp;&nbsp;
+                            <input type="button" value="Salary Approve" id="btnMonthlySalaryApproval" class="btn btn-primary" /> &nbsp;&nbsp;&nbsp;
+                            <input type="button" value="Salary Reject" id="btnMonthlySalaryReject" class="btn btn-primary" /> &nbsp;&nbsp;&nbsp;
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="form-group form-action" style="padding:10px;margin:5px;">
+                </div>
+            </div>
+
+            <div class="row" style="display:none;">
+                <div class="col-sm-6">
+                    <div class="form-group">
+                        <label class="control-label col-sm-4">Report Type</label>
+                        <div class="col-md-8">
+                            @Html.DropDownListFor(model => model.ReportType, Model.ReportList, new { @class = "form-control" })
+                        </div>
+                    </div>
+                </div>
+                <div class="col-sm-2">
+                    <div class="form-group">
+                        <input type="button" id="btnPrint" value="Print" class="btn btn-primary" />
+                    </div>
+                </div>
+            </div>
+
+            <div class="box-content">
+                <div class="table-responsive">
+                    <div id="previewGridKendo"></div>
+                </div>
+            </div>
+
+        </div> <!--Main Container Fluid-->
+    </div> <!--Form Horizontal-->
+}
+
+
+@section Scripts {
+    @Scripts.Render("~/bundles/jqueryval")
+}

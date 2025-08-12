@@ -1,0 +1,2 @@
+http://103.26.136.124:9191/api/v1/health-center/api-id/14
+{"status":200,"object":{"id":337,"apiOfficeId":14,"name":"Grameen Kalyan Hoq-Bulu Samajik Hospital (RO)","centerCode":"17","address":null,"officeLevel":3,"firstLevel":"1000","secondLevel":"01010","thirdLevel":"17","fourthLevel":"17","fifthLevel":null,"officeTypeId":5,"createdAt":null,"lastUpdatedAt":[2022,5,25,10,45,10,750000000],"active":false}}

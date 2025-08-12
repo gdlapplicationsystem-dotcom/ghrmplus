@@ -1,0 +1,28 @@
+﻿
+@{
+    ViewBag.Title = "Requisition List";
+    Layout = "~/Views/Shared/_AdminLteLayout.cshtml";
+}
+
+<h2 class="page-title">Requisition List</h2>
+<br />
+<div>
+    @Html.AntiForgeryToken()
+    <div class="toggle-req-stat btn-group">
+        <button data-val="All" type="button" class="btn btn-success">All</button>
+        @foreach (string Item in ViewBag.RequisitionStatusList)
+        {
+            <button data-val="@Item" type="button" class="btn btn-primary">@Item</button>
+        }
+    </div>
+    <a class="btn btn-success" style="float: right;" href="/Requisition/Create" role="button">Add New</a>
+    <div id="req-grid"></div>
+</div>
+
+@section Scripts {
+    @Scripts.Render("~/bundles/jqueryval")
+    @Scripts.Render("~/bundles/jqueryui")
+    @Scripts.Render("~/bundles/gbUtility")
+    @Scripts.Render("~/bundles/jtable")
+    @Scripts.Render("/Scripts/Inventory/requisition.js?v=" + @gHRM.Core.Utilities.CommonHelper.DEV_VERSION())
+}

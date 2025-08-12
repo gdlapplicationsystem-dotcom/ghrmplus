@@ -1,0 +1,2 @@
+http://158.178.224.106:9191/api/v1/health-center/api-id/3
+{"status":200,"object":{"id":501,"apiOfficeId":3,"name":"Tangail (RO)","centerCode":"02","address":"PS: ???????, PS-EN:Tangalil, District:???????, District-EN:Tangail","officeLevel":3,"firstLevel":"1000","secondLevel":"01010","thirdLevel":"02","fourthLevel":"02","fifthLevel":null,"officeTypeId":5,"createdAt":null,"lastUpdatedAt":[2022,4,24,14,28,52,30000000],"active":true}}

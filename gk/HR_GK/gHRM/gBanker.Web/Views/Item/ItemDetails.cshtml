@@ -1,0 +1,231 @@
+﻿@model gHRM.Web.ViewModels.Inventory.ItemsViewModel
+
+@{
+    ViewBag.Title = "Index";
+    Layout = "~/Views/Shared/_AdminLteLayout.cshtml";
+}
+
+<style type="text/css">
+    .jtable > thead > tr {
+        height: 50px;
+        background: #12b8ee !important;
+        color: #FFFFFF !important;
+    }
+</style>
+
+
+<script type="text/javascript">
+    $(document).ready(function () {
+        LoadItemTypes();
+        $("#txtEffectiveDate").datepicker(
+            {
+                dateFormat: "dd-M-yy",
+                showAnim: "scale",
+                changeMonth: true,
+                changeYear: true,
+                yearRange: '1950:2050'
+            });
+        $("#btnEffectiveDate").click(function (e) {
+            e.preventDefault();
+            debugger
+                var dataObject = {
+                    ItemPriceSetID: 0,
+                    ItemID: $("#hdnUPitemID").val(),
+                    OfficeID: 0,
+                    UnitPrice: $("#txtUnitPrice").val(),
+                    EffectiveDate: $("#txtEffectiveDate").val()
+            };
+            $.ajax({
+                url: '@Url.Action("AddUnitPrice", "Common")',
+                type: "GET",
+                data:  dataObject ,
+                dataType: "json",
+                success: function (resp) {
+                    $("#hdnUPitemID,#txtUnitPrice,#txtEffectiveDate").val('')
+                    $('#dvUnitPriceModel').modal('hide');
+                },
+                error: function (err) {
+                }
+            })
+        });
+    });
+    function GetPopUp(id) {
+        //debugger;
+        $("#hdnUPitemID,#txtUnitPrice,#txtEffectiveDate").val('')
+        $("#hdnUPitemID").val(id);
+        $('#dvUnitPriceModel').modal('show');
+        $(".modal-backdrop").toggle()
+    }
+    function LoadItemTypes() {
+        var dataSource = new kendo.data.DataSource({
+            type: "aspnetmvc-ajax",
+            pageSize: 25,
+            schema: {
+                data: "data", // records are returned in the "data" field of the response
+                total: "total" // total number of records is in the "total" field of the response
+            },
+            serverPaging: true,   // enable server paging
+            serverSorting: true,
+            serverFiltering: true,
+            transport: {
+                read: {
+                    url: '@Url.Action("LoadItemDetails", "Item", "http")',
+                    dataType: 'json',
+                    //data: { FilterBy: filterBy, FilterValue: filterValue }
+                }
+            }
+        });
+
+        $("#grid").kendoGrid({
+            dataSource: dataSource,
+            //height: 600,
+            groupable: false,
+            reorderable: true,
+            filterable: true,
+            sortable: true,
+
+            selectable: false,
+            resizable: true,
+            pageable: {
+                refresh: true,
+                pageSizes: true,
+                buttonCount: 5
+            },
+            columns: [
+                 {
+                     field: "Id",
+                     hidden: true,
+                     filterable: false
+                 },
+               
+                 {
+                     width: "120px",
+                     field: "CategoryName",
+                     filterable: true,
+                     title: "Category Name"
+                 },
+                 {
+                     width: "120px",
+                     field: "SubcategoryName",
+                     title: "Sub Category Name"
+                 },
+                
+                {
+                    width: "80px",
+                    field: "ItemCode",
+                    title: "Item Code"
+                },
+                {
+                    width: "80px",
+                    field: "ItemName",
+                    title: "Item Name"
+                },
+                {
+                    width: "80px",
+                    field: "UnitName",
+                    title: "Unit Name"
+                },
+                
+                {
+                    width: "50px",
+                    title: 'Edit',
+                    template: function (data) {
+                        return "<a href='/Item/EditItem/" + data.Id + "'><i class='fa fa-pencil-square-o'></i></a>";
+                    }
+                },
+
+                {
+                    title: "Delete",
+                    width: "50px",
+                    template: function (data) {
+                        return "<a href='#' OnClick='ItemDelete(" + '"' + data.Id + '"' + ");'><i class='fa fa-trash-o'></i></a>";
+                    }
+                }
+            ]
+        });
+    }
+    function ItemDelete(Id) {
+        $.alert.open('confirm', 'Are you sure you want to delete this record?', function (button) {
+            if (button == 'yes') {
+                $.ajax({
+                    type: 'GET',
+                    contentType: "application/json; charset=utf-8",
+                    url: '@Url.Action("ItemDelete", "Item", "http")',
+                    data: { itemId: Id },
+                    dataType: 'json',
+                    async: true,
+                    success: function (response) {
+                        if (response.result = 1) {
+                            $.alert.open("Success", response.message);
+                            LoadItemTypes();
+                        }
+                        else {
+                            alert(response.message);
+                            $.alert.open("Error", response.message);
+                        }
+                    },
+                    error: function (request, status, error) {
+                        LoadItemTypes();
+                    }
+                });
+                return true;
+            }
+            else {
+                hiddenField.value = 'false';
+                return false;
+            }
+        });
+    }
+
+</script>
+
+@Html.ActionLink("Add Item", "ItemAdd", null, new { @class = "btn btn-success btn-sm pull-right" })
+&nbsp;
+<h2 class="page-title">Item List</h2>
+&nbsp;
+
+@using (Html.BeginForm())
+{
+    @Html.AntiForgeryToken()
+    <div id="grid">
+    </div>
+    @*Unit Price Add*@
+    <div class="modal fade" id="dvUnitPriceModel" tabindex="-1" role="dialog" aria-labelledby="dvUnitPriceModel" aria-hidden="true" data-backdrop="static" data-keyboard="false">
+        <div class="modal-dialog">
+            <input type="hidden" id="hdnUPitemID" />
+            <div class="modal-content">
+                <div class="modal-header">
+                    <button type="button" class="close" data-dismiss="modal">×</button>
+                    <h4 id="hUnitPrice"></h4>
+                </div>
+                <div class="modal-body">
+                    <fieldset>
+                        <div class="col-md-12 col-sm-12">
+                            <div class="row">
+                                <div class="col-md-6 col-sm-6">
+                                    <div class="form-group">
+                                        <label class="control-label">Unit Price</label>
+                                        <input type="number" id="txtUnitPrice" onkeyup="if (/\D/g.test(this.value)) this.value = this.value.replace(/\D/g,'')" placeholder="Unit Price" class="form-control" />
+                                    </div>
+                                </div>
+                                <div class="col-md-6 col-sm-6">
+                                    <div class="form-group">
+                                        <label class="control-label">Effective Date</label>
+                                        <input type="text" id="txtEffectiveDate" placeholder="Effective Date" class="form-control" />
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </fieldset>
+                </div>
+                <div class="modal-footer">
+                    <a href="#" class="btn btn-default" data-dismiss="modal">Cancel</a>
+                    <button type="button" class="btn btn-primary" id="btnEffectiveDate">Save</button>
+                </div>
+            </div>
+        </div>
+    </div>
+}
+@section Scripts {
+    @Scripts.Render("~/bundles/jqueryui")
+}

@@ -1,0 +1,2 @@
+http://158.178.224.106:9191/api/v1/health-center/api-id/225
+{"status":200,"object":{"id":389,"apiOfficeId":225,"name":"Kuchiyamora Health center (HC)","centerCode":"1204","address":"PS: ????????, PS-EN:N/A, District:????????, District-EN:N/A","officeLevel":4,"firstLevel":"1000","secondLevel":"1001","thirdLevel":"12","fourthLevel":"1204","fifthLevel":null,"officeTypeId":6,"createdAt":null,"lastUpdatedAt":[2022,4,24,14,29,0,56000000],"active":true}}

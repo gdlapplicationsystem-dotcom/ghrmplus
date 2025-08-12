@@ -1,0 +1,208 @@
+﻿
+@{
+    ViewBag.Title = "Category Setup";
+    Layout = "~/Views/Shared/_AdminLteLayout.cshtml";
+}
+
+
+<script type="text/javascript">
+    function GetByID(ids, status) {
+        if (status == 1) {
+            var data = GenerateAjaxRequist('/Common/GetByCategoryID?ids=' + ids + '&status=' + (status == 1 ? 'u' : 'd'), null, "POST");
+            $("#hdnCategoryID").val(data.Records.CategorySubCategoryID);
+            $("#txtCateName").val(data.Records.CategorySubCategoryName);
+            $("#txtCategoryInBangle").val(data.Records.NameInBangla);
+            $("#txtCateCode").val(data.Records.CateorSubCateCode);
+            $("#txtCateCode").prop("disabled", true)
+            $("#chkAutoGenerate").prop("disabled", true)
+            $("#btnSave").val("Update");
+        }
+        else if (status == 2) {
+            $.alert.open("confirm", "Delete this Category ?", function (x) {
+                if ("yes" == x) {
+                    var data = GenerateAjaxRequist('/Common/GetByCategoryID?ids=' + ids + '&status=' + (status == 1 ? 'u' : 'd'), null, "POST")
+                    $.alert.open("Success", data.message);
+                    reloadGrid();
+                }
+            });
+        }
+    }
+    $(document).ready(function () {
+        //NumericTextboxOnly("#txtCateCode");
+        $("#hdnCategoryID").val(0);
+        $("#chkAutoGenerate").on('click', function () {
+            var bool = false;
+            if ($(this).is(':checked'))
+                bool = true;
+            $("#txtCateCode").prop("disabled", bool);
+            if (true) $("#txtCateCode").val('');
+        });
+        $("#btnSave").on('click', function () {
+            var status = "";
+            if ($("#hdnCategoryID").val() == "0") status = "I";
+            else
+                status = "U";
+            if ($("#txtCateName").val()) {
+                var dataObject = {
+                    CategorySubCategoryID: $("#hdnCategoryID").val(),
+                    CategorySubCategoryName: $("#txtCateName").val(),
+                    NameInBangla: $("#txtCategoryInBangle").val(),
+                    CateorSubCateCode: $("#txtCateCode").val(),
+                    ParentCategoryID: 0,
+                    IsActive: true,
+                };
+                var data = GenerateAjaxRequist('/Common/CategorySetup?status=' + status + '&isAutoGenerate=' + $("#chkAutoGenerate").is(':checked'), JSON.stringify({ obj: dataObject }), "POST")
+                $.alert.open("Success", data.message);
+                if (0 == data.result) {
+                    return;
+                }
+                ClearFields();
+                $("#hdnCategoryID").val(0);
+                $("#btnSave").val("Save")
+                $("#chkAutoGenerate").prop("disabled", false)
+                if ($("#chkAutoGenerate").is(':checked'))
+                    $("#txtCateCode").prop("disabled", true);
+                else
+                    $("#txtCateCode").prop("disabled", false);
+                reloadGrid();
+
+            }
+            else $.alert.open("Error", "Category name Required");
+        });
+        LoadCategories();
+    });
+
+    function LoadCategories() {
+        var dataSource = new kendo.data.DataSource({
+            type: "aspnetmvc-ajax",
+            pageSize: 25,
+            schema: {
+                data: "data", // records are returned in the "data" field of the response
+                total: "total" // total number of records is in the "total" field of the response
+            },
+            serverPaging: true,   // enable server paging
+            serverSorting: true,
+            serverFiltering: true,
+            transport: {
+                read: {
+                    url: '/Common/LoadCategories',
+                    dataType: 'json'
+                }
+            }
+        });
+        $("#grid").kendoGrid({
+            dataSource: dataSource,
+            groupable: false,
+            reorderable: true,
+            filterable: true,
+            sortable: true,
+            selectable: false,
+            resizable: true,
+            pageable: {
+                refresh: true,
+                pageSizes: true,
+                buttonCount: 5
+            },
+            columns: [
+                {
+                    field: "CategorySubCategoryID",
+                    hidden: true,
+                    filterable: false
+                },
+                {
+                    width: "120px",
+                    field: "CateorSubCateCode",
+                    filterable: true,
+                    title: "Category Code"
+                },
+                {
+                    width: "120px",
+                    field: "CategorySubCategoryName",
+                    title: "Category Name"
+                },
+                {
+                    width: "120px",
+                    field: "NameInBangla",
+                    title: "Name In Bangla"
+                },
+                {
+                    width: "50px",
+                    title: 'Edit',
+                    template: function (data) {
+                        return "<div class='text-center'><a href='#' onclick='GetByID(" + data.CategorySubCategoryID + ",1)'><i class='fa fa-pencil-square-o'></i></a></div>";
+                    }
+                },
+                {
+                    title: "Delete",
+                    width: "50px",
+                    template: function (data) {
+                        return '<div class="text-center delete-link"><a href="#" onclick="GetByID(' + data.CategorySubCategoryID + ',2)"><i class="fa fa-trash-o"></i></a></div>';
+                    }
+                },
+            ]
+        });
+    }
+
+    function reloadGrid() {
+        $('#grid').data('kendoGrid').dataSource.read();
+        $('#grid').data('kendoGrid').refresh();
+    }
+</script>
+
+
+<h2 class="page-title">Category Info</h2>
+<br />
+<input type="hidden" id="hdnCategoryID" />
+
+<div class="container">
+    <div class="row">
+        <div class="col-sm-6">
+            <div class="form-group">
+                <label class="control-label col-sm-4 required">Category Code</label>
+                <div class="col-sm-6">
+                    <input type="text" class="form-control" id="txtCateCode" placeholder="Category Code" />
+                </div>
+            </div>
+        </div>
+        <input type="checkbox" id="chkAutoGenerate" /><label for="chkAutoGenerate"> Auto Generate</label>
+    </div>
+    <br />
+    <div class="row">
+        <div class="col-sm-6">
+            <div class="form-group">
+                <label class="control-label col-sm-4 required">Category Name</label>
+                <div class="col-sm-6">
+                    <input type="text" class="form-control" id="txtCateName" placeholder="Category name" />
+                </div>
+            </div>
+        </div>
+    </div>
+    <br />
+    <div class="row">
+        <div class="col-sm-6">
+            <div class="form-group">
+                <label class="control-label col-sm-4 required">Category Name(in Bangla)</label>
+                <div class="col-sm-6">
+                    <input type="text" id="txtCategoryInBangle" placeholder="Category name In Bangle" class="form-control" />
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="row">
+        <div class="col-sm-6">
+            <div class="form-group">
+                <input type="button" id="btnSave" value="Save" class="btn btn-success" />
+            </div>
+        </div>
+    </div>
+</div>
+
+<br />
+<div id="grid"></div>
+@section Scripts {
+    <script src="~/Assets/js/app/CommonMethod.js?v=@gHRM.Core.Utilities.CommonHelper.DEV_VERSION()"></script>
+    @Scripts.Render("~/bundles/jqueryui")
+    @Scripts.Render("~/bundles/jtable")
+}
+
+

@@ -1,0 +1,120 @@
+﻿@model gHRM.Web.ViewModels.PF.ProfitDeclarationViewModel
+
+@{
+    ViewBag.Title = "Index";
+    Layout = "~/Views/Shared/_AdminLteLayout.cshtml";
+}
+
+<style>
+    .jtable > thead > tr {
+        height: 50px;
+    }
+</style>
+
+<script type="text/javascript">
+
+    $(document).ready(function () {
+
+        $("#btnSearch").click(function () {
+            var year = $("#DeclarationYear").val();
+            if (year == "") {
+                $('#grid2').jtable('load', {});
+            }
+            $('#grid2').jtable('load', { id: year });
+        });
+
+        $('#grid2').jtable({            
+            paging: true,
+            pageSize: 5,
+            sorting: false,
+            defaultSorting: 'Name ASC',
+            actions: {
+                listAction: '/PFProfitDeclaration/GetProfitDeclarationList'
+            },
+            fields: {
+                DeclararionId: {
+                    key: true,
+                    list: false,
+                    create: false,
+                    edit: false
+                },
+                DeclararionId: {
+                    title: 'ID',
+                    width: '10%',
+                    visibility: 'hidden'
+                },
+                DeclarationYear: {
+                    title: 'Year',
+                    width: '15%'
+                },
+                Profit: {
+                    title: 'Profit',
+                    width: '20%'
+                },
+                ProfitRate: {
+                    title: 'Profit Rate',
+                    width: '20%'
+                },
+                InduceRate: {
+                    title: 'Induce Rate',
+                    width: '20%'
+                },
+                IsDeclared: {
+                    title: 'Is Declared',
+                    width: '10%',
+                    display: function (data) {
+                        if (data.record.IsDeclared == true)
+                            return "Yes";
+                        if (data.record.IsDeclared == false)
+                            return "No";
+                    }
+                },
+                EditLink: {
+                    title: "Edit",
+                    width: '5%',
+                    display: function (data) {
+                        return "<div class='text-center'><a href='/PFProfitDeclaration/Edit/" + data.record.DeclararionId + "'><i title='edit' class='fa fa-pencil-square-o'></i></a></div>";
+                    }
+                }
+            }
+        });
+
+        reloadGrid2();
+
+        $("#filterColumn").change(function () {
+            if ($(this).val() === "ViewAll") {
+                $("#filterValue").val('');
+            }
+        });
+
+        function reloadGrid2() {
+            $('#grid2').jtable('load', { filterColumn: $('#filterColumn').val(), filterValue: $('#filterValue').val() });
+        }
+
+    });
+</script>
+
+@*@Html.ActionLink("Add Profit Declaration", "Create", null, new { @class = "btn btn-success btn-sm pull-right" })*@
+&nbsp;
+<h2 class="page-title">Profit Declaration List</h2>
+&nbsp;
+
+@using (Html.BeginForm())
+{
+    @Html.AntiForgeryToken()
+    @*<div class="row">
+        <div class="form-group">
+            @Html.LabelFor(model => model.DeclarationYear, htmlAttributes: new { @class = "control-label col-md-2 required" })
+            <div class="col-sm-4">
+                @Html.EditorFor(model => model.DeclarationYear, new { htmlAttributes = new { @class = "form-control col-md-4", @Placeholder = "Declaration Year" } })
+                <br />
+            </div>
+            <input type="button" value="Search" id="btnSearch" class="btn btn-warning" />
+        </div>
+    </div>*@
+    <div id="grid2">
+    </div>
+}
+@section Scripts {
+    @Scripts.Render("~/bundles/jqueryui")
+}

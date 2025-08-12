@@ -1,0 +1,2 @@
+http://158.178.224.106:9191/api/v1/health-center/api-id/215
+{"status":200,"object":{"id":390,"apiOfficeId":215,"name":"Boiltili Health center (HC)","centerCode":"1105","address":"PS: ?????????, PS-EN:N/A, District:?????????, District-EN:N/A","officeLevel":4,"firstLevel":"1000","secondLevel":"01010","thirdLevel":"11","fourthLevel":"1105","fifthLevel":null,"officeTypeId":6,"createdAt":null,"lastUpdatedAt":[2023,10,18,12,40,38,752000000],"active":true}}

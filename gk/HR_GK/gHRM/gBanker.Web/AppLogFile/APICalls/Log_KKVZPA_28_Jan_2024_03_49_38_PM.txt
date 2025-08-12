@@ -1,0 +1,2 @@
+http://103.26.136.124:9191/api/v1/health-center/api-id/28
+{"status":200,"object":{"id":347,"apiOfficeId":28,"name":"Batazore Health Center (HC)","centerCode":"056","address":null,"officeLevel":4,"firstLevel":"1000","secondLevel":"01010","thirdLevel":"01","fourthLevel":"056","fifthLevel":null,"officeTypeId":6,"createdAt":null,"lastUpdatedAt":[2022,6,5,12,4,16,7000000],"active":true}}

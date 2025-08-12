@@ -1,0 +1,155 @@
+﻿@{
+    ViewBag.Title = "Stock In";
+    Layout = "~/Views/Shared/_AdminLteLayout.cshtml";
+
+    string ReceiveNo = null == ViewData["ReceiveNo"] ? "" : ViewData["ReceiveNo"].ToString();
+    string ReceiveDate = null == ViewData["ReceiveDate"] ? "" : ViewData["ReceiveDate"].ToString();
+    string ReceiveReference = null == ViewData["ReceiveReference"] ? "" : ViewData["ReceiveReference"].ToString();
+    string ReceiveReferenceNo = null == ViewData["ReceiveReferenceNo"] ? "" : ViewData["ReceiveReferenceNo"].ToString();
+    string ReceiveReferenceDate = null == ViewData["ReceiveReferenceDate"] ? "" : ViewData["ReceiveReferenceDate"].ToString();
+    string ManufacturerName = null == ViewData["ManufacturerName"] ? "" : ViewData["ManufacturerName"].ToString();
+    string PageTitle = "Stock In" + (ManufacturerName == "" ? "" : " from " + ManufacturerName);
+}
+
+<style type="text/css">
+    #tblGrid {
+        border-collapse: collapse;
+        width: 100%;
+    }
+
+    th, td {
+        padding: -8px 0px;
+    }
+
+    th {
+        background: #edf4ff;
+    }
+
+    textarea {
+        resize: none;
+    }
+
+    .stockin-auto-code {
+        display: inline-block;
+        width: 40px;
+    }
+</style>
+
+@Html.ActionLink("Back to list", "Index", "Stock", null, new { @class = "btn btn-success btn-sm pull-right" })
+<br />
+<h2 class="page-title">@PageTitle</h2>
+<br />
+<div class="container">
+    <div class="row">
+        <div class="col-sm-6">
+            <div class="form-group">
+                <label class="control-label col-sm-4 required">Receive Number</label>
+                <div class="col-sm-6">
+                    <input type="text" id="lblReceiveNumber" class="form-control" autocomplete="off" value="@ReceiveNo" @Html.Raw(ViewBag.Id > 0 ? "disabled" : "") />
+                </div>
+            </div>
+        </div>
+        <div class="col-sm-6">
+            <div class="form-group">
+                <label class="control-label col-sm-4 required">Receive Date</label>
+                <div class="col-sm-6">
+                    <input type="text" id="txtReceiveDate" class="form-control" autocomplete="off" value="@ReceiveDate" @Html.Raw(ViewBag.Id > 0 ? "disabled" : "") />
+                </div>
+            </div>
+        </div>
+    </div>
+    <br />
+    <div class="row">
+        <div class="col-sm-6">
+            <div class="form-group">
+                <label class="control-label col-sm-4 required">Receive Reference</label>
+                <div class="col-sm-6">
+                    @if (ViewBag.Id > 0)
+                    {
+                    <input type="text" class="form-control" value="@ReceiveReference" disabled/>
+                    }
+                    else
+                    {
+                    <select id="ddlReceiveReference" class="form-control" style="width:140px" autocomplete="off"></select>
+                    }
+                </div>
+            </div>
+        </div>
+        <div class="col-sm-6">
+            <div class="form-group">
+                <label class="control-label col-sm-4">Receive Reference Number</label>
+                <div class="col-sm-6">
+                    <input type="text" id="txtReceiveReferenceNumber" class="form-control" autocomplete="off" value="@ReceiveReferenceNo" @Html.Raw(ViewBag.Id > 0 ? "disabled" : "") />
+                </div>
+            </div>
+        </div>
+    </div>
+    <br />
+    <div class="row">
+        <div class="col-sm-6">
+            <div class="form-group">
+                <label class="control-label col-sm-4">Receive Reference Date</label>
+                <div class="col-sm-6">
+                    <input type="text" id="txtReceiveReferenceDate" class="form-control" autocomplete="off" value="@ReceiveReferenceDate" @Html.Raw(ViewBag.Id > 0 ? "disabled" : "") />
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row" style="margin-top: 10px;">
+    <table class="table table-striped responsive-utilities jambo_table bulk_action" id="tblGrid">
+        <thead>
+            <tr class="headings">
+                <th class="column-title">Sl.</th>
+                <th class="column-title required" style="text-align:center;">Item Name</th>
+                <th class="column-title required" style="text-align:center;">Quantity</th>
+                <th class="column-title required" style="text-align:center;">Purchase Price</th>
+                <th class="column-title required" style="text-align:center;">Sale Price</th>
+                <th class="column-title" style="text-align:center;">Mfg.Date</th>
+                <th class="column-title required" style="text-align:center;">Exp.Date</th>
+                <th class="column-title"><a href='javascript:;' id='btnAddRow'><i class='fa fa-plus fa-2x'></i></a></th>
+            </tr>
+        </thead>
+        <tbody id="tbody"></tbody>
+    </table>
+</div>
+<div class="row">
+    <div class="pull-right">
+        <label class="control-label" style="padding-right: 50px; font-size: 18px;">Total: <span id="PurchaseTotal" style="padding-left: 10px;">0.00</span></label>
+    @if (ViewBag.Id > 0)
+    {
+        <button type="button" id="btnSave" class="btn btn-success" onclick="Page.Save()">Update</button>
+    }
+    else
+    {
+        <button type="button" id="btnClear" class="btn btn-warning" onclick="Page.Clear()">Clear</button>@Html.Raw("&nbsp;&nbsp;")
+        <button type="button" id="btnSave" class="btn btn-success" onclick="Page.Save()">Stock In</button>
+    }
+    </div>
+</div>
+<br />
+<div class="row">
+    <div class="col-md-12">
+        <div></div>
+    </div>
+</div>
+<br />
+<br />
+<div class="row">
+    <div class="col-md-12">
+        <iframe id="ifrReport" width="520" height="300" frameBorder="0"></iframe>
+    </div>
+</div>
+@section Scripts {
+    <script>
+        var StockInId = @ViewBag.Id;
+        var ItemList = @Html.Raw(ViewBag.ItemList);
+        var SIDetailList = @Html.Raw(null == ViewBag.SIDetailList ? "[]" : ViewBag.SIDetailList);
+    </script>
+    @Scripts.Render("~/bundles/jqueryval")
+    @Scripts.Render("~/bundles/jqueryui")
+    @Scripts.Render("~/bundles/gbUtility")
+    <script src="~/Assets/js/app/CommonMethod.js?v=@gHRM.Core.Utilities.CommonHelper.DEV_VERSION()"></script>
+    @Scripts.Render("/Scripts/Inventory/stock-in.js?v=" + @gHRM.Core.Utilities.CommonHelper.DEV_VERSION())
+}

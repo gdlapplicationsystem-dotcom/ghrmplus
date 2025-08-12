@@ -1,0 +1,2 @@
+http://158.178.224.106:9191/api/v1/health-center/api-id/20
+{"status":200,"object":{"id":41,"apiOfficeId":20,"name":"Bastail  Health Centre (HC)","centerCode":"0202","address":"PS: ?????????, PS-EN:Mirzapur, District:UvsMvBj, District-EN:Tangail","officeLevel":4,"firstLevel":"1000","secondLevel":"1001","thirdLevel":"02","fourthLevel":"0202","fifthLevel":null,"officeTypeId":6,"createdAt":null,"lastUpdatedAt":[2022,4,24,14,28,52,454000000],"active":true}}

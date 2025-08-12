@@ -1,0 +1,2 @@
+http://103.26.136.124:9191/api/v1/health-center/api-id/230
+{"status":200,"object":{"id":454,"apiOfficeId":230,"name":"Pragpur Health center (HC)","centerCode":"184","address":"Pragpur","officeLevel":4,"firstLevel":"1000","secondLevel":"01010","thirdLevel":"12","fourthLevel":"184","fifthLevel":null,"officeTypeId":6,"createdAt":null,"lastUpdatedAt":[2024,1,23,16,58,59,916000000],"active":true}}

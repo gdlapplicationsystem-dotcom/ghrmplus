@@ -1,0 +1,2 @@
+http://103.26.136.33:9191/api/v1/health-center/api-id/201
+{"status":200,"object":{"id":430,"apiOfficeId":201,"name":"Atharobari Health Center (HC)","centerCode":"087","address":null,"officeLevel":4,"firstLevel":"1000","secondLevel":"01010","thirdLevel":"07","fourthLevel":"087","fifthLevel":null,"officeTypeId":6,"createdAt":null,"lastUpdatedAt":[2022,6,5,12,11,59,612000000],"active":true}}

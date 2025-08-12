@@ -1,0 +1,669 @@
+﻿@model gHRM.Web.ViewModels.SaleViewModel
+@{
+    Layout = "~/Views/Shared/_AdminLteLayout.cshtml";
+}
+<style type="text/css">
+
+    #tblGrid {
+        border-collapse: collapse;
+        width: 100%;
+    }
+
+    th, td {
+        padding: -8px 0px;
+    }
+
+    th {
+        background: #edf4ff;
+    }
+
+    textarea {
+        resize: none;
+    }
+
+    tbody {
+        text-align: center;
+    }
+
+    #tblItem thead, #tblItem tbody {
+        display: table;
+        table-layout: fixed;
+        width: 100%;
+    }
+
+    #tblItem tr {
+        display: table;
+        width: 100%;
+    }
+
+    #tblItem th, #tblItem td {
+        width: 50%;
+    }
+
+    #tblItem tbody tr:hover {
+        background: #ddd;
+        cursor: pointer;
+    }
+
+    #tblItem tbody {
+        display: block;
+        max-height: 100px;
+        overflow-y: auto;
+    }
+    /* Borders (if you need them) */
+    span.k-widget.k-autocomplete.k-header.form-control.k-state-default {
+        width: 100%;
+    }
+</style>
+<script type="text/javascript">
+
+    var sl = 0;
+    var Page = {
+        TempId: 0,
+        GetNextTempId: function () {
+            Page.TempId++;
+            return Page.TempId;
+        },
+        ClearMain: function () {
+            sl = 0;
+            $("#tblGrid tbody,#tbody").html('');
+            $("input:not(#InvoiceDate,#InvoiceNo)").val("");
+            $("#ItemName").text("");
+            $("#tblItem tbody").html('');
+        },
+        ClearItem: function () {
+            $("#ItemName").text("");
+            $("#ItemID,#ItemCode,#Quantity,#UnitPrice,#SalePrice").val("");
+            $("#tblItem tbody").html('');
+        },
+        DetailRow: function () {
+            var details = new Array();
+            $("#tblGrid tbody tr").each(function () {
+                var detailRow = {
+                    Id:$(this).find('td').eq(1).find("[name='DetailID']").val(),
+                    ItemID: $(this).find('td').eq(1).find("[name='ItemID']").val(),
+                    Quantity: $(this).find('td').eq(2).text(),
+                    UnitPrice: $(this).find('td').eq(3).text(),
+                    SalePrice: $(this).find('td').eq(4).text(),
+                    Total: $(this).find('td').eq(5).text(),
+                };
+                details.push(detailRow);
+            });
+            return details;
+        },
+        HasDuplicates: function (array) {
+            return (new Set(array)).size !== array.length;
+        },
+        AddRow: function (DetailId,itemID,itemCode,qty,unitPrice,salePrice) {
+            var TempId = Page.GetNextTempId();
+            sl += 1;
+            var priceobj=""
+            if ($("#IsService").prop('checked'))
+                priceobj = "<td id='tbUnitPrice'>" + unitPrice + "</td>"
+            else
+                priceobj = "<td id='tbUnitPrice' style='display: none;'>0</td>"
+            $("#tbody").append("<tr><td class='grid-serial-no'>" + sl + "</td>" +
+                "<td><input type='hidden' name='DetailID' value='"+DetailId+"'/><input type='hidden' name='ItemID' value='" + itemID + "'>" + itemCode + "</td > " +
+                "<td>" + qty + "</td>" +
+                priceobj +
+                "<td>" + salePrice + "</td>" +
+                "<td>" + (qty * salePrice) + "</td>" +
+                "<td><a href='javascript:;' id='btnDelete' onclick='DeleteRow(this,event)'><i class='fa fa-trash-o fa-2x'></i></a></td></tr>");
+            Calculation();
+        }
+    };
+
+
+    function DeleteRow(t, e) {
+        e.preventDefault();
+        t.parentElement.parentElement.remove()
+        sl = 0;
+        $("#tblGrid tbody tr").each(function () {
+            sl += 1;
+            $(this).closest('tr').find('td').eq(0).html(sl);
+        });
+        Calculation();
+    }
+    function validDecimalNumber(t, event) {
+        if ((event.keyCode < 48 || event.keyCode > 57) && event.keyCode != 46 && event.keyCode != 8) {
+            event.preventDefault();
+        }
+    }
+
+    function Calculation() {
+        var subtotal = 0;
+        $("#tblGrid tbody tr").each(function () {
+            var qty = $(this).closest('tr').find('td').eq(2).text();
+            qty = qty ? qty : 0;
+            var sale = $(this).closest('tr').find('td').eq(4).text();
+            sale = sale ? sale : 0;
+            var total = $(this).closest('tr').find('td').eq(5).text();
+            subtotal += parseFloat(total);
+        });
+        $("#SubTotal").val(subtotal);
+        var disc = parseFloat($("#SubtotalDiscount").val() ? $("#SubtotalDiscount").val() : 0);
+        var adj = parseFloat($("#AdjustmentAmount").val() ? $("#AdjustmentAmount").val() : 0);
+        $("#NetAmount").val(subtotal - disc);
+        $("#PayableAmount").val(subtotal - (disc + adj))
+        var paid = parseFloat($("#PaidAmount").val() ? $("#PaidAmount").val() : 0);
+        var due = subtotal - (disc + adj);
+        if ((paid - due) > 0)
+            $("#ReturnAmount").val(paid - due);
+        else
+            $("#ReturnAmount").val(0)
+    }
+     function LoadDetail() {
+         $.ajax({
+             url: "/Stock/SaleDetailsXId",
+             type: "GET",
+             data: { id: $("#Id").val() },
+             dataType: "json",
+             success: function (data) {
+                 $.each(data, function (key, val) {
+                     
+                     Page.AddRow(val.Id, val.ItemID, val.ItemCode, val.Quantity, val.SalePrice, val.SalePrice);
+                     //val.ItemID
+                     //val.Quantity
+                     //val.SalePrice
+                     //ItemCode
+                     //ItemName
+                     //(DetailId,itemID,itemCode,qty,unitPrice,salePrice)
+                     
+                 });
+                 //
+             },
+             error: function (err) {
+
+             }
+         });
+    }
+
+
+    $(document).ready(function () {
+        LoadDetail();
+        $("#InvoiceDate").datepicker(
+            {
+                dateFormat: "dd-M-yy",
+                showAnim: "scale",
+            });
+
+        $("#IsService").click(function () {
+            $("#tbody").html('');
+            if (!$(this).prop('checked'))
+                $("#thUnitPrice,#tbUnitPrice").hide();
+            else
+                $("#thUnitPrice,#tbUnitPrice").show();
+        });
+
+        /* Auto Complete */
+        $("#CustomerCode,#ItemCode").blur(function () {
+            if (!$(this).val()) {
+                //if ($(this).prop("id") == "CustomerCode" && $("#CustomerID").val())
+                //    $("#CustomerID,#CustomerName,#Contact_Number,#Contact_Address").val("");
+                if ($(this).prop("id") == "ItemCode") {
+                    $("#ItemCode,#ItemID").val('')
+                    $("#ItemName").text('');
+                    $("#tblItem tbody").html('');
+                }
+            }
+        });
+        $("#CustomerCode").kendoAutoComplete({
+            dataTextField: "Contact_Number",
+            filter: "contains",
+            minLength: 3,
+            dataSource: new kendo.data.DataSource({
+                type: "aspnetmvc-ajax",
+                serverFiltering: true,
+                transport: {
+                    read: {
+                        url: '@Url.Action("CustomerSearch2", "Customer", "http")',
+                        dataType: 'json',
+                        data: function (options) {
+                            return { prefix: options.filter.filters[0].value };
+                        }
+                    },
+                },
+                schema: { data: "data" }
+            }),
+            select: function (e) {
+                e.preventDefault()
+
+                var Item = this.dataItem(e.item.index());
+
+                $("#CustomerCode").val(Item.Contact_Number)
+                $("#CustomerID").val(Item.Id)
+                $("#CustomerName").val(Item.Name)
+                $("#Contact_Number").val(Item.Contact_Number)
+                $("#Contact_Address").val(Item.Contact_Address)
+            },
+            change: function (e) {
+                if (e.sender._oldText == "") {
+
+                }
+            }
+        });
+
+        $("#ItemCode").kendoAutoComplete({
+            dataTextField: "ItemCodeName",
+            filter: "contains",
+            minLength: 3,
+            dataSource: new kendo.data.DataSource({
+                type: "aspnetmvc-ajax",
+                serverFiltering: true,
+                transport: {
+                    read: {
+                        url: '@Url.Action("AutocompleteItemXCodeForGJapan", "Item", "http")',
+                        dataType: 'json',
+                        data: function (options) {
+                            return { Term: options.filter.filters[0].value };
+                        }
+                    },
+                },
+                schema: { data: "data" }
+            }),
+            select: function (e) {
+                e.preventDefault()
+                var Item = this.dataItem(e.item.index());
+                $("#ItemCode").val(Item.ItemCode)
+                $("#ItemID").val(Item.Id)
+                $("#ItemName").text(Item.ItemName)
+                GetItemDetails(Item.Id);
+            },
+            change: function (e) {
+                if (e.sender._oldText == "") {
+                    $("#ItemID").val("")
+                    $("#ItemName").text("");
+                    $("#tblItem tbody").html('');
+                }
+            }
+        });
+
+        /* Auto Complete */
+        function GetItemDetails(itemID) {
+            var data = GenerateAjaxRequist('/Item/UnitPriceXCurrentQuantity', JSON.stringify({ itemid: itemID }), "POST");
+            var htm = "";
+            if (data.length > 0) {
+                //
+                for (var i = 0; i <data.length; i++) {
+                    htm += "<tr><td>" + data[i].CurrentQuantity + "</td><td>" + data[i].UnitPrice+"</td></tr>"
+                }
+            }
+            $("#tblItem tbody").html(htm);
+            $("#tblItem tbody tr").click(function () {
+                var uPrice = $(this).find("td").eq(1).text();
+                $("#UnitPrice").val(uPrice)
+                $("#SalePrice").val(uPrice)
+            });
+        }
+
+        $("#btnAdd").click(function (e) {
+            e.preventDefault();
+            if ($("#Quantity").val() > 0 && $("#SalePrice").val() > 0 && $("#ItemID").val() > 0 && $("#ItemCode").val()) {
+                var arr = Page.DetailRow();
+                if (arr.filter(function (x) { return x.ItemID == $("#ItemID").val() }).length == 0) {
+                    var qty=0
+                    $("#tblItem tbody tr").each(function () {
+                        qty += parseInt($(this).find("td").eq(0).text())
+                    });
+                    if (qty >= $("#Quantity").val()) {
+                        Page.AddRow(0,$("#ItemID").val(), $("#ItemCode").val(), $("#Quantity").val()
+                            , ($("#UnitPrice").val() ? $("#UnitPrice").val() : 0)
+                            , $("#SalePrice").val());
+                        Page.ClearItem();
+                    }
+                    else {
+                        $("#dvMessage").attr('class', "failed");
+                        $("#dvMessage").html("Quantity check");
+                        $("#dvMessage").show();
+                        $("#dvMessage").toggle('fade', 2000);
+                    }
+                }
+            }
+        });
+        $("#SubtotalDiscount,#AdjustmentAmount,#PaidAmount").bind("change keyup input", function () {
+            Calculation();
+        });
+
+        $("#btnClear").click(function (e) {
+            e.preventDefault();
+            Page.ClearMain();
+        });
+        $("#btnSale,#btnSaleAndPrint").click(function (e) {
+            e.preventDefault();
+            $("#loading").show();
+            var isprint = false;
+            if ($(this).prop("id") == "btnSaleAndPrint") isprint = true;
+            var failed = "", success = "";
+            if (!$("#InvoiceNo").val()) failed = "Invoice No is Required"
+            else if (!$("#InvoiceDate").val()) failed = "Date is Required"
+            if (failed) {
+                $("#dvMessage").removeClass().addClass("failed").text(failed).show();
+                $("#dvMessage").delay(1000).fadeOut(1);
+                $("#loading").hide();
+            }
+            else {
+                var master = {
+                    ID:$("#Id").val(),
+                    InvoiceDate: $("#InvoiceDate").val(),
+                    InvoiceNo: $("#InvoiceNo").val(),
+                    CustomerID: $("#CustomerID").val(),
+                    SubTotal: $("#SubTotal").val(),
+                    SubtotalDiscount: $("#SubtotalDiscount").val(),
+                    PayableAmount: $("#PayableAmount").val(),
+                    AdjustmentAmount: $("#AdjustmentAmount").val(),
+                    PaidAmount: $("#PaidAmount").val(),
+                    ReturnAmount: $("#ReturnAmount").val(),
+                    IsService: $("#IsService").prop('checked'),
+                    VehicleNo:$("#VehicleNo").val(),
+                    JobCard:$("#JobCard").val()
+
+                };
+                var customer = {
+                    CustomerId: $("#CustomerID").val(),
+                    Name: $("#CustomerName").val(),
+                    MobileNo:$("#Contact_Number").val() ,
+                    Address: $("#Contact_Address").val()
+                };
+                var result = "", msg = "", css = "failed";
+                var details = Page.DetailRow();
+                if (details.filter(function (x) { return x.ItemID == 0 || !x.ItemID }).length>0) msg = "Item properly not select";
+                else if (details.filter(function (x) { return x.Quantity == 0 || !x.Quantity }).length > 0) msg = "Quantity is required";
+                else if (details.filter(function (x) { return x.SalePrice == 0 || !x.SalePrice }).length > 0) msg = "Sale Price is required";
+                else if (Page.HasDuplicates(details.map(function (value, index) { return value.ItemID; }))) msg = "Duplicate Item found";
+                if (msg) {
+                    $("#dvMessage").attr('class', css);
+                    $("#dvMessage").html(msg);
+                    $("#dvMessage").show();
+                    $("#dvMessage").toggle('fade', 2000);
+                    $("#loading").hide();
+                }
+                else {
+                    $.ajax({
+                        url: "/Stock/SaleUpdate",
+                        type: "POST",
+                        data: { model: master, dModel: details,mCustomer:customer },
+                        dataType: "json",
+                        success: function (resp) {
+                            $("#loading").hide();
+                            result = resp.Result;
+                            msg = resp.Message;
+                            if (result == "OK")
+                                css = "success";
+                            $("#dvMessage").attr('class', css);
+                            $("#dvMessage").html(msg);
+                            $("#dvMessage").show();
+                            if (result == "OK") {
+                                $("#dvMessage").toggle('fade', 1500);
+
+                                $("#btnClear").click();
+                                if (isprint)
+                                    window.open("/InventoryReport/GetSaleReport?id=" + resp.mid+"", 'mywindow', 'fullscreen=yes, scrollbars=auto');
+                                var data = GenerateAjaxRequist('/Stock/InvoiceNoGenerate', { perfix: 'S' }, "GET");
+                                $("#InvoiceNo").val(data);
+                            }
+                        },
+                        error: function (err) {
+                            $("#loading").hide();
+                            var msg = err.responseText;
+                            $("#dvMessage").attr('class', css);
+                            $("#dvMessage").html(msg);
+                            $("#dvMessage").show();
+                        }
+                    })
+                }
+            }
+        });
+
+
+    });
+</script>
+@Html.ActionLink("Back to list", "SaleDetail", "Stock", null, new { @class = "btn btn-success btn-sm pull-right" })
+<h2 class="page-title">Sale</h2>
+<br />
+@using (Html.BeginForm("Sale", "Stock", FormMethod.Post, new { enctype = "multipart/form-data", @class = "form-horizontal global-submit-form" }))
+{
+    @Html.AntiForgeryToken()
+    @Html.HiddenFor(model => model.Id)
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-sm-4">
+                <div class="form-group">
+                    @Html.LabelFor(model => model.InvoiceNo, new { @class = "control-label col-md-4 required" })
+                    <div class="col-md-6">
+                        @Html.TextBoxFor(model => model.InvoiceNo, new { @class = "form-control", @readonly = "readonly" })
+                        @Html.ValidationMessageFor(model => model.InvoiceNo, "", new { @class = "text-danger", @autocomplete = "off" })
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-4">
+                <div class="form-group">
+                    @Html.LabelFor(model => model.InvoiceDate, new { @class = "control-label col-md-4 required" })
+                    <div class="col-md-6">
+                        @Html.TextBoxFor(model => model.InvoiceDate, new { @class = "form-control", @readonly = "readonly" })
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-4">
+                <div class="form-group">
+                    @Html.LabelFor(model => model.IsService, new { @class = "control-label col-md-3 required" })
+                    <div class="col-md-5">
+                        @Html.CheckBoxFor(model => model.IsService, new { @checked = "true" })
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-sm-3">
+                <div class="form-group">
+                    <label for="Customer" class="control-label col-md-4">Customer</label>
+                    <div class="col-md-8">
+                        @Html.HiddenFor(model => model.CustomerID)
+                        <input type="text" autocomplete="off" class="form-control" id="CustomerCode" name="CustomerCode" />
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="form-group">
+                    <label for="CustomerName" class="control-label col-md-4">Name</label>
+                    <div class="col-md-8">
+                        <input type="text" class="form-control" autocomplete="off" id="CustomerName" value="@Model.CustomerName" readonly="readonly" />
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="form-group">
+                    <label class="control-label col-md-4" for="Contact_Number">Contact no</label>
+                    <div class="col-md-8">
+                        <input type="text" autocomplete="off" name="Contact_Number" id="Contact_Number" class="form-control" value="@Model.Contact_Number"  readonly="readonly" />
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="form-group">
+                    <label class="control-label col-md-4" for="Contact_Address">Address</label>
+                    <div class="col-md-8">
+                        <textarea id="Contact_Address" name="Contact_Address" class="form-control"  readonly="readonly">@Model.Contact_Address</textarea>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-sm-3">
+                <div class="form-group">
+                    @Html.LabelFor(model => model.VehicleNo, new { @class = "control-label col-md-5" })
+                    <div class="col-md-7">
+                        @Html.TextBoxFor(model => model.VehicleNo, new { @class = "form-control", @autocomplete = "off" })
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-3">
+                <div class="form-group">
+                    @Html.LabelFor(model => model.JobCard, new { @class = "control-label col-md-4" })
+                    <div class="col-md-8">
+                        @Html.TextBoxFor(model => model.JobCard, new { @class = "form-control", @autocomplete = "off" })
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-6"></div>
+        </div>
+        <div class="row">
+            <div class="col-md-12 col-sm-12">
+                <div class="col-md-3">
+                    <div class="row">
+                        <div class="form-group">
+                            @Html.LabelFor(model => model.ItemCode, new { @class = "control-label col-md-2" })
+                            <div class="col-md-10">
+                                @Html.TextBoxFor(model => model.ItemCode, new { @class = "form-control", @autocomplete = "off" })
+                                @Html.HiddenFor(model => model.ItemID)
+                            </div>
+                        </div>
+                        <span id="ItemName" style="color:red;font-weight:bold"></span>
+                    </div>
+                    <div class="row">
+                        <div class="form-group">
+                            @Html.LabelFor(model => model.Quantity, new { @class = "control-label col-md-5" })
+                            <div class="col-md-7">
+                                @Html.TextBoxFor(model => model.Quantity, new { @class = "form-control", @autocomplete = "off", @onkeypress = "return validDecimalNumber(this,event);" })
+                            </div>
+                        </div>
+                        <span id="ItemName"></span>
+                    </div>
+                    <div class="row">
+                        <table id="tblItem" class="table table-striped responsive-utilities jambo_table bulk_action">
+                            <thead>
+                                <tr>
+                                    <th>Qty</th>
+                                    <th>Unit</th>
+                                </tr>
+                            </thead>
+                            <tbody></tbody>
+                        </table>
+                    </div>
+                    <div class="row">
+                        <div class="form-group">
+                            @Html.LabelFor(model => model.UnitPrice, new { @class = "control-label col-md-5" })
+                            <div class="col-md-7">
+                                @Html.TextBoxFor(model => model.UnitPrice, new { @class = "form-control", @onkeypress = "return validDecimalNumber(this,event);", @readonly = "readonly" })
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="form-group">
+                            @Html.LabelFor(model => model.SalePrice, new { @class = "control-label col-md-5" })
+                            <div class="col-md-7">
+                                @Html.TextBoxFor(model => model.SalePrice, new { @class = "form-control", @onkeypress = "return validDecimalNumber(this,event);" })
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-md-6"> </div>
+                        <div class="col-md-6"> <button class="btn btn-success" id="btnAdd">Item Add</button></div>
+                    </div>
+                </div>
+                <div class="col-md-7 col-sm-7">
+                    <table class="table table-striped responsive-utilities jambo_table bulk_action" id="tblGrid">
+                        <thead>
+                            <tr class="headings">
+                                <th class="column-title">Sl.</th>
+                                <th class="column-title" style="text-align:center;">Item</th>
+                                <th class="column-title" style="text-align:center;">Qty</th>
+                                <th class="column-title" style="text-align: center;" id="thUnitPrice">Unit Price</th>
+                                <th class="column-title" style="text-align: center;">Sale Price</th>
+                                <th class="column-title" style="text-align: center;">Total</th>
+                                <th class="column-title" style="text-align: center;">Action</th>
+                            </tr>
+                        </thead>
+                        <tbody id="tbody"></tbody>
+                    </table>
+                </div>
+                <div class="col-md-2 col-sm-2">
+                    <div class="row">
+                        <div class="">
+                            <div class="form-group">
+                                @Html.LabelFor(model => model.SubTotal, new { @class = "control-label col-md-5" })
+                                <div class="col-md-7">
+                                    @Html.TextBoxFor(model => model.SubTotal, new { @class = "form-control", @onkeypress = "return validDecimalNumber(this,event);", @readonly = "readonly" })
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="">
+                            <div class="form-group">
+                                @Html.LabelFor(model => model.SubtotalDiscount, new { @class = "control-label col-md-5" })
+                                <div class="col-md-7">
+                                    @Html.TextBoxFor(model => model.SubtotalDiscount, new { @class = "form-control", @onkeypress = "return validDecimalNumber(this,event);" })
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="">
+                            <div class="form-group">
+                                @Html.LabelFor(model => model.AdjustmentAmount, new { @class = "control-label col-md-5" })
+                                <div class="col-md-7">
+                                    @Html.TextBoxFor(model => model.AdjustmentAmount, new { @class = "form-control", @onkeypress = "return validDecimalNumber(this,event);", @autocomplete = "off" })
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="">
+                            <div class="form-group">
+                                <label class="control-label col-md-5">Net Amt.</label>
+                                <div class="col-md-7">
+                                    <input type="text" class="form-control" id="NetAmount" readonly="readonly" />
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="">
+                            <div class="form-group">
+                                @Html.LabelFor(model => model.PayableAmount, new { @class = "control-label col-md-5" })
+                                <div class="col-md-7">
+                                    @Html.TextBoxFor(model => model.PayableAmount, new { @class = "form-control", @onkeypress = "return validDecimalNumber(this,event);", @readonly = "readonly" })
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="row">
+                        <div class="">
+                            <div class="form-group">
+                                @Html.LabelFor(model => model.PaidAmount, new { @class = "control-label col-md-5" })
+                                <div class="col-md-7">
+                                    @Html.TextBoxFor(model => model.PaidAmount, new { @class = "form-control", @onkeypress = "return validDecimalNumber(this,event);", @autocomplete = "off" })
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="">
+                            <div class="form-group">
+                                @Html.LabelFor(model => model.ReturnAmount, new { @class = "control-label col-md-5" })
+                                <div class="col-md-7">
+                                    @Html.TextBoxFor(model => model.ReturnAmount, new { @class = "form-control", @onkeypress = "return validDecimalNumber(this,event);", @readonly = "readonly" })
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-md-9"></div>
+            <div class="col-md-3">
+                <button type="button" id="btnClear" class="btn btn-warning" style="display:none;">Clear</button>&nbsp;&nbsp;&nbsp;&nbsp;
+                <button type="button" id="btnSale" class="btn btn-success">Update</button>&nbsp;&nbsp;&nbsp;&nbsp;
+                <button type="button" id="btnSaleAndPrint" class="btn btn-info">Update & Print</button>
+            </div>
+        </div>
+    </div>
+}
+@section Scripts {
+    @Scripts.Render("~/bundles/jqueryui")
+    @Scripts.Render("~/bundles/jtable")
+    <script src="~/Assets/js/app/CommonMethod.js?v=@gHRM.Core.Utilities.CommonHelper.DEV_VERSION()"></script>
+}
+

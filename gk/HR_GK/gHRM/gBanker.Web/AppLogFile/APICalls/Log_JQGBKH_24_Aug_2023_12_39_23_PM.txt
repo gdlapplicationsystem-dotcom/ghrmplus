@@ -1,0 +1,2 @@
+http://103.26.136.33:9191/api/v1/health-center/api-id/1
+{"status":200,"object":{"id":325,"apiOfficeId":1,"name":"Head Office (HO)","centerCode":"1000","address":"Address - 14th floor Grameen bank bhaban, Mirpur 2, Dhaka-1216","officeLevel":1,"firstLevel":"1000","secondLevel":"1000","thirdLevel":"1000","fourthLevel":"1000","fifthLevel":null,"officeTypeId":1,"createdAt":null,"lastUpdatedAt":[2022,5,25,10,45,10,549000000],"active":true}}

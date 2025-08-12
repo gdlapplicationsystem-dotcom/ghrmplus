@@ -1,0 +1,2 @@
+http://158.178.224.106:9191/api/v1/health-center/api-id/74
+{"status":200,"object":{"id":283,"apiOfficeId":74,"name":"Chitosi  Health Centre (HC)","centerCode":"0033","address":"PS: শাহ্রা¯ি, PS-EN:Shaharasti, District:চাঁদপুর, District-EN:Chadpur","officeLevel":4,"firstLevel":"1000","secondLevel":"01010","thirdLevel":"05","fourthLevel":"0033","fifthLevel":null,"officeTypeId":6,"createdAt":null,"lastUpdatedAt":[2023,11,5,12,21,38,165000000],"active":true}}

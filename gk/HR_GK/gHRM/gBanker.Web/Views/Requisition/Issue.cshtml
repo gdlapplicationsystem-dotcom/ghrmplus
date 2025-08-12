@@ -1,0 +1,49 @@
+﻿@{
+    ViewBag.Title = "Requisition Issue";
+    Layout = "~/Views/Shared/_AdminLteLayout.cshtml";
+}
+
+<input id="GoBack" type="button" class="btn btn-success btn-sm pull-right" value="Go Back" onclick="Page.BackToMain()" style="display: none;"/>
+<h2 class="page-title">Requisition Issue</h2>
+<div class="form-horizontal">
+    @Html.AntiForgeryToken()
+    <div id="req-appr-page" class="row">
+        <div class="col-md-12">
+            <div id="rgrid"></div>
+        </div>
+    </div>
+    <div id="req-detail-appr-page" class="row" style="display: none; margin: 10px;">
+        <div class="col-md-4">
+            <div class="form-group">
+                <label class="control-label">Requisition No:&nbsp;&nbsp;&nbsp; <span id="ReqDetailReqNo"></span></label>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="form-group">
+                <label class="control-label">Date:&nbsp;&nbsp;&nbsp; <span id="ReqDetailReqDate"></span></label>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="form-group">
+                <label class="control-label">Requested By:&nbsp;&nbsp;&nbsp; <span id="ReqDetailReqBy"></span></label>
+            </div>
+        </div>
+        <div class="col-md-12">
+            <div id="rdgrid"></div>
+        </div>
+        <div class="col-md-12">
+            &nbsp;&nbsp;
+        </div>
+        <div class="col-sm-offset-5">
+            <button type="button" id="btnSave" class="btn btn-success" onclick="Page.Save()">Save</button>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @Scripts.Render("~/bundles/jqueryval")
+    @Scripts.Render("~/bundles/jqueryui")
+    @Scripts.Render("~/bundles/gbUtility")
+    @Scripts.Render("~/bundles/jtable")
+    @Scripts.Render("/Scripts/Inventory/requisition-issue.js?v=" + @gHRM.Core.Utilities.CommonHelper.DEV_VERSION())
+}

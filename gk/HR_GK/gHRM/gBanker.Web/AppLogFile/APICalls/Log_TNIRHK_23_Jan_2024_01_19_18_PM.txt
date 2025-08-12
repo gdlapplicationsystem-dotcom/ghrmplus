@@ -1,0 +1,2 @@
+http://103.26.136.124:9191/api/v1/health-center/api-id/7
+{"status":200,"object":{"id":330,"apiOfficeId":7,"name":"Rajshahi (RO)","centerCode":"06","address":"PS-Rajshahi, District-Rajshahi","officeLevel":3,"firstLevel":"1000","secondLevel":"01010","thirdLevel":"06","fourthLevel":"06","fifthLevel":null,"officeTypeId":5,"createdAt":null,"lastUpdatedAt":[2022,5,25,10,45,10,630000000],"active":true}}

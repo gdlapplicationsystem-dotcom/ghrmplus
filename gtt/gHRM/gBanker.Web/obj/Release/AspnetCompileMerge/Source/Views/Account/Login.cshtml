@@ -1,0 +1,50 @@
+﻿@model gHRM.Web.Models.LoginModel
+
+@{
+    ViewBag.Title = Model.CanShowLoginPanel ? "LOG IN" : "Welcome to gHRMPlus";
+    Layout = "~/Views/Shared/_LoginLayout.cshtml";
+}
+
+
+<div class="login-box-body">
+    <div class="row">
+        <div class="col-xs-6">
+            <div class="checkbox icheck">
+                <h4>@ViewBag.Title</h4>
+            </div>
+        </div>
+        <div class="col-xs-6">
+            <img src="../images/gHRM-logo.png" width="111" height="30" class="pull-right">
+        </div>
+    </div>
+
+    @using (Html.BeginForm("Login", "Account", FormMethod.Post, new { }))
+    {
+        @Html.AntiForgeryToken()
+        @Html.ValidationSummary(true)
+        @Html.HiddenFor(m => m.ReturnUrl)
+
+        <div class="form-group  has-feedback">
+            <label for="UserName">User Name:</label>
+            @Html.TextBoxFor(m => m.UserName, new { @class = "form-control", placeholder = "User Name" })
+            <span class="glyphicon glyphicon-envelope form-control-feedback"></span>
+            @Html.ValidationMessageFor(m => m.UserName)
+        </div>
+        <div class="form-group  has-feedback">
+            <label for="Password">Password:</label>
+            @Html.PasswordFor(m => m.Password, new { @class = "form-control", placeholder = "Password" })
+            <span class="glyphicon glyphicon-lock form-control-feedback"></span>
+            @Html.ValidationMessageFor(m => m.Password)
+        </div>
+        <div class="form-group">
+            <input type="submit" name="login" id="login" class="btn btn-primary btn-block btn-flat" value="LOG IN" />
+        </div>
+    }
+</div>
+
+@section scripts{
+
+}
+
+
+

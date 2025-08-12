@@ -1,0 +1,216 @@
+@model gHRM.Web.ViewModels.Inventory.StockOutsViewModel
+@{
+    ViewBag.Title = "Search Invoice";
+    Layout = "~/Views/Shared/_AdminLteLayout.cshtml";
+}
+<style type="text/css">
+    #InvoiceNo {
+        height: 25px;
+    }
+
+    #exchange-grid .k-widget.k-autocomplete {
+        width: 100%;
+    }
+</style>
+@*@Html.ActionLink("Back to list", "Index", "SalesReturn", null, new { @class = "btn btn-success btn-sm pull-right" })*@
+<h2 class="page-title">Search Invoice</h2>
+<br />
+
+    @Html.AntiForgeryToken()
+    <div class="container-fluid" style="padding: 0;">
+        <div class="row">
+            <div class="col-md-10">
+                <div class="panel panel-default">
+                    <div class="panel-heading">
+                        <h4 class="panel-title panel-title-4">
+                            <a data-toggle="collapse" data-parent="#accordion" href="#SalesReturnContainer"><i class="fa fa-plus"></i>&nbsp;Invoice</a>
+                            <span id="SalesReturnNo" style="float: right; font-weight: bold;"></span>
+                        </h4>
+                    </div>
+                    <div id="SalesReturnContainer" class="panel-collapse">
+                        <div class="panel-body">
+                            <div class="row">
+
+                                <div class="col-sm-5">
+                                    <label class="control-label required" for="InvoiceNo" style="text-align: left;">Invoice No</label>
+                                    <div>
+                                        <input type="text" id="InvoiceNo" name="InvoiceNo" class="form-control">
+                                    </div>
+                                </div>
+                                <div class="col-sm-4">
+                                    <button type="button" class="btn btn-danger pull-right" style="margin-top: 20px;" onclick="Page.SearchByInvoice()">Search Invoice</button>
+
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-md-12">
+                        <div id="ReturnGrid"></div>
+                    </div>
+                </div>
+                <button id="BtnGetStoreOutInvoiceReport_admin" class="btn btn-primary" style="display:none; margin-top: 15px; margin-right: 10px;">
+                    Update Invoice
+                </button>
+
+                <button id="BtnStockOutDetailsEdit_Admin" class="btn btn-primary" style="display:none; margin-top: 15px;">
+                    Update Date
+                </button>
+                <input type="hidden" id="btn_href" value="" />
+            </div>
+        </div>
+    </div>
+
+@section Scripts {
+    @Scripts.Render("~/bundles/jqueryui")
+    @Scripts.Render("~/bundles/jtable")
+  
+  @*@Scripts.Render("/Scripts/Inventory/sales-return-create.js?v=" + gHRM.Core.Utilities.CommonHelper.DEV_VERSION() + DateTime.Now.ToString("yyyyMMddHHmmss"))*@
+
+    <script>
+
+        document.getElementById('BtnGetStoreOutInvoiceReport_admin').addEventListener('click', function () {
+            const id = $('#btn_href').val(); // get the value from the input with id 'btn_href'
+            const url = '/stock/GetStoreOutInvoiceReport_admin?id=' + id;
+
+            window.open(url, '_blank'); // open in new tab
+        });
+
+        document.getElementById('BtnStockOutDetailsEdit_Admin').addEventListener('click', function () {
+            const id = $('#btn_href').val(); // get the value from the input with id 'btn_href'
+            const url = '/stock/StockOutDetailsEdit_Admin?id=' + id;
+
+            window.open(url, '_blank'); // open in new tab
+        });
+
+
+
+        var Page = {
+            StockOutId: 0,
+            ValidationMsg: "",
+            IsNumber: function (Value) {
+                return ![null, ""].includes(Value) && !isNaN(Value);
+            },
+            Load: function () {
+                ReturnGrid.Load([]);
+                //ExchangeGrid.Load();
+                this.BindEvents();
+            },
+            BindEvents: function () {
+                // Destroy existing Kendo AutoComplete if already initialized
+                if ($("#InvoiceNo").data("kendoAutoComplete")) {
+                    $("#InvoiceNo").data("kendoAutoComplete").destroy();
+                    $("#InvoiceNo").off(); // remove any lingering event handlers
+                }
+
+                $("#InvoiceNo").kendoAutoComplete({
+                    dataTextField: "INo",
+                    filter: "contains",
+                    minLength: 1,
+                    dataSource: new kendo.data.DataSource({
+                        type: "aspnetmvc-ajax",
+                        serverFiltering: true,
+                        transport: {
+                            read: {
+                                url: "/SalesReturn/InvoiceNoSearch",
+                                dataType: 'json',
+                                data: function (options) {
+                                    return { Term: options.filter.filters[0].value };
+                                }
+                            },
+                        },
+                        schema: { data: "data" }
+                    }),
+                });
+                $("#Date").datepicker(
+                    {
+                        dateFormat: "dd-M-yy",
+                        showAnim: "scale",
+                    });
+                $("#Date").datepicker('setDate', new Date());
+            },
+
+            SearchByInvoice: function () {
+                var invoiceNo = $("#InvoiceNo").val().trim();
+                if (invoiceNo === "") {
+                    alert("Please enter an invoice number.");
+                    return;
+                }
+
+                $.ajax({
+                    url: '/Stock/GetInvoiceDetails',
+                    type: 'GET',
+                    data: { invoiceNo: invoiceNo },
+                    success: function (data) {
+                        if (data && data.Items && data.Items.length > 0) {
+                            ReturnGrid.Load(data.Items);  // load only the items array in the grid
+
+                            // Show your action button and set its URL using data.InvoiceId
+                            $("#BtnGetStoreOutInvoiceReport_admin").show();
+                            $("#BtnStockOutDetailsEdit_Admin").show();
+                            $("#btn_href").val(data.InvoiceId);
+                            // $("#BtnGetStoreOutInvoiceReport_admin").attr("href", "/Stock/GetStoreOutInvoiceReport_admin?id=" + data.InvoiceId);
+                        } else {
+                            ReturnGrid.Load([]);
+                            $("#BtnGetStoreOutInvoiceReport_admin").hide();
+                            $("#BtnStockOutDetailsEdit_Admin").hide();
+                            alert("No data found for this invoice number.");
+                        }
+                    },
+                    error: function () {
+                        alert("Error loading invoice data.");
+                    }
+                });
+
+            }
+       
+        };
+
+        var ReturnGrid = {
+            Load: function (data) {
+                if (!$("#ReturnGrid").data("kendoGrid")) {
+                    $("#ReturnGrid").kendoGrid({
+                        dataSource: {
+                            data: data,
+                            schema: {
+                                model: {
+                                    fields: {
+                                        ItemId: { type: "number" },
+                                        ItemName: { type: "string" },
+                                        Qty: { type: "number" },
+                                        CurrentQty: { type: "number" },
+                                        RegularPrice: { type: "number" },
+                                        SalePrice: { type: "number" },
+                                        MfgDate: { type: "string" },
+                                        ExpiredDate: { type: "string" }
+                                    }
+                                }
+                            },
+                            pageSize: 10
+                        },
+                        pageable: true,
+                        columns: [
+                            { field: "ItemName", title: "Item Name" },
+                            { field: "Qty", title: "Qty" },
+                            { field: "CurrentQty", title: "Current Qty" },
+                            { field: "RegularPrice", title: "Regular Price" },
+                            { field: "SalePrice", title: "Sale Price" },
+                            { field: "MfgDate", title: "Mfg Date" },
+                            { field: "ExpiredDate", title: "Expired Date" }
+                        ]
+                    });
+                } else {
+                    let grid = $("#ReturnGrid").data("kendoGrid");
+                    grid.dataSource.data(data); // Update data
+                }
+            }
+        };
+
+        $(document).ready(function () {
+            Page.Load();
+        });
+    </script>
+}
+

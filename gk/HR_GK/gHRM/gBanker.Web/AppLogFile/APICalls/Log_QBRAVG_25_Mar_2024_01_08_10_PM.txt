@@ -1,0 +1,2 @@
+http://103.26.136.124:9191/api/v1/patient/patient-ids/card/6383/341
+{"status":200,"collection":[{"pid":"001-202401218720","fullName":"Beauty(001-20240166383)","mobileNumber":null,"id":218720}]}

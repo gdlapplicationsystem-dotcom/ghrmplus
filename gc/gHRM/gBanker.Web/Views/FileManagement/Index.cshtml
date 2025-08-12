@@ -1,0 +1,240 @@
+﻿@model gHRM.Web.ViewModels.FeedBack.FileManagementRegisterViewModel
+@{
+    ViewBag.Title = "Create";
+    Layout = "~/Views/Shared/_AdminLteLayout.cshtml";
+    var empList = Model == null ? null : Model.EmployeeList;
+}
+<style>
+    .jtable > thead > tr {
+        height: 50px;
+    }
+</style>
+
+
+<script type="text/javascript">
+
+        function LoadOfficeWiseAssetUser(officeID) {
+            if (officeID != "") {
+                var ddlAssetUser = $('#EmployeeCode');
+            $.ajax({
+                type: 'GET',
+                contentType: "application/json; charset=utf-8",
+                url: '@Url.Action("GetOfficeWiseAssetUserList_dept", "EmployeeProfileReport", "http")',
+                data: { officeID: officeID },
+                dataType: 'json',
+                async: false,
+                success: function (data) {
+                    if (data.length > 0) {
+                        ddlAssetUser.html('');
+                        //$("#AssetUser").html("<option value='0'>Please Select</option>").selected;
+                        $.each(data, function (id, option) {
+                            ddlAssetUser.append($('<option></option>').val(option.Value).html(option.Text));
+                        });
+                    } else {
+                        $("#AssetUser").html("<option value='0'>Please Select</option>");
+                    }
+                },
+                error: function (request, status, error) {
+                    alert(request.statusText + "/" + request.statusText + "/" + error);
+                }
+            });
+        }
+        else {
+            $("#AssetUser").empty();
+        }
+        }
+
+
+    $(document).ready(function () {
+
+        $('#DepartmentId').change(function () {
+            var DepartmentId = $('#DepartmentId').val();
+            LoadOfficeWiseAssetUser(DepartmentId);
+        });
+
+        $("#btnSubmit").click(function () { // Reset form
+         // var requiredValue0 = $("#UnitId").val();
+          var requiredValue1 =   $("#EmployeeName").val();
+          var requiredValue2 =   $("#EmployeeId").val();
+          var requiredValue3 =   $("#OfficeId").val();
+          var requiredValue4 =   $("#FeedbackDescription").val();
+          var requiredValue5 =   $("#FeedbackDate").val();
+          //  requiredValue0 == '0' ||
+            if ( requiredValue1 == '' || requiredValue2 == '' || requiredValue3 == '' || requiredValue4 == '' || requiredValue5 == '')
+          {
+              $.alert.open("Message","Please Give all required data.");
+              return false;
+          }
+
+            reloadGrid();
+
+        });
+
+    });
+</script>
+
+&nbsp;
+<h2 class="page-title">File Management</h2>
+&nbsp;
+
+@using (Html.BeginForm("Index", "FileManagement", FormMethod.Post, new { enctype = "multipart/form-data", @class = "form-horizontal", @id = "Index" }))
+{
+    <div class="form-horizontal">
+        
+        <fieldset>
+            <legend>File Entry</legend>
+
+            <div class="row">
+                <div class="col-sm-12">
+                    <div class="form-group">
+                        @Html.Label("Main Text:", new { @class = "control-label col-md-2 required align-left" })
+                        <div class="col-sm-12">
+                            @Html.TextAreaFor(model=>model.MainText, new { @class = "form-control", rows = "20", cols = "40" })
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+
+            <div class="row">
+                <div class="col-sm-12">
+                    <div class="form-group">
+                        @Html.LabelFor(model => model.File_AttachmentU, new { @class = "control-label col-md-4" })
+                        <div class="col-md-6">
+                            @Html.TextBoxFor(model => model.File_AttachmentU, new { type = "file", @class = "form-control" })
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+
+                <div class="col-sm-12">
+                    <div class="form-group">
+                        @Html.LabelFor(model => model.File_AttachmentU2, new { @class = "control-label col-md-4" })
+                        <div class="col-md-6">
+                            @Html.TextBoxFor(model => model.File_AttachmentU2, new { type = "file", @class = "form-control" })
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+
+                <div class="col-sm-12">
+                    <div class="form-group">
+                        @Html.LabelFor(model => model.File_AttachmentU3, new { @class = "control-label col-md-4" })
+                        <div class="col-md-6">
+                            @Html.TextBoxFor(model => model.File_AttachmentU3, new { type = "file", @class = "form-control" })
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="row">
+
+                <div class="col-sm-12">
+                    <div class="form-group">
+                        @Html.LabelFor(model => model.File_AttachmentU4, new { @class = "control-label col-md-4" })
+                        <div class="col-md-6">
+                            @Html.TextBoxFor(model => model.File_AttachmentU4, new { type = "file", @class = "form-control" })
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="row">
+
+                <div class="col-sm-12">
+                    <div class="form-group">
+                        @Html.LabelFor(model => model.File_AttachmentU5, new { @class = "control-label col-md-4" })
+                        <div class="col-md-6">
+                            @Html.TextBoxFor(model => model.File_AttachmentU5, new { type = "file", @class = "form-control" })
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+
+
+
+            <div class="row">
+                <div class="col-sm-12">
+                    <div class="form-group">
+                        @Html.LabelFor(model => model.DepartmentName, htmlAttributes: new { @class = "control-label col-md-4 required" })
+                        <div class="col-sm-6">
+                            @Html.DropDownListFor(model => model.DepartmentId, Model.DepartmentList, new { @class = "form-control" })
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-sm-12">
+                    <div class="form-group">
+                        @Html.Label("Employee List", htmlAttributes: new { @class = "control-label col-md-4 required" })
+                        <div class="col-md-6">
+                            @Html.DropDownList("EmployeeCode", Enumerable.Empty<SelectListItem>(), "--Select Employee --", new { @class = "form-control" })
+                            <input type="hidden" id="hidEmployeeCode" name="hidEmployeeCode" />
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+
+        </fieldset>
+
+        <div class="row">
+            <div class="col-sm-12">
+                <div class="form-group">
+                    <div class="form-group form-action" style="padding:10px;margin:5px;">
+                        &nbsp;                     
+                        <input type="submit" value="Send" id="btnSubmit" class="btn btn-success" />
+                        &nbsp;
+                 
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- MESSAGE -->
+        <div class="row">
+            <div class="panel-body">
+                <div class="create-success create-content alert alert-success alert-dismissable" role="alert" style="display:none;">
+                    <button type="button" class="close" data-dismiss="alert" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+                    <p class="message-content">File Send Successfully.</p>
+                </div>
+            </div>
+
+            <div class="danger">
+                <div class="create-content create-content alert alert-error alert-dismissable" role="alert" style="display:none;">
+                    <button type="button" class="close" data-dismiss="alert" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+                    <p class="message-content">Error </p>
+                </div>
+            </div>
+
+        </div>
+
+        @if (TempData["Success"] != null)
+        {
+            <script>
+                $(".panel-body .create-success").show(700).fadeToggle(2000);
+            </script>
+        }
+        @if (TempData["Error"] != null)
+        {
+            <script>
+
+                $(".danger .create-content").show(700).fadeToggle(2000);
+
+            </script>
+        }
+   
+    </div>
+}
+

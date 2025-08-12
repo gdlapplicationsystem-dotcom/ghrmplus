@@ -1,0 +1,415 @@
+﻿
+@{
+    ViewBag.Title = "Common Reports";
+    Layout = "~/Views/Shared/_AdminLteLayout.cshtml";
+    List<Dictionary<string, object>> OfficeList = ViewBag.OfficeList;
+}
+
+<style type="text/css">
+    label {
+        font-size: 13px;
+    }
+
+    /* Transition for medicine dropdown */
+    #dvMedicine {
+        transition: all 0.3s ease;
+    }
+</style>
+<script type="text/javascript">
+    $(document).ready(function () {
+        $("#ReportType").on("change", function () {
+            $("#dvDate,#dvOffice").show();
+            $("#dvMedicine").hide(); // Hide medicine dropdown by default
+            $("#dvFormat").hide();
+
+            if ($(this).val() == "26") {
+                $("#dvFormat").show();
+            }
+
+            // Show medicine dropdown for new report (29)
+            else if ($(this).val() == "29") {
+                $("#dvMedicine").show();
+                // Load medicines if not already loaded
+                if ($("#ddlMedicine option").length <= 1) {
+                    loadMedicines();
+                }
+            }
+
+            // For new report (30), ensure medicine dropdown is hidden
+            else if (reportType == "30") {
+                $("#dvMedicine").hide();
+            }
+        });
+
+
+        $("#btnReport").click(function (e) {
+            e.preventDefault();
+            var ReportType = $('#ReportType').val();
+            if (["24", "26"].includes(ReportType)) {
+                ItemWiseStockReport(ReportType);
+            }
+            else if ("25" == ReportType) {
+                ItemWiseSalesReport();
+            }
+            else if ("255" == ReportType) {
+                ItemWiseSalesReport_transfer();
+            }
+            else if ("244" == ReportType) {
+                ItemWiseStockReport_transfer(ReportType);
+            }
+            else if ("266" == ReportType) {
+                ItemWiseStockReport_transfer(ReportType);
+            }
+            else if ("277" == ReportType) {
+                ItemWiseStockReport_transfer(ReportType);
+            }
+            else if ("27" == ReportType) {
+                var OfficeCode = $("#ddlOffice").val();
+
+                if ([null, ""].includes(OfficeCode)) {
+                    $.alert.open("Alert", "Please Select a office!");
+                    return;
+                }
+                url = "/InventoryReport/ExpiredItemReport?OfficeCode=" + OfficeCode;
+                PrintReport(url);
+            }
+
+            // Tazdik
+            else if ("28" == ReportType) {
+                CategoryWiseSalesReport();
+            }
+            // Handle new report type (29)
+            else if ("29" == ReportType) {
+                DateWiseItemSalesReport();
+            }
+            // Handle new report type (30)
+            else if ("30" == ReportType) {
+                ManufacturerWiseBillReport();
+            }
+
+
+        });
+        ////////// Button
+        $("#FromDate,#ToDate").datepicker(
+            {
+                dateFormat: "dd-M-yy",
+                showAnim: "scale",
+                changeMonth: true,
+                changeYear: true
+            });
+        $("#FromDate,#ToDate").val($.datepicker.formatDate('dd-M-yy', new Date()))
+    });
+
+
+    // Tazdik
+    // Load medicines via AJAX
+    function loadMedicines() {
+        $.ajax({
+            url: '/InventoryReport/GetActiveMedicines',
+            type: 'GET',
+            dataType: 'json',
+            success: function (data) {
+                var options = '<option value="">Select Medicine</option>';
+                $.each(data, function (index, item) {
+                    options += '<option value="' + item.Name + '">' + item.Name + '</option>';
+                });
+                $('#ddlMedicine').html(options);
+            },
+            error: function () {
+                $.alert.open("Error", "Failed to load medicines");
+            }
+        });
+    }
+
+    // Tazdik 23-6-2025
+    // New report function
+    function DateWiseItemSalesReport() {
+        var OfficeCode = $("#ddlOffice").val();
+        var FromDate = $("#FromDate").val();
+        var ToDate = $("#ToDate").val();
+        var MedicineName = $("#ddlMedicine").val();
+
+        if ([null, ""].includes(OfficeCode)) {
+            $.alert.open("Alert", "Please Select a office!");
+            return;
+        }
+        else if ([null, ""].includes(FromDate) || [null, ""].includes(ToDate)) {
+            $.alert.open("Alert", "Please Select a Date Range!");
+            return;
+        }
+        else if ([null, ""].includes(MedicineName)) {
+            $.alert.open("Alert", "Please select a medicine!");
+            return;
+        }
+
+        url = "/InventoryReport/DateWiseItemSalesReport?OfficeCode=" + OfficeCode
+            + "&DateFrom=" + FromDate + "&DateTo=" + ToDate
+            + "&ItemName=" + encodeURIComponent(MedicineName);
+        PrintReport(url);
+    }
+
+    function ItemWiseStockReport(ReportType) {
+        var Name = "";
+        if ("24" == ReportType) {
+            Name = "StockInItemWise";
+        } else if ("25" == ReportType) {
+            Name = "StockOutItemWise";
+        } else if ("26" == ReportType) {
+            Name = "StockSummaryItemWise";
+        }
+        var OfficeCode = $("#ddlOffice").val();
+        var FromDate = $("#FromDate").val();
+        var ToDate = $("#ToDate").val();
+
+        // Get format only for Stock Summary report, default to pdf for others
+        var format = (ReportType == "26") ? $("#ddlFormat").val() : "pdf";
+
+
+        if ([null, ""].includes(OfficeCode)) {
+            $.alert.open("Alert", "Please Select a office!");
+            return;
+        } else if ([null, ""].includes(FromDate) || [null, ""].includes(ToDate)) {
+            $.alert.open("Alert", "Please Select a Date Range!");
+            return;
+        }
+        url = '/InventoryReport/ItemWiseStockReport?Name=' + Name + "&OfficeCode=" + OfficeCode
+            + "&DateFrom=" + FromDate + "&DateTo=" + ToDate + "&format=" + format;
+        PrintReport(url);
+    }
+
+
+    // Tazdik 24-6-2025
+    function CategoryWiseSalesReport() {
+        var OfficeCode = $("#ddlOffice").val();
+        var FromDate = $("#FromDate").val();
+        var ToDate = $("#ToDate").val();
+        if ([null, ""].includes(OfficeCode)) {
+            $.alert.open("Alert", "Please Select a office!");
+            return;
+        } else if ([null, ""].includes(FromDate) || [null, ""].includes(ToDate)) {
+            $.alert.open("Alert", "Please Select a Date Range!");
+            return;
+        }
+        url = "/InventoryReport/CategoryWiseSalesReport?OfficeCode=" + OfficeCode
+            + "&DateFrom=" + FromDate + "&DateTo=" + ToDate;
+        PrintReport(url);
+    }
+
+
+    // Tazdik 25-6-2025
+    function ManufacturerWiseBillReport() {
+        var OfficeCode = $("#ddlOffice").val();
+        var FromDate = $("#FromDate").val();
+        var ToDate = $("#ToDate").val();
+
+        if ([null, ""].includes(OfficeCode)) {
+            $.alert.open("Alert", "Please Select a office!");
+            return;
+        }
+        else if ([null, ""].includes(FromDate) || [null, ""].includes(ToDate)) {
+            $.alert.open("Alert", "Please Select a Date Range!");
+            return;
+        }
+
+        url = "/InventoryReport/ManufacturerWiseBillReport?OfficeCode=" + OfficeCode
+            + "&DateFrom=" + FromDate + "&DateTo=" + ToDate;
+        PrintReport(url);
+    }
+
+
+
+    function ItemWiseStockReport_transfer(ReportType) {
+        var Name = "";
+        if ("244" == ReportType) {
+            Name = "StockInItemWise_transfer";
+        } else if ("255" == ReportType) {
+            Name = "StockOutItemWise_transfer";
+        } else if ("266" == ReportType) {
+            Name = "StockSummaryItemWise_transfer";
+        } else if ("277" == ReportType) {
+            Name = "StockSummaryItemWise_transfer_inneroffice";
+        }
+        var OfficeCode = $("#ddlOffice").val();
+        var FromDate = $("#FromDate").val();
+        var ToDate = $("#ToDate").val();
+        if ([null, ""].includes(OfficeCode)) {
+            $.alert.open("Alert", "Please Select a office!");
+            return;
+        } else if ([null, ""].includes(FromDate) || [null, ""].includes(ToDate)) {
+            $.alert.open("Alert", "Please Select a Date Range!");
+            return;
+        }
+        if (ReportType == 277)
+            url = '/InventoryReport/ItemWiseStockReport_transfer_inneroffice?Name=' + Name + "&OfficeCode=" + OfficeCode
+                + "&DateFrom=" + FromDate + "&DateTo=" + ToDate;
+        if (ReportType == 244)
+            url = '/InventoryReport/ItemWiseStockReport_transfer?Name=' + Name + "&OfficeCode=" + OfficeCode
+                + "&DateFrom=" + FromDate + "&DateTo=" + ToDate;
+        PrintReport(url);
+    }
+
+
+    function ItemWiseSalesReport_transfer() {
+        var OfficeCode = $("#ddlOffice").val();
+        var FromDate = $("#FromDate").val();
+        var ToDate = $("#ToDate").val();
+        if ([null, ""].includes(OfficeCode)) {
+            $.alert.open("Alert", "Please Select a office!");
+            return;
+        } else if ([null, ""].includes(FromDate) || [null, ""].includes(ToDate)) {
+            $.alert.open("Alert", "Please Select a Date Range!");
+            return;
+        }
+        url = "/InventoryReport/ItemWiseSalesReport_transfer?OfficeCode=" + OfficeCode
+            + "&DateFrom=" + FromDate + "&DateTo=" + ToDate;
+        PrintReport(url);
+    }
+
+    function ItemWiseSalesReport_transfer_inneroffice() {
+        var OfficeCode = $("#ddlOffice").val();
+        var FromDate = $("#FromDate").val();
+        var ToDate = $("#ToDate").val();
+        if ([null, ""].includes(OfficeCode)) {
+            $.alert.open("Alert", "Please Select a office!");
+            return;
+        } else if ([null, ""].includes(FromDate) || [null, ""].includes(ToDate)) {
+            $.alert.open("Alert", "Please Select a Date Range!");
+            return;
+        }
+        url = "/InventoryReport/ItemWiseSalesReport_transfer_inneroffice?OfficeCode=" + OfficeCode
+            + "&DateFrom=" + FromDate + "&DateTo=" + ToDate;
+        PrintReport(url);
+    }
+
+
+    function ItemWiseSalesReport() {
+        var OfficeCode = $("#ddlOffice").val();
+        var FromDate = $("#FromDate").val();
+        var ToDate = $("#ToDate").val();
+        if ([null, ""].includes(OfficeCode)) {
+            $.alert.open("Alert", "Please Select a office!");
+            return;
+        } else if ([null, ""].includes(FromDate) || [null, ""].includes(ToDate)) {
+            $.alert.open("Alert", "Please Select a Date Range!");
+            return;
+        }
+        url = "/InventoryReport/ItemWiseSalesReport?OfficeCode=" + OfficeCode
+            + "&DateFrom=" + FromDate + "&DateTo=" + ToDate;
+        PrintReport(url);
+    }
+
+    function PrintReport(PrintUrl) {
+        window.open(PrintUrl, 'mywindow', 'fullscreen=yes, scrollbars=auto');
+    }
+</script>
+<h2 class="page-title">Common Reports</h2>
+<br />
+@using (Html.BeginForm())
+{
+    @Html.AntiForgeryToken()
+    <input type="hidden" id="" />
+    <div class="row">
+        <div class="form-group">
+            <label class="control-label col-md-2" for="ReportType">Report Type</label>
+            <div class="col-md-4">
+                <select class="form-control" id="ReportType" name="ReportType">
+                    <option value="0">Please Select</option>
+                    <option value="24">Item Wise Stock In</option>
+                    <option value="25">Item Wise Stock Out</option>
+                    <option value="26">Item Wise Stock Summary</option>
+                    <option value="27">Expired Medicine Report</option>
+                    <option value="244">Item Wise Transfer In</option>
+                    <option value="255">Item Wise Transfer Out</option>
+                    @*<option value="266">Item Wise Transfer Summary</option>*@
+                    <option value="277">Inner Office Transaction Details </option>
+
+                    <option value="28">Category Wise Stock Out</option>
+                    <option value="29">Date Wise Item Sales Report</option>
+                    <option value="30">Manufacturer Wise Bill Report</option>
+
+                </select>
+            </div>
+        </div>
+    </div>
+    <div id="dvOffice" style="display: none;">
+        <div class="row">
+            <div class="form-group">
+                <label class="control-label col-md-2" for="Office" id="lblOffice">Office</label>
+                <div class="col-md-4">
+                    <select id="ddlOffice" class="form-control">
+                        <option value="0">Please Select</option>
+                        @foreach (var OfficeItem in OfficeList)
+                        {
+                            <option value="@OfficeItem["Code"]">@OfficeItem["Name"]</option>
+                        }
+                    </select>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="dvDate" style="display: none;">
+        <div class="row">
+            <div class="form-group">
+                <label class="control-label col-md-2" for="Item">From date: </label>
+                <div class="col-md-4">
+                    <input type="text" id="FromDate" class="form-control" />
+                </div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="form-group">
+                <label class="control-label col-md-2" for="Item">To date: </label>
+                <div class="col-md-4">
+                    <input type="text" id="ToDate" class="form-control" />
+                </div>
+            </div>
+        </div>
+    </div>
+    <br />
+
+    // Tazdik 23-6-2025
+
+    <div id="dvFormat" style="display: none;">
+        <div class="row">
+            <div class="form-group">
+                <label class="control-label col-md-2" for="Format">Format: </label>
+                <div class="col-md-4">
+                    <select id="ddlFormat" class="form-control">
+                        <option value="pdf">PDF</option>
+                        <option value="excel">Excel</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    // Tazdik 24-6-2025
+    <!-- New Medicine Selection Section -->
+    <div id="dvMedicine" style="display: none;">
+        <div class="row">
+            <div class="form-group">
+                <label class="control-label col-md-2" for="Medicine">Medicine</label>
+                <div class="col-md-4">
+                    <select id="ddlMedicine" class="form-control">
+                        <option value="">Loading medicines...</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="row">
+        <div class="col-md-3">
+        </div>
+        <div class="col-md-2">
+            <button id="btnReport" type="button" class="btn btn-success">Report</button>
+        </div>
+    </div>
+}
+@section Scripts {
+    @Scripts.Render("~/bundles/jqueryval")
+    @Scripts.Render("~/bundles/jqueryui")
+    <script src="~/Assets/js/app/CommonMethod.js?v=@gHRM.Core.Utilities.CommonHelper.DEV_VERSION()"></script>
+}

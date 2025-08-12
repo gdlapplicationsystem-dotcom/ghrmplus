@@ -1,0 +1,125 @@
+﻿@model gHRM.Web.ViewModels.Inventory.StockOutsViewModel
+@{
+    ViewBag.Title = "Sales Return";
+    Layout = "~/Views/Shared/_AdminLteLayout.cshtml";
+}
+<style type="text/css">
+    #InvoiceNo {
+        height: 25px;
+    }
+
+    #exchange-grid .k-widget.k-autocomplete {
+        width: 100%;
+    }
+</style>
+@Html.ActionLink("Back to list", "Index", "SalesReturn", null, new { @class = "btn btn-success btn-sm pull-right" })
+<h2 class="page-title">Sales Return</h2>
+<br />
+@using (Html.BeginForm("StockOut", "Stock", FormMethod.Post, new { enctype = "multipart/form-data", @class = "form-horizontal global-submit-form" }))
+{
+    @Html.AntiForgeryToken()
+    <div class="container-fluid" style="padding: 0;">
+        <div class="row">
+            <div class="col-md-10">
+                <div class="panel panel-default">
+                    <div class="panel-heading">
+                        <h4 class="panel-title panel-title-4">
+                            <a data-toggle="collapse" data-parent="#accordion" href="#SalesReturnContainer"><i class="fa fa-plus"></i>&nbsp;Return</a>
+                            <span id="SalesReturnNo" style="float: right; font-weight: bold;"></span>
+                        </h4>
+                    </div>
+                    <div id="SalesReturnContainer" class="panel-collapse">
+                        <div class="panel-body">
+                            <div class="row">
+                                <div class="col-sm-4">
+                                    <label class="control-label required" for="Date" style="text-align: left;">Date</label>
+                                    <div>
+                                        <input type="text" id="Date" name="Date" class="form-control">
+                                    </div>
+                                </div>
+                                <div class="col-sm-4">
+                                    <label class="control-label required" for="InvoiceNo" style="text-align: left;">Invoice No</label>
+                                    <div>
+                                        <input type="text" id="InvoiceNo" name="InvoiceNo" class="form-control">
+                                    </div>
+                                </div>
+                                <div class="col-sm-4">
+                                    <button type="button" class="btn btn-danger pull-right" onclick="ReturnGrid.FullReturn()">Full Return</button>
+                                </div>
+                            </div>
+                            <div id="return-grid" style="margin-top: 15px;"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="panel panel-default">
+                    <div class="panel-heading">
+                        <h4 class="panel-title panel-title-4">
+                            <a data-toggle="collapse" data-parent="#accordion" href="#ExchangeContainer"><i class="fa fa-plus"></i>&nbsp;Exchange</a>
+                            <span id="ExchangeNo" style="float: right; font-weight: bold;"></span>
+                        </h4>
+                    </div>
+                    <div id="ExchangeContainer" class="panel-collapse collapse">
+                        <div class="panel-body">
+                            <div id="exchange-grid"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-2">
+                <div class="panel panel-default">
+                    <div class="panel-body">
+                        <div>
+                            <label class="control-label" for="SalesReturnAmount">Sales Return</label>
+                            <div>
+                                <input class="form-control" id="SalesReturnAmount" name="SalesReturnAmount" onkeypress="return validDecimalNumber(this,event);" readonly="readonly" type="text" value="0.00" style="text-align: right;">
+                            </div>
+                        </div>
+                        <div>
+                            <label class="control-label" for="ExchangeAmount">Exchange</label>
+                            <div>
+                                <input class="form-control" id="ExchangeAmount" name="ExchangeAmount" onkeypress="return validDecimalNumber(this,event);" readonly="readonly" type="text" value="0.00" style="text-align: right;">
+                            </div>
+                        </div>
+                        <div>
+                            <label class="control-label" for="NetAmount">Net Amount</label>
+                            <div>
+                                <input class="form-control" id="NetAmount" name="NetAmount" onkeypress="return validDecimalNumber(this,event);" readonly="readonly" type="text" value="0.00" style="text-align: right;">
+                            </div>
+                        </div>
+                        <div>
+                            <label class="control-label" for="PaidAmount" aria-required="true">Paid</label>
+                            <div>
+                                <input autocomplete="off" class="form-control" id="PaidAmount" name="PaidAmount" onkeypress="return validDecimalNumber(this,event);" onkeyup="CalcPanel.ReCalculate()" type="text" value="" style="text-align: right;">
+                            </div>
+                        </div>
+                        <div>
+                            <label class="control-label" for="DueAmount">Dues</label>
+                            <div>
+                                <input class="form-control" id="DueAmount" name="DueAmount" onkeypress="return validDecimalNumber(this,event);" readonly="readonly" type="text" value="0.00" style="text-align: right;">
+                            </div>
+                        </div>
+                        <div>
+                            <label class="control-label" for="ReturnAmount">Return</label>
+                            <div>
+                                <input class="form-control" id="ReturnAmount" name="ReturnAmount" onkeypress="return validDecimalNumber(this,event);" readonly="readonly" type="text" value="0.00" style="text-align: right;">
+                            </div>
+                        </div>
+                        <div style="margin-top: 10px;">
+                            <button type="button" class="btn btn-warning">Clear</button>
+                            <button id="btnSave" type="button" onclick="Page.Save()" class="btn btn-success pull-right">Save</button>
+                        </div>
+                        <button id="btnSavePrint" type="button" onclick="Page.SavePrint()" class="btn btn-info btn-block" style="margin-top: 10px;"><i class="fa fa-print"></i>&nbsp; Save & Print</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+}
+@section Scripts {
+    @Scripts.Render("~/bundles/jqueryui")
+    @Scripts.Render("~/bundles/jtable")
+    <script src="~/Assets/js/app/CommonMethod.js?v=@gHRM.Core.Utilities.CommonHelper.DEV_VERSION()@DateTime.Now"></script>
+     @Scripts.Render("/Scripts/Inventory/sales-return-create.js?v=" + gHRM.Core.Utilities.CommonHelper.DEV_VERSION() + DateTime.Now.ToString("yyyyMMddHHmmss"))
+
+}
+

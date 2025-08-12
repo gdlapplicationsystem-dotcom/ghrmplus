@@ -1,0 +1,110 @@
+﻿@model gHRM.Web.ViewModels.EmployeeReportViewModel
+
+@{
+    ViewBag.Title = "Employee Report";
+    Layout = "~/Views/Shared/_AdminLteLayout.cshtml";
+}
+
+<h2 class="page-title">Employee Report</h2>
+<br />
+
+
+
+<div class="row">
+    <ul class="nav nav-tabs">
+        <li class="active"><a data-toggle="tab" href="#typewise">Type Wise</a></li>
+        <li><a data-toggle="tab" href="#othersreport">Others</a></li>
+    </ul>
+
+    <div class="tab-content">
+        <div id="typewise" class="tab-pane fade in active">
+            @Html.Partial("_TypeWiseEmployeeReportPartial", Model)
+        </div>
+        <div id="othersreport" class="tab-pane fade">
+            <div class="form-horizontal" style="padding-top: 20px;">
+                <div class="container-fluid">
+                    @Html.ValidationSummary(true, "", new { @class = "text-danger" })
+                    <div class="row">
+                        <div class="col-sm-6">
+                            <div class="form-group">
+                                @Html.LabelFor(model => model.ReportTypeOther, htmlAttributes: new { @class = "control-label col-md-4 required" })
+                                <div class="col-sm-6">
+                                    @Html.DropDownListFor(model => model.ReportTypeOther, DropdownListHelper.GetDropdownList(DropdownListTypes.EmployeeOthersReport, Model.ReportTypeOther), "Please Select", new { @class = "form-control" })
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row hideReason">
+                        <div class="col-sm-6">
+                            <div class="form-group">
+                                @Html.LabelFor(model => model.ReasonId, htmlAttributes: new { @class = "control-label col-md-4 required" })
+                                <div class="col-sm-6">
+                                    @Html.DropDownListFor(model => model.ReasonId, Model.ReasonList, new { @class = "form-control" })
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row hideOfficeType">
+                        <div class="col-sm-6">
+                            <div class="form-group">
+                                @Html.LabelFor(model => model.OfficeTypeIdNew, htmlAttributes: new { @class = "control-label col-md-4" })
+                                <div class="col-sm-6">
+                                    @Html.DropDownListFor(model => model.OfficeTypeIdNew, Model.OfficeTypeList, new { @class = "form-control" })
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-sm-6">
+                            <div class="form-group">
+                                <label class="control-label col-md-4">Office</label>
+                                <div class="col-md-8">
+                                    @Html.DropDownListFor(model => model.OfficeId, Model.OfficeList, new { @class = "form-control" })
+                                    @Html.HiddenFor(model => model.OfficeId)
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="row hideDateFrom">
+                        <div class="col-sm-6">
+                            <div class="form-group">
+                                @Html.LabelFor(model => model.DateFromNew, htmlAttributes: new { @class = "control-label col-md-4 required" })
+                                <div class="col-sm-6">
+                                    @Html.TextBoxFor(model => model.DateFromNew, new { @class = "form-control ddl-datepicker", @autocomplete = "off" })
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row hideDateTo">
+                        <div class="col-sm-6">
+                            <div class="form-group">
+                                @Html.LabelFor(model => model.DateToNew, htmlAttributes: new { @class = "control-label col-md-4 required" })
+                                <div class="col-sm-6">
+                                    @Html.TextBoxFor(model => model.DateToNew, new { @class = "form-control ddl-datepicker", @autocomplete = "off" })
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row" style="margin-left:140px">
+                        <div class="col-sm-6">
+                            <div class="form-group">
+                                <div class="form-group form-action" style="padding:10px;margin:5px;">
+                                    &nbsp;
+                                    <input type="button" value="View" id="btnViewOtherReport" class="btn btn-facebook" />
+                                    <input type="button" value="Excel Download" id="btnExcel" class="btn btn-facebook" />
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+@section Scripts {
+    <script src="~/Assets/js/app/employee/employeeReportManager2.js?v=@gHRM.Core.Utilities.CommonHelper.DEV_VERSION()"></script>
+    @*<link href="~/Content/Bootstrap-TagInputs/bootstrap-tagsinput.css?v=@gHRM.Core.Utilities.CommonHelper.DEV_VERSION()" rel="stylesheet" />
+    <script src="~/Content/Bootstrap-TagInputs/bootstrap-tagsinput.min.js?v=@gHRM.Core.Utilities.CommonHelper.DEV_VERSION()"></script>*@
+}

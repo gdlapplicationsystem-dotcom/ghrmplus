@@ -1,0 +1,288 @@
+﻿@model gHRM.Web.ViewModels.PF.ContributionCollectionViewModel
+
+@{
+    ViewBag.Title = "Create Contribution Collection";
+    Layout = "~/Views/Shared/_AdminLteLayout.cshtml";
+}
+
+<script type="text/javascript">
+    function isNumber(evt, element) {
+        var charCode = (evt.which) ? evt.which : event.keyCode
+        if (
+            (charCode != 45 || $(element).val().indexOf('-') != -1) &&      // “-” CHECK MINUS, AND ONLY ONE.
+            (charCode != 46 || $(element).val().indexOf('.') != -1) &&      // “.” CHECK DOT, AND ONLY ONE.
+            (charCode < 48 || charCode > 57))
+            return false;
+        return true;
+    }
+
+    function SaveContributionCollection(employeeId, selfContribution, orgContribution) {
+        debugger;
+        $.ajax({
+            type: 'GET',
+            contentType: "application/json; charset=utf-8",
+            url: '@Url.Action("SaveContributionCollection", "PFContributionCollection", "http")',
+            data: { employeeId: employeeId, selfContribution: selfContribution, orgContribution: orgContribution },
+            dataType: 'json',
+            async: true,
+            success: function (data) {
+                $.alert.open("Message", data.message);
+                clear();
+            },
+            error: function (request, status, error) {
+                $.alert.open("Message", "Data Not Saved");
+            }
+        });
+    }
+
+
+    function clear() {
+        $("input[type=text]:visible:enabled").first().focus();
+        $('#EmployeeCode').val('');
+        $("#EmployeeId").val('');
+        $("#EmployeeName").val('')
+        $("#SelfContribution").val('');
+        $("#OrgContribution").val('');
+    }
+    
+    //New
+    function GetEmployeeByEmployeeCode(employeeCode) {
+        var employeeId = '';
+        $.ajax({
+            type: 'GET',
+            contentType: "application/json; charset=utf-8",
+            url: '@Url.Action("GetEmployeeByEmployeeCode", "Employee", "http")',
+            data: { employeeCode: employeeCode },
+            dataType: 'json',
+            async: false,
+            success: function (data) {
+                debugger;
+                $('#EmployeeId').val(data.EmployeeId);
+                $('#EmployeeName').val(data.EmployeeName);
+                employeeId = data.EmployeeId;
+            },
+            error: function (request, status, error) {
+            }
+        });
+        return employeeId;
+    }
+
+
+    function GetEmployeeNameByEmpId(employeeId) {
+        var employeeName = '';
+        $.ajax({
+            type: 'GET',
+            contentType: "application/json; charset=utf-8",
+            url: '@Url.Action("GetEmployeeNameByEmpId", "Employee", "http")',
+            data: { employeeId: employeeId },
+            dataType: 'json',
+            async: false,
+            success: function (data) {
+                employeeName = data.EmployeeName;
+            },
+            error: function (request, status, error) {
+            }
+        });
+        return employeeName;
+    }
+
+    function DisableAll(flag) {
+        $('#EmployeeCode').prop('disabled', flag);
+        $('#EmployeeId').prop('disabled', flag);
+        $('#SelfContribution').prop('disabled', flag);
+        $('#OrgContribution').prop('disabled', flag);
+
+        $('#btnSaveConCollection').prop('disabled', flag);
+        $('#btnReset').prop('disabled', flag);  
+    }
+
+    function Add() {
+        debugger;
+        var employeeId = $("#EmployeeId").val();
+        var employeeName = $("#EmployeeName").val();
+        var selfContribution = $("#SelfContribution").val();
+        var orgContribution = $("#OrgContribution").val();
+
+        if (employeeId == '') {
+            alert('Enter employee id.');
+            return;
+        }
+        if (employeeName == '') {
+            alert('Invald employee id.');
+            return;
+        }
+        if (selfContribution == '') {
+            alert('Enter self contribution.');
+            return;
+        }
+        SaveContributionCollection(employeeId, selfContribution, orgContribution);
+    }
+
+    $(document).ready(function () {
+      
+        $("input[type=text]:visible:enabled").first().focus();
+        //PF Setup
+        @if(Model.PFType == "GPF"){
+        <text>
+        $("#divOrgContribution").hide();
+        </text>
+        }
+        @if(Model.PFType == "CPF"){
+        <text>
+        $("#divOrgContribution").show();
+        </text>
+         }
+         
+        //Day Status
+        @if (Model.IsOpen == true)
+        {
+            <text>
+            DisableAll(false);
+            </text>
+        }
+        
+        @if(Model.IsOpen == false){
+            <text>
+            DisableAll(true); 
+            </text>
+        }
+     
+        $('#SelfContribution').keypress(function (event) {
+            return isNumber(event, this)
+        });
+        $('#OrgContribution').keypress(function (event) {
+            return isNumber(event, this)
+        });
+
+
+        //New
+        $('#EmployeeCode').change(function () {
+
+                $('#EmployeeId').val('');
+                $('#EmployeeName').val('');
+                $('#SelfContribution').val('');
+                $('#OrgContribution').val('');
+                
+                var employeeCode = $('#EmployeeCode').val();
+                
+
+                var employeeId = GetEmployeeByEmployeeCode(employeeCode);
+
+                if (employeeId == '' || employeeId == undefined) {
+                    alert('Does not exist');
+
+                    $('#EmployeeCode').val('');
+                    $('#EmployeeId').val('');
+                    $('#EmployeeName').val('');
+                    $('#SelfContribution').val('');
+                    $('#OrgContribution').val('');
+                    $('#EmployeeCode').focus();
+                    return;
+                }
+        });
+
+        //Old
+        //$('#EmployeeId').change(function () {
+        //    $('#EmployeeName').val('');
+        //    $('#SelfContribution').val('');
+        //    $('#OrgContribution').val('');
+          
+        //    var employeeName = GetEmployeeNameByEmpId($('#EmployeeId').val())
+        //    if (employeeName == '' || employeeName == undefined) {
+        //        alert('Does not exist.');
+        //        $('#EmployeeId').focus();
+        //        return;
+        //    }
+        //    $('#EmployeeName').val(employeeName)
+        //});
+
+        $("#btnReset").click(function () {
+            clear();
+        });
+
+        $("#btnSaveConCollection").click(function () {
+
+            $.alert.open('confirm', 'Are you sure you want to add?', function (button) {
+                if (button == 'yes') {
+                    Add();
+                    return true;
+                }
+                else {
+                    return false;
+                }
+            });
+        });
+    });
+</script>
+
+
+@Html.ActionLink("Back to List", "ContributionCollectionList", null, new { @class = "pull-right   btn btn-success" })
+&nbsp;
+<h2 class="page-title">Contribution Collection
+    &nbsp;&nbsp;&nbsp;
+    <span style="color: black; font-size:14px;">[ Day State:&nbsp;@Model.DayStatus</span>&nbsp;&nbsp;&nbsp;
+    <span style="color: black; font-size: 14px; "> Transaction Date:&nbsp;@Model.TransactionDate ]</span>
+</h2>
+&nbsp;
+
+@using (Html.BeginForm())
+{
+    @Html.AntiForgeryToken()
+
+    <div class="form-horizontal">
+        @Html.ValidationSummary(true)
+
+        
+        <div class="row">
+            <div class="form-group">
+                @Html.LabelFor(model => model.EmployeeCode, htmlAttributes: new { @class = "control-label col-md-2" })
+                <div class="col-md-3">
+                    @Html.EditorFor(model => model.EmployeeCode, new { htmlAttributes = new { @class = "form-control", @tabindex = 1, @Placeholder = "Employee Code" } })
+                    @Html.HiddenFor(model=>model.EmployeeId)
+                </div>
+            </div>
+        </div>
+       
+        <div class="row">
+            <div class="form-group">
+                @Html.LabelFor(model => model.EmployeeName, htmlAttributes: new { @class = "control-label col-md-2" })
+                <div class="col-md-3">
+                    @Html.EditorFor(model => model.EmployeeName, new { htmlAttributes = new { @class = "form-control", @readonly = true } })
+                </div>
+            </div>
+        </div>
+        
+        <div class="row">
+            <div class="form-group">
+                @Html.LabelFor(model => model.SelfContribution, htmlAttributes: new { @class = "control-label col-md-2 required" })
+                <div class="col-md-3">
+                    @Html.EditorFor(model => model.SelfContribution, new { htmlAttributes = new { @class = "form-control", @tabindex = 2, @Placeholder = "Self Contribution" } })
+                </div>
+            </div>
+        </div>
+        <div class="row" id="divOrgContribution">
+            <div class="form-group">
+                @Html.LabelFor(model => model.OrgContribution, htmlAttributes: new { @class = "control-label col-md-2" })
+                <div class="col-md-3">
+                    @Html.EditorFor(model => model.OrgContribution, new { htmlAttributes = new { @class = "form-control", @tabindex = 3, @Placeholder = "Org. Contribution" } })
+                </div>
+            </div>
+        </div>
+        
+        <div class="form-group form-action" style="padding:10px;margin:0px;"></div>
+        <div class="row">
+            <div class="col-md-2"></div>
+            <div class="col-md-10">
+                <div class="form-group" style="padding-left:7px;">
+                    <input type="button" value="Save" id="btnSaveConCollection" class="btn btn-success" tabindex="5" />
+                    &nbsp;
+                    <input type="button" value="Reset" id="btnReset" class="btn btn-facebook" />
+                </div>
+            </div>
+        </div>
+    </div>
+}
+
+@section Scripts {
+    @Scripts.Render("~/bundles/jqueryval")
+}

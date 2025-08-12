@@ -1,0 +1,2 @@
+http://103.26.136.124:9191/api/v1/patient/patient-ids/pid/ju/325
+{"status":200,"collection":[]}

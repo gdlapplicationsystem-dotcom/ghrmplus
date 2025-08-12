@@ -1,0 +1,141 @@
+﻿
+@{
+    ViewBag.Title = "Degree Title";
+    Layout = "~/Views/Shared/_AdminLteLayout.cshtml";
+
+    var degreeId = (int)(ViewBag.DegreeId);
+    var levelId = (int)(ViewBag.LevelId);
+}
+
+<script type="text/javascript">
+
+    $(document).ready(function () {
+        LoadGrid();
+    });
+
+    function LoadGrid() {
+        var dataSource = new kendo.data.DataSource({
+            type: "aspnetmvc-ajax",
+            pageSize: 99999,
+            schema: {
+                data: "data",
+                total: "total"
+            },
+            serverPaging: true,
+            serverSorting: true,
+            serverFiltering: true,
+            transport: {
+                read: {
+                    url: '@Url.Action("EducationDegreeTitleList", "EmployeeDegree", "http")',
+                    dataType: 'json',
+                    data: {
+                        degreeId: $('#hiddenDegreeId').val(),
+                        levelId: $('#hiddenLevelId').val()
+                    }
+                }
+            }
+        });
+
+        $("#grid").kendoGrid({
+            dataSource: dataSource,
+            groupable: false,
+            reorderable: true,
+            filterable: true,
+            sortable: true,
+
+            selectable: false,
+            resizable: true,
+            pageable: {
+                refresh: true,
+                pageSizes: true,
+                buttonCount: 5
+            },
+            columns: [
+
+                 {
+                     field: "rowSl",
+                     title: "Sl No.",
+                     width: "50px",
+                     filterable: false,
+                     columnMenu: false,
+                     groupable: false,
+                     reorderable: false,
+                     sortable: false
+                 },
+                 {
+                     field: "DegreeLevelId",
+                     hidden: true,
+                     filterable: false
+                 },
+                 {
+                     field: "DegreeLevel",
+                     title: "Title Level",
+                     width: "100px",
+                     filterable: true
+                 },
+                 {
+                     field: "DegreeCode",
+                     title: "Title Code",
+                     width: "100px",
+                     filterable: true
+                 },
+                 {
+                     field: "DegreeName",
+                     title: "Title",
+                     width: "100px",
+                     filterable: true
+                 },
+                {
+                    width: "30px",
+                    title: 'Action',
+                    template: function (data) {
+                        var btn = '';                        
+                        btn += `<div class='text-center' style='float:left;'><a title='Edit' href='/EmployeeDegree/EditDegreeTitle?parentDegreeId=${$('#hiddenDegreeId').val()}&levelId=${$('#hiddenLevelId').val()}&degreeId=${data.DegreeId}'><i class='fa fa-pencil-square-o'></i></a></div>`;
+                        return btn;
+                    }
+                }
+            ]
+        });
+    }
+
+    function DeleteDegreeTitle(DegreeId) {
+        $.alert.open('confirm', 'Are you sure you want to delete this record?', function (button) {
+            if (button == 'yes') {
+                $.ajax({
+                    type: 'GET',
+                    contentType: "application/json; charset=utf-8",
+                    url: '@Url.Action("DeleteDegreeTitle", "EmployeeDegree", "http")',
+                    data: { degreeId: DegreeId },
+                    dataType: 'json',
+                    async: true,
+                    success: function (response) {
+                    },
+                    error: function (request, status, error) {
+                        alert(request.statusText + "/" + request.statusText + "/" + error);
+                    }
+                });
+                return true;
+            }
+            else {
+                hiddenField.value = 'false';
+                return false;
+            }
+        });
+    }
+</script>
+
+<a class="btn btn-success btn-sm pull-right" href="/employeedegree/Index">Back to Degree Level List</a>
+<a  class = "btn btn-success btn-sm pull-right" href="/employeedegree/CreateDegreeTitle?parentDegreeId=@degreeId">Add New Degree Title</a>
+<br />
+<h2 class="page-title"> Degree Title List for '@ViewBag.DegreeLevel'</h2>
+@Html.Hidden("hiddenDegreeId", degreeId)
+@Html.Hidden("hiddenLevelId", levelId)
+
+<div id="grid"></div>
+
+
+@section Scripts {
+    @Scripts.Render("~/bundles/jqueryui")
+    @Scripts.Render("~/bundles/jtable")
+    @Scripts.Render("~/bundles/alert")
+}

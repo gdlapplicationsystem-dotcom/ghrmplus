@@ -1,0 +1,2 @@
+http://103.26.136.124:9191/api/v1/health-center/api-id/222
+{"status":200,"object":{"id":447,"apiOfficeId":222,"name":"Halsha Health center (HC)","centerCode":"133","address":null,"officeLevel":4,"firstLevel":"1000","secondLevel":"01010","thirdLevel":"12","fourthLevel":"133","fifthLevel":null,"officeTypeId":6,"createdAt":null,"lastUpdatedAt":[2022,6,5,15,21,15,274000000],"active":true}}

@@ -1,0 +1,149 @@
+﻿@model gHRM.Web.ViewModels.Inventory.Inv_Acc_RequestViewModel
+@{
+    ViewBag.Title = "Voucher Post In Account";
+    Layout = "~/Views/Shared/_AdminLteLayout.cshtml";
+}
+<style type="text/css">
+    textarea{
+        resize:none;
+    }
+</style>
+<script type="text/javascript">
+    $(document).ready(function () {
+        $("#SendDate").datepicker(
+            {
+                dateFormat: "dd-M-yy",
+                showAnim: "scale",
+            });
+        $("#SendMode,#SendDate").change(function () {
+            if ($("#SendMode").val() && $("#SendDate").val() ) {
+                $.ajax({
+                    url: "/Stock/GetModeWiseDailyTransaction",
+                    type: "GET",
+                    data: { mode: $("#SendMode").val(), date: $("#SendDate").val() },
+                    dataType: "json",
+                    success: function (resp) {
+                        $("#ModeAmount").val(resp);
+                    },
+                    error: function (err) {
+                        $("#loading").hide();
+                        var msg = err.responseText;
+                        $("#dvMessage").attr('class', css);
+                        $("#dvMessage").html(msg);
+                        $("#dvMessage").show();
+                    }
+                })
+            }
+            else $("#ModeAmount").val(0)
+        });
+
+        $("#btnPost").click(function (e) {
+            e.preventDefault();
+            debugger
+           
+            
+            var css = "failed";
+            if ($("#SendMode").val() && $("#SendDate").val() && $("#ModeAmount").val() && $("#ModeAmount").val() > 0) {
+                var model = {
+                    SendMode: $("#SendMode").val(),
+                    Description: $("#Description").val(),
+                    ModeAmount: $("#ModeAmount").val(),
+                    SendDate: $("#SendDate").val()
+                }
+                $.ajax({
+                    url: "/Stock/PostVoucherInAccount",
+                    type: "POST",
+                    data: model,
+                    dataType: "json",
+                    success: function (resp) {
+                        var result = resp.Result;
+                        var msg = resp.Message;
+                        if (result == "OK") {
+                            css = "success";
+                            $("#ModeAmount").val(0);
+                            $("#Description,#SendMode").val('')
+                        }
+                            $("#dvMessage").attr('class', css);
+                            $("#dvMessage").html(msg);
+                            $("#dvMessage").show();
+                    },
+                    error: function (err) {
+                        var msg = err.responseText;
+                        $("#dvMessage").attr('class', css);
+                        $("#dvMessage").html(msg);
+                        $("#dvMessage").show();
+                    }
+                })
+            }
+            else {
+
+            }
+            
+        });
+    });
+</script>
+<h2 class="page-title">Voucher Post In Account</h2>
+<br />
+@using (Html.BeginForm("VoucherPostInAccount", "Stock", FormMethod.Post, new { enctype = "multipart/form-data", @class = "form-horizontal global-submit-form" }))
+{
+    @Html.AntiForgeryToken()
+<div class="container-fluid">
+    <div class="row">
+        <div class="col-sm-4">
+            <div class="form-group">
+                @Html.LabelFor(model => model.SendMode, new { @class = "control-label col-md-4 required" })
+                <div class="col-md-6">
+                    @Html.DropDownListFor(model => model.SendMode, Model.ModeLst, new { @class = "form-control" })
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="row">
+        <div class="col-sm-4">
+            <div class="form-group">
+                @Html.LabelFor(model => model.SendDate, new { @class = "control-label col-md-4 required" })
+                <div class="col-md-6">
+                    @Html.TextBoxFor(model => model.SendDate, new { @class = "form-control", @autocomplete = "off" })
+                    @Html.ValidationMessageFor(model => model.SendDate, "", new { @class = "text-danger" })
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="row">
+        <div class="col-sm-4">
+            <div class="form-group">
+                @Html.LabelFor(model => model.ModeAmount, new { @class = "control-label col-md-4 required" })
+                <div class="col-md-6">
+                    @Html.TextBoxFor(model => model.ModeAmount, new { @class = "form-control", @autocomplete = "off", @readonly = "readonly" })
+                    @Html.ValidationMessageFor(model => model.ModeAmount, "", new { @class = "text-danger" })
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="row">
+        <div class="col-sm-4">
+            <div class="form-group">
+                @Html.LabelFor(model => model.Description, new { @class = "control-label col-md-4 required" })
+                <div class="col-md-6">
+                    @Html.TextAreaFor(model => model.Description, new { @class = "form-control", @autocomplete = "off" })
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="row">
+        <div class="col-md-3"></div>
+        <div class="col-md-3">
+            <button type="button" id="btnClear" class="btn btn-warning">Clear</button>&nbsp;&nbsp;
+            <button type="button" id="btnPost" class="btn btn-success">Post</button>
+        </div>
+        <div class="col-md-1"></div>
+    </div>
+</div>
+}
+@section Scripts {
+    @Scripts.Render("~/bundles/jqueryui")
+    @Scripts.Render("~/bundles/jtable")
+}
+

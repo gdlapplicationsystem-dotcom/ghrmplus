@@ -1,0 +1,2 @@
+http://158.178.224.106:9191/api/v1/patient/patient-ids/card/0408-253698745/422
+{"status":200,"collection":[{"fullName":"Rashed Hawladar(0408-253698745)","pid":"0408-2023113218","mobileNumber":null,"id":3218}]}

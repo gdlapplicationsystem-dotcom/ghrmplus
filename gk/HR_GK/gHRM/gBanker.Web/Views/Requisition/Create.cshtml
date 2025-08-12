@@ -1,0 +1,87 @@
+﻿@model gHRM.Web.ViewModels.Inventory.StockOutsViewModel
+@{
+    ViewBag.Title = "Add Requisition";
+    Layout = "~/Views/Shared/_AdminLteLayout.cshtml";
+}
+<style type="text/css">
+        #tblGrid {
+            border-collapse: collapse;
+            width: 100%;
+        }
+
+        th, td {
+            padding: -8px 0px;
+        }
+
+        th {
+            background: #edf4ff;
+        }
+
+        textarea {
+            resize: none;
+        }
+</style>
+@Html.ActionLink("Back to list", "Index", "Requisition", null, new { @class = "btn btn-success btn-sm pull-right" })
+<h2 class="page-title">Add Requisition</h2>
+<br />
+<form class="form-horizontal">
+    @Html.AntiForgeryToken()
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-sm-4">
+                <div class="form-group">
+                    <label class="control-label col-sm-4 required">Requisition No</label>
+                    <div class="col-sm-6">
+                        <input type="text" id="RequisitionNo" class="form-control" />
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-5">
+                <div class="form-group">
+                    <label class="control-label col-sm-1">From</label>
+                    <div class="col-sm-5">
+                        <input type="text" class="form-control" value="@ViewBag.FromStoreName" disabled />
+                    </div>
+                    <label class="control-label col-sm-1">To</label>
+                    <div class="col-sm-5">
+                        <input type="text" class="form-control" value="Health Assistant" disabled />
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-3">
+                <div class="form-group">
+                    <label class="control-label col-sm-4 required">Date</label>
+                    <div class="col-sm-6">
+                        <input type="text" id="RequisitionDate" class="form-control" />
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="row">
+            <table class="table table-striped responsive-utilities jambo_table bulk_action" id="tblGrid">
+                <thead>
+                    <tr class="headings">
+                        <th class="column-title">Sl.</th>
+                        <th class="column-title" style="text-align:center;">Item</th>
+                        <th class="column-title" style="text-align:center;">Quantity</th>
+                        <th class="column-title" style="text-align:center;">Remarks</th>
+                        <th class="column-title"><a href='javascript:;' id='btnAddRow'><i class='fa fa-plus fa-2x'></i></a></th>
+                    </tr>
+                </thead>
+                <tbody id="tbody"></tbody>
+            </table>
+        </div>
+        <div class="row">
+            <div class="col-sm-offset-5">
+                <button type="button" id="btnClear" class="btn btn-warning" onclick="Page.Clear()">Clear</button>&nbsp;&nbsp;
+                <button type="button" id="btnSave" class="btn btn-success" onclick="Page.Save()">Save</button>
+            </div>
+        </div>
+    </div>
+</form>
+
+@section Scripts {
+    @Scripts.Render("~/bundles/jqueryui")
+    @Scripts.Render("~/bundles/jtable")
+    @Scripts.Render("/Scripts/Inventory/requisition-create.js?v=" + @gHRM.Core.Utilities.CommonHelper.DEV_VERSION())
+}

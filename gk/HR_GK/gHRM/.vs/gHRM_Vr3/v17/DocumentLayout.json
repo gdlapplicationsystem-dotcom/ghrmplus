@@ -1,0 +1,416 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\current works\\dev\\HR_GK (1)\\HR_GK\\gHRM\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BA5324D8-7823-4B84-9CD4-71ADACBE2C5F}|gHRM.Reports\\gHRM.Reports.rptproj|E:\\current works\\dev\\HR_GK (1)\\HR_GK\\gHRM\\gHRM.Reports\\SalesReturnReport.rdl||{420F4200-DD61-4785-81F3-52669CBC208E}",
+      "RelativeMoniker": "D:0:0:{BA5324D8-7823-4B84-9CD4-71ADACBE2C5F}|gHRM.Reports\\gHRM.Reports.rptproj|solutionrelative:gHRM.Reports\\SalesReturnReport.rdl||{420F4200-DD61-4785-81F3-52669CBC208E}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA5324D8-7823-4B84-9CD4-71ADACBE2C5F}|gHRM.Reports\\gHRM.Reports.rptproj|E:\\current works\\dev\\HR_GK (1)\\HR_GK\\gHRM\\gHRM.Reports\\EmployeeMonthlySalaryReport_GK.rdl||{420F4200-DD61-4785-81F3-52669CBC208E}",
+      "RelativeMoniker": "D:0:0:{BA5324D8-7823-4B84-9CD4-71ADACBE2C5F}|gHRM.Reports\\gHRM.Reports.rptproj|solutionrelative:gHRM.Reports\\EmployeeMonthlySalaryReport_GK.rdl||{420F4200-DD61-4785-81F3-52669CBC208E}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA5324D8-7823-4B84-9CD4-71ADACBE2C5F}|gHRM.Reports\\gHRM.Reports.rptproj|E:\\current works\\dev\\HR_GK (1)\\HR_GK\\gHRM\\gHRM.Reports\\LeaveSummeryAndDetails.rdl||{420F4200-DD61-4785-81F3-52669CBC208E}",
+      "RelativeMoniker": "D:0:0:{BA5324D8-7823-4B84-9CD4-71ADACBE2C5F}|gHRM.Reports\\gHRM.Reports.rptproj|solutionrelative:gHRM.Reports\\LeaveSummeryAndDetails.rdl||{420F4200-DD61-4785-81F3-52669CBC208E}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{367A0121-73E2-43D9-B4BB-FEBF39D4A2FA}|gBanker.Web\\gHRM.Web.csproj|e:\\current works\\dev\\hr_gk (1)\\hr_gk\\ghrm\\gbanker.web\\assets\\js\\app\\leave\\employeewiseleavereportmanager2.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{367A0121-73E2-43D9-B4BB-FEBF39D4A2FA}|gBanker.Web\\gHRM.Web.csproj|solutionrelative:gbanker.web\\assets\\js\\app\\leave\\employeewiseleavereportmanager2.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{367A0121-73E2-43D9-B4BB-FEBF39D4A2FA}|gBanker.Web\\gHRM.Web.csproj|E:\\current works\\dev\\HR_GK (1)\\HR_GK\\gHRM\\gbanker.web\\views\\leavereport\\employeewiseleave2.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{367A0121-73E2-43D9-B4BB-FEBF39D4A2FA}|gBanker.Web\\gHRM.Web.csproj|solutionrelative:gbanker.web\\views\\leavereport\\employeewiseleave2.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{367A0121-73E2-43D9-B4BB-FEBF39D4A2FA}|gBanker.Web\\gHRM.Web.csproj|E:\\current works\\dev\\HR_GK (1)\\HR_GK\\gHRM\\gbanker.web\\views\\leavereport\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{367A0121-73E2-43D9-B4BB-FEBF39D4A2FA}|gBanker.Web\\gHRM.Web.csproj|solutionrelative:gbanker.web\\views\\leavereport\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{367A0121-73E2-43D9-B4BB-FEBF39D4A2FA}|gBanker.Web\\gHRM.Web.csproj|E:\\current works\\dev\\HR_GK (1)\\HR_GK\\gHRM\\gbanker.web\\controllers\\leave\\leavereportcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{367A0121-73E2-43D9-B4BB-FEBF39D4A2FA}|gBanker.Web\\gHRM.Web.csproj|solutionrelative:gbanker.web\\controllers\\leave\\leavereportcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E0396F3-C297-4A3F-B7E2-89D16A266474}|gBanker.Service\\gHRM.Service.csproj|E:\\current works\\dev\\HR_GK (1)\\HR_GK\\gHRM\\gbanker.service\\reportservices\\reportprocesshelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E0396F3-C297-4A3F-B7E2-89D16A266474}|gBanker.Service\\gHRM.Service.csproj|solutionrelative:gbanker.service\\reportservices\\reportprocesshelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{367A0121-73E2-43D9-B4BB-FEBF39D4A2FA}|gBanker.Web\\gHRM.Web.csproj|E:\\current works\\dev\\HR_GK (1)\\HR_GK\\gHRM\\gbanker.web\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{367A0121-73E2-43D9-B4BB-FEBF39D4A2FA}|gBanker.Web\\gHRM.Web.csproj|solutionrelative:gbanker.web\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{367A0121-73E2-43D9-B4BB-FEBF39D4A2FA}|gBanker.Web\\gHRM.Web.csproj|E:\\current works\\dev\\HR_GK (1)\\HR_GK\\gHRM\\gbanker.web\\controllers\\payroll\\prsalaryreportcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{367A0121-73E2-43D9-B4BB-FEBF39D4A2FA}|gBanker.Web\\gHRM.Web.csproj|solutionrelative:gbanker.web\\controllers\\payroll\\prsalaryreportcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{367A0121-73E2-43D9-B4BB-FEBF39D4A2FA}|gBanker.Web\\gHRM.Web.csproj|E:\\current works\\dev\\HR_GK (1)\\HR_GK\\gHRM\\gbanker.web\\viewmodels\\leave\\leavereportviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{367A0121-73E2-43D9-B4BB-FEBF39D4A2FA}|gBanker.Web\\gHRM.Web.csproj|solutionrelative:gbanker.web\\viewmodels\\leave\\leavereportviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{367A0121-73E2-43D9-B4BB-FEBF39D4A2FA}|gBanker.Web\\gHRM.Web.csproj|E:\\current works\\dev\\HR_GK (1)\\HR_GK\\gHRM\\gbanker.web\\controllers\\commonreportgeneratorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{367A0121-73E2-43D9-B4BB-FEBF39D4A2FA}|gBanker.Web\\gHRM.Web.csproj|solutionrelative:gbanker.web\\controllers\\commonreportgeneratorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{367A0121-73E2-43D9-B4BB-FEBF39D4A2FA}|gBanker.Web\\gHRM.Web.csproj|E:\\current works\\dev\\HR_GK (1)\\HR_GK\\gHRM\\gbanker.web\\controllers\\employee\\employeereportcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{367A0121-73E2-43D9-B4BB-FEBF39D4A2FA}|gBanker.Web\\gHRM.Web.csproj|solutionrelative:gbanker.web\\controllers\\employee\\employeereportcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{367A0121-73E2-43D9-B4BB-FEBF39D4A2FA}|gBanker.Web\\gHRM.Web.csproj|E:\\current works\\dev\\HR_GK (1)\\HR_GK\\gHRM\\gbanker.web\\assets\\js\\app\\employee\\employeereportmanager2.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{367A0121-73E2-43D9-B4BB-FEBF39D4A2FA}|gBanker.Web\\gHRM.Web.csproj|solutionrelative:gbanker.web\\assets\\js\\app\\employee\\employeereportmanager2.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{367A0121-73E2-43D9-B4BB-FEBF39D4A2FA}|gBanker.Web\\gHRM.Web.csproj|E:\\current works\\dev\\HR_GK (1)\\HR_GK\\gHRM\\gbanker.web\\views\\employeereport\\employeereport2.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{367A0121-73E2-43D9-B4BB-FEBF39D4A2FA}|gBanker.Web\\gHRM.Web.csproj|solutionrelative:gbanker.web\\views\\employeereport\\employeereport2.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{367A0121-73E2-43D9-B4BB-FEBF39D4A2FA}|gBanker.Web\\gHRM.Web.csproj|E:\\current works\\dev\\HR_GK (1)\\HR_GK\\gHRM\\gbanker.web\\assets\\js\\app\\payroll\\prprocessmanager.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{367A0121-73E2-43D9-B4BB-FEBF39D4A2FA}|gBanker.Web\\gHRM.Web.csproj|solutionrelative:gbanker.web\\assets\\js\\app\\payroll\\prprocessmanager.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{367A0121-73E2-43D9-B4BB-FEBF39D4A2FA}|gBanker.Web\\gHRM.Web.csproj|E:\\current works\\dev\\HR_GK (1)\\HR_GK\\gHRM\\gbanker.web\\controllers\\payroll\\prprocesscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{367A0121-73E2-43D9-B4BB-FEBF39D4A2FA}|gBanker.Web\\gHRM.Web.csproj|solutionrelative:gbanker.web\\controllers\\payroll\\prprocesscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{367A0121-73E2-43D9-B4BB-FEBF39D4A2FA}|gBanker.Web\\gHRM.Web.csproj|E:\\current works\\dev\\HR_GK (1)\\HR_GK\\gHRM\\gbanker.web\\views\\employeereport\\employeereport.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{367A0121-73E2-43D9-B4BB-FEBF39D4A2FA}|gBanker.Web\\gHRM.Web.csproj|solutionrelative:gbanker.web\\views\\employeereport\\employeereport.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{367A0121-73E2-43D9-B4BB-FEBF39D4A2FA}|gBanker.Web\\gHRM.Web.csproj|E:\\current works\\dev\\HR_GK (1)\\HR_GK\\gHRM\\gbanker.web\\controllers\\basic\\officecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{367A0121-73E2-43D9-B4BB-FEBF39D4A2FA}|gBanker.Web\\gHRM.Web.csproj|solutionrelative:gbanker.web\\controllers\\basic\\officecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{367A0121-73E2-43D9-B4BB-FEBF39D4A2FA}|gBanker.Web\\gHRM.Web.csproj|E:\\current works\\dev\\HR_GK (1)\\HR_GK\\gHRM\\gbanker.web\\assets\\js\\app\\payroll\\prprocessmanager_admin.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{367A0121-73E2-43D9-B4BB-FEBF39D4A2FA}|gBanker.Web\\gHRM.Web.csproj|solutionrelative:gbanker.web\\assets\\js\\app\\payroll\\prprocessmanager_admin.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{367A0121-73E2-43D9-B4BB-FEBF39D4A2FA}|gBanker.Web\\gHRM.Web.csproj|E:\\current works\\dev\\HR_GK (1)\\HR_GK\\gHRM\\gbanker.web\\views\\prprocess\\index_admin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{367A0121-73E2-43D9-B4BB-FEBF39D4A2FA}|gBanker.Web\\gHRM.Web.csproj|solutionrelative:gbanker.web\\views\\prprocess\\index_admin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{367A0121-73E2-43D9-B4BB-FEBF39D4A2FA}|gBanker.Web\\gHRM.Web.csproj|E:\\current works\\dev\\HR_GK (1)\\HR_GK\\gHRM\\gbanker.web\\helpers\\salarygeneratehelper_office.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{367A0121-73E2-43D9-B4BB-FEBF39D4A2FA}|gBanker.Web\\gHRM.Web.csproj|solutionrelative:gbanker.web\\helpers\\salarygeneratehelper_office.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{367A0121-73E2-43D9-B4BB-FEBF39D4A2FA}|gBanker.Web\\gHRM.Web.csproj|E:\\current works\\dev\\HR_GK (1)\\HR_GK\\gHRM\\gbanker.web\\controllers\\transfer\\employeetransfernewcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{367A0121-73E2-43D9-B4BB-FEBF39D4A2FA}|gBanker.Web\\gHRM.Web.csproj|solutionrelative:gbanker.web\\controllers\\transfer\\employeetransfernewcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EmployeeWiseLeaveReportManager2.js",
+              "DocumentMoniker": "E:\\current works\\dev\\HR_GK (1)\\HR_GK\\gHRM\\gBanker.Web\\Assets\\js\\app\\leave\\EmployeeWiseLeaveReportManager2.js",
+              "RelativeDocumentMoniker": "gBanker.Web\\Assets\\js\\app\\leave\\EmployeeWiseLeaveReportManager2.js",
+              "ToolTip": "E:\\current works\\dev\\HR_GK (1)\\HR_GK\\gHRM\\gBanker.Web\\Assets\\js\\app\\leave\\EmployeeWiseLeaveReportManager2.js",
+              "RelativeToolTip": "gBanker.Web\\Assets\\js\\app\\leave\\EmployeeWiseLeaveReportManager2.js",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAAC4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-07-30T13:17:16.522Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LeaveSummeryAndDetails.rdl [Design]",
+              "DocumentMoniker": "E:\\current works\\dev\\HR_GK (1)\\HR_GK\\gHRM\\gHRM.Reports\\LeaveSummeryAndDetails.rdl",
+              "RelativeDocumentMoniker": "gHRM.Reports\\LeaveSummeryAndDetails.rdl",
+              "ToolTip": "E:\\current works\\dev\\HR_GK (1)\\HR_GK\\gHRM\\gHRM.Reports\\LeaveSummeryAndDetails.rdl [Design]",
+              "RelativeToolTip": "gHRM.Reports\\LeaveSummeryAndDetails.rdl [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-07-30T13:18:58.369Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EmployeeMonthlySalaryReport_GK.rdl [Design]",
+              "DocumentMoniker": "E:\\current works\\dev\\HR_GK (1)\\HR_GK\\gHRM\\gHRM.Reports\\EmployeeMonthlySalaryReport_GK.rdl",
+              "RelativeDocumentMoniker": "gHRM.Reports\\EmployeeMonthlySalaryReport_GK.rdl",
+              "ToolTip": "E:\\current works\\dev\\HR_GK (1)\\HR_GK\\gHRM\\gHRM.Reports\\EmployeeMonthlySalaryReport_GK.rdl [Design]",
+              "RelativeToolTip": "gHRM.Reports\\EmployeeMonthlySalaryReport_GK.rdl [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-07-29T09:24:50.656Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SalesReturnReport.rdl [Design]",
+              "DocumentMoniker": "E:\\current works\\dev\\HR_GK (1)\\HR_GK\\gHRM\\gHRM.Reports\\SalesReturnReport.rdl",
+              "RelativeDocumentMoniker": "gHRM.Reports\\SalesReturnReport.rdl",
+              "ToolTip": "E:\\current works\\dev\\HR_GK (1)\\HR_GK\\gHRM\\gHRM.Reports\\SalesReturnReport.rdl [Design]",
+              "RelativeToolTip": "gHRM.Reports\\SalesReturnReport.rdl [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-07-07T06:32:44.861Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ReportProcessHelper.cs",
+              "DocumentMoniker": "E:\\current works\\dev\\HR_GK (1)\\HR_GK\\gHRM\\gBanker.Service\\ReportServices\\ReportProcessHelper.cs",
+              "RelativeDocumentMoniker": "gBanker.Service\\ReportServices\\ReportProcessHelper.cs",
+              "ToolTip": "E:\\current works\\dev\\HR_GK (1)\\HR_GK\\gHRM\\gBanker.Service\\ReportServices\\ReportProcessHelper.cs",
+              "RelativeToolTip": "gBanker.Service\\ReportServices\\ReportProcessHelper.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAIAywD8AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T05:26:56.607Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Web.config",
+              "DocumentMoniker": "E:\\current works\\dev\\HR_GK (1)\\HR_GK\\gHRM\\gBanker.Web\\Web.config",
+              "RelativeDocumentMoniker": "gBanker.Web\\Web.config",
+              "ToolTip": "E:\\current works\\dev\\HR_GK (1)\\HR_GK\\gHRM\\gBanker.Web\\Web.config",
+              "RelativeToolTip": "gBanker.Web\\Web.config",
+              "ViewState": "AgIAACkAAAAAAAAAAAAAAC0AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-07-14T06:23:57.802Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LeaveReportController.cs",
+              "DocumentMoniker": "E:\\current works\\dev\\HR_GK (1)\\HR_GK\\gHRM\\gBanker.Web\\Controllers\\Leave\\LeaveReportController.cs",
+              "RelativeDocumentMoniker": "gBanker.Web\\Controllers\\Leave\\LeaveReportController.cs",
+              "ToolTip": "E:\\current works\\dev\\HR_GK (1)\\HR_GK\\gHRM\\gBanker.Web\\Controllers\\Leave\\LeaveReportController.cs",
+              "RelativeToolTip": "gBanker.Web\\Controllers\\Leave\\LeaveReportController.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAAAFEAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T13:01:11.535Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\current works\\dev\\HR_GK (1)\\HR_GK\\gHRM\\gBanker.Web\\Views\\LeaveReport\\Index.cshtml",
+              "RelativeDocumentMoniker": "gBanker.Web\\Views\\LeaveReport\\Index.cshtml",
+              "ToolTip": "E:\\current works\\dev\\HR_GK (1)\\HR_GK\\gHRM\\gBanker.Web\\Views\\LeaveReport\\Index.cshtml",
+              "RelativeToolTip": "gBanker.Web\\Views\\LeaveReport\\Index.cshtml",
+              "ViewState": "AgIAAHkAAAAAAAAAAAAcwIgAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-30T13:09:06.792Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EmployeeWiseLeave2.cshtml",
+              "DocumentMoniker": "E:\\current works\\dev\\HR_GK (1)\\HR_GK\\gHRM\\gBanker.Web\\Views\\LeaveReport\\EmployeeWiseLeave2.cshtml",
+              "RelativeDocumentMoniker": "gBanker.Web\\Views\\LeaveReport\\EmployeeWiseLeave2.cshtml",
+              "ToolTip": "E:\\current works\\dev\\HR_GK (1)\\HR_GK\\gHRM\\gBanker.Web\\Views\\LeaveReport\\EmployeeWiseLeave2.cshtml",
+              "RelativeToolTip": "gBanker.Web\\Views\\LeaveReport\\EmployeeWiseLeave2.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAC8AAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-30T13:15:09.096Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PRSalaryReportController.cs",
+              "DocumentMoniker": "E:\\current works\\dev\\HR_GK (1)\\HR_GK\\gHRM\\gBanker.Web\\Controllers\\Payroll\\PRSalaryReportController.cs",
+              "RelativeDocumentMoniker": "gBanker.Web\\Controllers\\Payroll\\PRSalaryReportController.cs",
+              "ToolTip": "E:\\current works\\dev\\HR_GK (1)\\HR_GK\\gHRM\\gBanker.Web\\Controllers\\Payroll\\PRSalaryReportController.cs",
+              "RelativeToolTip": "gBanker.Web\\Controllers\\Payroll\\PRSalaryReportController.cs",
+              "ViewState": "AgIAALsAAAAAAAAAAAAywGUAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T05:26:56.313Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "LeaveReportViewModel.cs",
+              "DocumentMoniker": "E:\\current works\\dev\\HR_GK (1)\\HR_GK\\gHRM\\gBanker.Web\\ViewModels\\Leave\\LeaveReportViewModel.cs",
+              "RelativeDocumentMoniker": "gBanker.Web\\ViewModels\\Leave\\LeaveReportViewModel.cs",
+              "ToolTip": "E:\\current works\\dev\\HR_GK (1)\\HR_GK\\gHRM\\gBanker.Web\\ViewModels\\Leave\\LeaveReportViewModel.cs",
+              "RelativeToolTip": "gBanker.Web\\ViewModels\\Leave\\LeaveReportViewModel.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAlwAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T13:20:27.393Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CommonReportGeneratorController.cs",
+              "DocumentMoniker": "E:\\current works\\dev\\HR_GK (1)\\HR_GK\\gHRM\\gBanker.Web\\Controllers\\CommonReportGeneratorController.cs",
+              "RelativeDocumentMoniker": "gBanker.Web\\Controllers\\CommonReportGeneratorController.cs",
+              "ToolTip": "E:\\current works\\dev\\HR_GK (1)\\HR_GK\\gHRM\\gBanker.Web\\Controllers\\CommonReportGeneratorController.cs",
+              "RelativeToolTip": "gBanker.Web\\Controllers\\CommonReportGeneratorController.cs",
+              "ViewState": "AgIAACcBAAAAAAAAAAAmwIkAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T10:41:44.386Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "employeeReportManager2.js",
+              "DocumentMoniker": "E:\\current works\\dev\\HR_GK (1)\\HR_GK\\gHRM\\gBanker.Web\\Assets\\js\\app\\employee\\employeeReportManager2.js",
+              "RelativeDocumentMoniker": "gBanker.Web\\Assets\\js\\app\\employee\\employeeReportManager2.js",
+              "ToolTip": "E:\\current works\\dev\\HR_GK (1)\\HR_GK\\gHRM\\gBanker.Web\\Assets\\js\\app\\employee\\employeeReportManager2.js",
+              "RelativeToolTip": "gBanker.Web\\Assets\\js\\app\\employee\\employeeReportManager2.js",
+              "ViewState": "AgIAAAsCAAAAAAAAAAAiwBcCAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-07-30T06:40:14.005Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "EmployeeReportController.cs",
+              "DocumentMoniker": "E:\\current works\\dev\\HR_GK (1)\\HR_GK\\gHRM\\gBanker.Web\\Controllers\\Employee\\EmployeeReportController.cs",
+              "RelativeDocumentMoniker": "gBanker.Web\\Controllers\\Employee\\EmployeeReportController.cs",
+              "ToolTip": "E:\\current works\\dev\\HR_GK (1)\\HR_GK\\gHRM\\gBanker.Web\\Controllers\\Employee\\EmployeeReportController.cs",
+              "RelativeToolTip": "gBanker.Web\\Controllers\\Employee\\EmployeeReportController.cs",
+              "ViewState": "AgIAAAEEAAAAAAAAAIA3wAIEAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T05:26:56.679Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "EmployeeReport2.cshtml",
+              "DocumentMoniker": "E:\\current works\\dev\\HR_GK (1)\\HR_GK\\gHRM\\gBanker.Web\\Views\\EmployeeReport\\EmployeeReport2.cshtml",
+              "RelativeDocumentMoniker": "gBanker.Web\\Views\\EmployeeReport\\EmployeeReport2.cshtml",
+              "ToolTip": "E:\\current works\\dev\\HR_GK (1)\\HR_GK\\gHRM\\gBanker.Web\\Views\\EmployeeReport\\EmployeeReport2.cshtml",
+              "RelativeToolTip": "gBanker.Web\\Views\\EmployeeReport\\EmployeeReport2.cshtml",
+              "ViewState": "AgIAAF8AAAAAAAAAAAAAADgAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-30T06:07:44.51Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "PRProcessController.cs",
+              "DocumentMoniker": "E:\\current works\\dev\\HR_GK (1)\\HR_GK\\gHRM\\gBanker.Web\\Controllers\\Payroll\\PRProcessController.cs",
+              "RelativeDocumentMoniker": "gBanker.Web\\Controllers\\Payroll\\PRProcessController.cs",
+              "ToolTip": "E:\\current works\\dev\\HR_GK (1)\\HR_GK\\gHRM\\gBanker.Web\\Controllers\\Payroll\\PRProcessController.cs",
+              "RelativeToolTip": "gBanker.Web\\Controllers\\Payroll\\PRProcessController.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAAAG4AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T10:18:18.888Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "OfficeController.cs",
+              "DocumentMoniker": "E:\\current works\\dev\\HR_GK (1)\\HR_GK\\gHRM\\gBanker.Web\\Controllers\\Basic\\OfficeController.cs",
+              "RelativeDocumentMoniker": "gBanker.Web\\Controllers\\Basic\\OfficeController.cs",
+              "ToolTip": "E:\\current works\\dev\\HR_GK (1)\\HR_GK\\gHRM\\gBanker.Web\\Controllers\\Basic\\OfficeController.cs",
+              "RelativeToolTip": "gBanker.Web\\Controllers\\Basic\\OfficeController.cs",
+              "ViewState": "AgIAAHwCAAAAAAAAAAAgwIQCAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T10:18:18.844Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "EmployeeReport.cshtml",
+              "DocumentMoniker": "E:\\current works\\dev\\HR_GK (1)\\HR_GK\\gHRM\\gBanker.Web\\Views\\EmployeeReport\\EmployeeReport.cshtml",
+              "RelativeDocumentMoniker": "gBanker.Web\\Views\\EmployeeReport\\EmployeeReport.cshtml",
+              "ToolTip": "E:\\current works\\dev\\HR_GK (1)\\HR_GK\\gHRM\\gBanker.Web\\Views\\EmployeeReport\\EmployeeReport.cshtml",
+              "RelativeToolTip": "gBanker.Web\\Views\\EmployeeReport\\EmployeeReport.cshtml",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAAACsAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-30T06:06:57.058Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "prProcessManager.js",
+              "DocumentMoniker": "E:\\current works\\dev\\HR_GK (1)\\HR_GK\\gHRM\\gBanker.Web\\Assets\\js\\app\\payroll\\prProcessManager.js",
+              "RelativeDocumentMoniker": "gBanker.Web\\Assets\\js\\app\\payroll\\prProcessManager.js",
+              "ToolTip": "E:\\current works\\dev\\HR_GK (1)\\HR_GK\\gHRM\\gBanker.Web\\Assets\\js\\app\\payroll\\prProcessManager.js",
+              "RelativeToolTip": "gBanker.Web\\Assets\\js\\app\\payroll\\prProcessManager.js",
+              "ViewState": "AgIAAAsBAAAAAAAAAAAkwBIBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-07-30T06:56:57.605Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "prProcessManager_admin.js",
+              "DocumentMoniker": "E:\\current works\\dev\\HR_GK (1)\\HR_GK\\gHRM\\gBanker.Web\\Assets\\js\\app\\payroll\\prProcessManager_admin.js",
+              "RelativeDocumentMoniker": "gBanker.Web\\Assets\\js\\app\\payroll\\prProcessManager_admin.js",
+              "ToolTip": "E:\\current works\\dev\\HR_GK (1)\\HR_GK\\gHRM\\gBanker.Web\\Assets\\js\\app\\payroll\\prProcessManager_admin.js",
+              "RelativeToolTip": "gBanker.Web\\Assets\\js\\app\\payroll\\prProcessManager_admin.js",
+              "ViewState": "AgIAAN0BAAAAAAAAAAAUwOsBAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-07-29T11:01:06.62Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Index_admin.cshtml",
+              "DocumentMoniker": "E:\\current works\\dev\\HR_GK (1)\\HR_GK\\gHRM\\gBanker.Web\\Views\\PRProcess\\Index_admin.cshtml",
+              "RelativeDocumentMoniker": "gBanker.Web\\Views\\PRProcess\\Index_admin.cshtml",
+              "ToolTip": "E:\\current works\\dev\\HR_GK (1)\\HR_GK\\gHRM\\gBanker.Web\\Views\\PRProcess\\Index_admin.cshtml",
+              "RelativeToolTip": "gBanker.Web\\Views\\PRProcess\\Index_admin.cshtml",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAAAE0AAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-29T11:00:51.486Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "SalaryGenerateHelper_Office.cs",
+              "DocumentMoniker": "E:\\current works\\dev\\HR_GK (1)\\HR_GK\\gHRM\\gBanker.Web\\Helpers\\SalaryGenerateHelper_Office.cs",
+              "RelativeDocumentMoniker": "gBanker.Web\\Helpers\\SalaryGenerateHelper_Office.cs",
+              "ToolTip": "E:\\current works\\dev\\HR_GK (1)\\HR_GK\\gHRM\\gBanker.Web\\Helpers\\SalaryGenerateHelper_Office.cs",
+              "RelativeToolTip": "gBanker.Web\\Helpers\\SalaryGenerateHelper_Office.cs",
+              "ViewState": "AgIAAHMCAAAAAAAAAIA5wHcCAAB5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T10:18:19.12Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "EmployeeTransferNewController.cs",
+              "DocumentMoniker": "E:\\current works\\dev\\HR_GK (1)\\HR_GK\\gHRM\\gBanker.Web\\Controllers\\Transfer\\EmployeeTransferNewController.cs",
+              "RelativeDocumentMoniker": "gBanker.Web\\Controllers\\Transfer\\EmployeeTransferNewController.cs",
+              "ToolTip": "E:\\current works\\dev\\HR_GK (1)\\HR_GK\\gHRM\\gBanker.Web\\Controllers\\Transfer\\EmployeeTransferNewController.cs",
+              "RelativeToolTip": "gBanker.Web\\Controllers\\Transfer\\EmployeeTransferNewController.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAgwKIBAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-14T06:25:47.854Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

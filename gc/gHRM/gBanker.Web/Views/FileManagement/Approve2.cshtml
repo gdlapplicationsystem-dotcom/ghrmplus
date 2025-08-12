@@ -1,0 +1,289 @@
+﻿@model gHRM.Web.ViewModels.FeedBack.FileManagementRegisterViewModel
+@{
+    ViewBag.Title = "Forward File With Comments ";
+    Layout = "~/Views/Shared/_AdminLteLayout.cshtml";
+    var empList = Model == null ? null : Model.EmployeeList;
+}
+<style>
+    .jtable > thead > tr {
+        height: 50px;
+    }
+</style>
+
+
+<script type="text/javascript">
+
+
+        function LoadOfficeWiseAssetUser(officeID) {
+            if (officeID != "") {
+                var ddlAssetUser = $('#EmployeeCode');
+            $.ajax({
+                type: 'GET',
+                contentType: "application/json; charset=utf-8",
+                url: '@Url.Action("GetOfficeWiseAssetUserList_dept", "EmployeeProfileReport", "http")',
+                data: { officeID: officeID },
+                dataType: 'json',
+                async: false,
+                success: function (data) {
+                    if (data.length > 0) {
+                        ddlAssetUser.html('');
+                        //$("#AssetUser").html("<option value='0'>Please Select</option>").selected;
+                        $.each(data, function (id, option) {
+                            ddlAssetUser.append($('<option></option>').val(option.Value).html(option.Text));
+                        });
+                    } else {
+                        $("#AssetUser").html("<option value='0'>Please Select</option>");
+                    }
+                },
+                error: function (request, status, error) {
+                    alert(request.statusText + "/" + request.statusText + "/" + error);
+                }
+            });
+        }
+        else {
+            $("#AssetUser").empty();
+        }
+        }
+
+
+
+    function reloadGrid() {
+
+        $('#grid').jtable('load', { QType: '1', SolvedStatus: '1' });
+
+    }
+
+    function GetDownloadFile(FileUploadId) {
+        //alert("Do");
+        window.location.href = '@Url.Action("DownloadFile", "FileManagement")?FileUploadId=' + FileUploadId;
+    }
+
+    function GetViewFile(FileUploadId) {
+        //alert("Do");
+        window.location.href = '@Url.Action("ViewFile", "FileManagement")?FileUploadId=' + FileUploadId;
+    }
+
+
+
+    function ApproveFile(id) {
+    $.alert.open('confirm', 'Are you sure you want to forward this file?', function (button) {
+        if (button == 'yes') {
+
+            var notes = $('#MainText').val();
+            var empid = $('#EmployeeCode').val();
+
+            $.ajax({
+                type: 'GET',
+                contentType: "application/json; charset=utf-8",
+                url: '@Url.Action("ApproveFile3", "FileManagement")',
+                data: { id: id, notes: notes, empid: empid },
+                dataType: 'json',
+                async: true,
+                success: function (Result) {
+                    // Display success message
+                    $.alert.open("Message", "File forwarded successfully.");
+
+                   // Delay redirection by 50 seconds (50,000 ms)
+                    setTimeout(function () {
+                        location.href = '@Url.Action("Index", "Home")';
+                    }, 5000); // 5 seconds
+                },
+                error: function (request, status, error) {
+                    alert(request.statusText + "/" + request.statusText + "/" + error);
+                }
+            });
+            return true;
+        } else {
+            hiddenField.value = 'false';
+            return false;
+        }
+    });
+}
+
+
+
+      function Reject(id) {
+        $.alert.open('confirm', 'Are you sure you want to reject this file?', function (button) {
+            if (button == 'yes') {
+                $.ajax({
+                    type: 'GET',
+                    contentType: "application/json; charset=utf-8",
+                    url: '@Url.Action("Reject", "FileManagement", "http")',
+                    data: { id: id },
+                    dataType: 'json',
+                    async: true,
+                    success: function (Result) {
+                        //$('#grid').jtable('load', { EmployeeId: 0 });
+                        reloadGrid();
+                        $.alert.open("Message","File Rejected Successfully.");
+
+                    },
+                    error: function (request, status, error) {
+                        alert(request.statusText + "/" + request.statusText + "/" + error);
+                    }
+                });
+                return true;
+            }
+            else {
+                hiddenField.value = 'false';
+                return false;
+            }
+        });
+    }
+
+    $(document).ready(function () {
+
+
+        $('#DepartmentId').change(function () {
+            var DepartmentId = $('#DepartmentId').val();
+            LoadOfficeWiseAssetUser(DepartmentId);
+        });
+
+
+        $('#grid').jtable({
+            paging: true,
+            pageSize: 100,
+            sorting: false,
+            defaultSorting: 'id',
+            actions: {
+                listAction: function (postData, jtParams) {
+
+                    return $.Deferred(function ($dfd) {
+                        $.ajax({
+                            url: '/FileManagement/FileRegisterSolvedStatusWise?jtStartIndex=' + jtParams.jtStartIndex + '&jtPageSize=' + jtParams.jtPageSize + '&jtSorting=' + jtParams.jtSorting,
+                            type: 'POST',
+                            dataType: 'json',
+                            data: postData,
+                            success: function (data) {
+                                $dfd.resolve(data);
+                            },
+                            error: function () {
+                                $dfd.reject();
+                            }
+                        });
+                    });
+                }
+            },
+
+
+            fields: {
+                OrderId: {
+                    key: true,
+                    list: false,
+                    create: false,
+                    edit: false
+                },
+                EmployeeCode: {
+                    title: 'From',
+                    width: '20%'
+                },
+                FeedbackDateMsg: {
+                    title: 'Date',
+                    width: '15%'
+                },
+                DownloadLink2: {
+                    title: "View",
+                    sorting: false,
+                    display: function (data) {
+                        return "<div class='text-center'><a href='#' OnClick= GetViewFile('" + data.record.FeedbackRegisterID + "'" + ");><i class='fa fa-eye'></i></a></div>";
+                    }
+                },
+                DownloadLink: {
+                    title: "Download",
+                    sorting: false,
+                    display: function (data) {
+                        return "<div class='text-center'><a href='#' OnClick= GetDownloadFile('" + data.record.FeedbackRegisterID + "'" + ");><i class='fa fa-download'></i></a></div>";
+                    }
+                },
+                EditLink: {
+                    title: "Forward",
+                    disable: true,
+                    sorting: false,
+                    display: function (data) {
+                        return '<div class="text-center"><a href="#" OnClick="ApproveFile(' + data.record.FeedbackRegisterID + ');"><i class="fa fa-forward"></i></a></div>';
+                    }
+                }
+                //, DeleteLink: {
+                //    title: "Reject",
+                //    display: function (data) {
+                //        return '<div class="text-center"><a href="#" OnClick="Reject(' + data.record.FeedbackRegisterID + ');"><i class="fa fa-thumbs-down"></i></a></div>';
+                //    }
+                //}
+            }
+        });
+
+        reloadGrid();
+    });
+</script>
+
+&nbsp;
+<h2 class="page-title">File Management</h2>
+&nbsp;
+
+@using (Html.BeginForm("Index", "FileManagement", FormMethod.Post, new { enctype = "multipart/form-data", @class = "form-horizontal", @id = "Index" }))
+{
+<div class="form-horizontal">
+
+    <fieldset>
+        <legend>File Forward with comments/notes</legend>
+
+        <div class="row">
+            <div class="col-sm-12">
+                <div class="form-group">
+                    @Html.Label("", new { @class = "control-label col-md-2 required align-left" })
+                    <div class="col-sm-12">
+                        @Html.TextAreaFor(model => model.MainText, new { @class = "form-control", rows = "5", cols = "10" })
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="row">
+            <div class="col-sm-12">
+                <div class="form-group">
+                    @Html.LabelFor(model => model.DepartmentName, htmlAttributes: new { @class = "control-label col-md-4 required" })
+                    <div class="col-sm-6">
+                        @Html.DropDownListFor(model => model.DepartmentId, Model.DepartmentList, new { @class = "form-control" })
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-sm-12">
+                <div class="form-group">
+                    @Html.Label("Employee List", htmlAttributes: new { @class = "control-label col-md-4 required" })
+                    <div class="col-md-6">
+                        @Html.DropDownList("EmployeeCode", Enumerable.Empty<SelectListItem>(), "--Select Employee --", new { @class = "form-control" })
+                        <input type="hidden" id="hidEmployeeCode" name="hidEmployeeCode" />
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+    </fieldset>
+
+
+        @if (TempData["Success"] != null)
+        {
+            <script>
+                $(".panel-body .create-success").show(700).fadeToggle(2000);
+            </script>
+        }
+        @if (TempData["Error"] != null)
+        {
+            <script>
+
+                $(".danger .create-content").show(700).fadeToggle(2000);
+
+            </script>
+        }
+
+        <div id="grid">
+
+        </div>
+</div>
+}
+

@@ -1,0 +1,2 @@
+http://158.178.224.106:9191/api/v1/health-center/api-id/289
+{"status":200,"object":null}

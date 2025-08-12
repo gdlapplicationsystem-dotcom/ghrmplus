@@ -1,0 +1,2 @@
+http://158.178.224.106:9191/api/v1/health-center/api-id/216
+{"status":200,"object":{"id":407,"apiOfficeId":216,"name":"Datmara Health center (HC)","centerCode":"1108","address":"PS: ???????, PS-EN:N/A, District:?????????, District-EN:N/A","officeLevel":4,"firstLevel":"1000","secondLevel":"1001","thirdLevel":"11","fourthLevel":"1108","fifthLevel":null,"officeTypeId":6,"createdAt":null,"lastUpdatedAt":[2022,4,24,14,28,59,867000000],"active":true}}

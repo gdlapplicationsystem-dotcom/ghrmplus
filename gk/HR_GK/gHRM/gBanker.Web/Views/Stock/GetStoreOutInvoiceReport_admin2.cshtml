@@ -1,0 +1,116 @@
+﻿@model IEnumerable<gHRM.Web.ViewModels.StoreOutInvoiceReportViewModel>
+
+@{
+    ViewBag.Title = "Index";
+    Layout = "~/Views/Shared/_AdminLteLayout.cshtml";
+}
+
+<style type="text/css">
+    .jtable > thead > tr {
+        height: 50px;
+        background: #12b8ee !important;
+        color: #FFFFFF !important;
+    }
+</style>
+
+
+@section Scripts {
+    @Scripts.Render("~/bundles/jqueryui")
+
+<script>
+    $(document).ready(function () {
+    // Save Changes button click event handler (outside the loop)
+    $('#saveChanges').on('click', function () {
+        var data = [];
+        $('#itemTable tbody tr').each(function () {
+            var $row = $(this);
+            var itemID = $row.find('[name^="ItemID_"]').val();
+            var itemName = $row.find('[name^="ItemName_"]').val();
+            var quantity = $row.find('[name^="Quantity_"]').val();
+            var salePrice = $row.find('[name^="Sale_Price_"]').val();
+            var discount = $row.find('[name^="Discount_"]').val();
+            // Add more fields as needed
+            data.push({ ItemID: itemID, ItemName: itemName, Quantity: quantity, Sale_Price: salePrice, Discount: discount });
+        });
+
+        // Send data to server using AJAX for saving
+        $.ajax({
+            url: '@Url.Action("SaveChanges", "Item")',
+            type: 'POST',
+            contentType: 'application/json',
+            data: JSON.stringify(data),
+            success: function (response) {
+                // Handle success
+            },
+            error: function (xhr, status, error) {
+                // Handle error
+            }
+        });
+    });
+});
+
+
+</script>
+}
+
+<h2 class="page-title">Invoice Report Edit</h2>
+
+@using (Html.BeginForm())
+{
+    @Html.AntiForgeryToken()
+
+    <div class="form-horizontal">
+        @Html.ValidationSummary(true, "", new { @class = "text-danger" })
+        <div class="container-fluid">
+            <div class="col-sm-12">
+                <div class="form-group">
+                    <table id="itemTable">
+                        <thead>
+                            <tr>
+                                <th>SL</th>
+                                <th>Item Description</th>
+                                <th>Quantity</th>
+                                <th>Sale Price</th>
+                                <th>Discount</th>
+                                <th>Total</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @{
+                                var i = 0;
+                                decimal total = 0;
+                            }
+                            @foreach (var item in Model)
+                            {
+                                <tr>
+                                    <td>@(i+1)</td>
+                                    <td>@item.ItemName</td>
+                                    <td><input type="text" name="Quantity_@(i)" class="quantity" value="@item.Quantity" /></td>
+                                    <td><input type="text" name="Sale_Price_@(i)" class="salePrice" value="@item.Sale_Price" /></td>
+                                    <td><input type="text" name="Discount_@(i)" class="discount" value="@item.Discount" /></td>
+                                    <td><input type="text" name="Total_@(i)" class="total" value="@item.Sale_Price" readonly /></td>
+                                  
+                                    <input type="hidden" name="ItemID_@(i)" value="@item.ItemID" />
+                                </tr>
+                                i++;
+                                total = total + item.Sub_Total;
+                            }
+                            <tr>
+                                <td colspan="4" >&nabla;</td>
+                                <td>Total : </td>
+                                <td>  </td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <button type="button" id="saveChanges">Save Changes</button>
+                </div>
+            </div>
+        </div>
+    </div>
+}
+
+
+
+

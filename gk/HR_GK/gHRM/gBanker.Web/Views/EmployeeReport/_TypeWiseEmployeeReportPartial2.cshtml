@@ -1,0 +1,152 @@
+﻿@model gHRM.Web.ViewModels.EmployeeReportViewModel
+
+@{
+    var pvOfficeNevigation = new gHRM.Web.ViewModels.OfficeNevigationPartialViewModel();
+    pvOfficeNevigation.OfficeTypeList = Model.OfficeTypeList;
+    pvOfficeNevigation.ZoneList = Model.ZoneList;
+    pvOfficeNevigation.AreaList = Model.AreaList;
+    pvOfficeNevigation.UnitList = Model.UnitList;
+    pvOfficeNevigation.OfficeTypeId = Convert.ToInt32(Model.OfficeTypeId);
+
+    if (Convert.ToInt32(Model.OfficeTypeId) == 1)
+    {
+        pvOfficeNevigation.PVHeadOfficeId = Model.HeadOfficeId.ToString();
+    }
+    else if (Convert.ToInt32(Model.OfficeTypeId) == 3)
+    {
+        pvOfficeNevigation.PVProjectId = Model.ProjectId.ToString();
+    }
+    else if (Convert.ToInt32(Model.OfficeTypeId) == 4)
+    {
+        pvOfficeNevigation.ZoneId = (Model.ZoneId).ToString();
+    }
+    else if (Convert.ToInt32(Model.OfficeTypeId) == 5)
+    {
+        pvOfficeNevigation.ZoneId = (Model.ZoneId).ToString();
+        pvOfficeNevigation.AreaId = (Model.AreaId).ToString();
+    }
+    else if (Convert.ToInt32(Model.OfficeTypeId) == 6)
+    {
+        pvOfficeNevigation.ZoneId = (Model.ZoneId).ToString();
+        pvOfficeNevigation.AreaId = (Model.AreaId).ToString();
+        pvOfficeNevigation.UnitId = Model.UnitId.ToString();
+    }
+}
+
+<div class="form-horizontal" style="padding-top: 20px;">
+    @Html.ValidationSummary(true, "", new { @class = "text-danger" })
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-sm-6">
+                <div class="form-group">
+                    <label class="control-label col-md-4">Report Type</label>
+                    <div class="col-md-8">
+                        @Html.DropDownListFor(model => model.ReportType, Model.ReportList, new { @class = "form-control" })
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="row hideEmpCode">
+            <div class="col-sm-6">
+                <div class="form-group">
+                    <label class="control-label col-md-4">Employee Code</label>
+                    <div class="col-md-8">
+                        @Html.TextBoxFor(model => model.EmployeeCode, new { @class = "form-control" })
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row hideBloodGroup">
+            <div class="col-sm-6">
+                <div class="form-group">
+                    <label class="control-label col-md-4">Blood Group</label>
+                    <div class="col-md-8">
+                        @Html.DropDownListFor(model => model.BloodGroup, Model.BloodGroupList, new { @class = "form-control" })
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="row employeeStatus">
+            <div class="col-sm-6">
+                <div class="form-group">
+                    <label class="control-label col-md-4">Employee Status</label>
+                    <div class="col-md-8">
+                        @Html.DropDownListFor(model => model.EmployeeStatus, Model.EmployeeStatusList, new { @class = "form-control" })
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row reportDate">
+            <div class="col-sm-6">
+                <div class="form-group">
+                    <label class="control-label col-md-4">Date From</label>
+                    <div class="col-md-8">
+                        @Html.TextBoxFor(model => model.DateFrom, new { @class = "form-control ddl-datepicker", @autocomplete = "off" })
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-6">
+                <div class="form-group">
+                    <label class="control-label col-md-4">Date To</label>
+                    <div class="col-md-8">
+                        @Html.TextBoxFor(model => model.DateTo, new { @class = "form-control ddl-datepicker", @autocomplete = "off" })
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="officeNavigation">
+            @*@Html.Partial("~/Views/Shared/_OfficeNevigationPane.cshtml", pvOfficeNevigation)*@
+        </div>
+
+        <div class="employeeServiceBook digitalIDCardSection">
+            @*@Html.Partial("~/Views/Shared/_OfficeNevigationPane.cshtml", pvOfficeNevigation)*@
+            <div class="row">
+                @*<div class="col-sm-6">
+                    <div class="form-group">
+                        <label class="control-label col-md-4">Department</label>
+                        <div class="col-md-8">
+                            @Html.DropDownListFor(model => model.DepartmentId, Model.DepartmentList, "-Select One-", new { @class = "form-control" })
+                        </div>
+                    </div>
+                </div>*@
+                <div class="col-sm-6">
+                    <div class="form-group">
+                        <label class="control-label col-md-4">Employee Code</label>
+                        <div class="col-md-8">
+                            @Html.TextBoxFor(model => model.EmployeeCode, new { @class = "form-control employeeCode" })
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            @*<div class="row">
+                <div class="col-sm-6">
+                    <div class="form-group">
+                        <label class="control-label col-md-4">Employee Code</label>
+                        <div class="col-md-8">
+                            @Html.TextBoxFor(model => model.EmployeeCodeMultiple, new { @class = "form-control employeeCodeMultiple" })
+                        </div>
+                    </div>
+                </div>
+            </div>*@
+        </div>
+
+        <div class="row">
+            <div class="col-sm-6">
+                <div class="form-group">
+                    <label class="control-label col-md-4"></label>
+                    <div class="col-md-4">
+                        <input type="button" id="btnPrint" value="Print" class="btn btn-primary" />
+                    </div>
+
+                    <div class="exelPrint">
+                        <input type="button" id="btnExelPrint" value="Print Exel" class="btn btn-primary" />
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

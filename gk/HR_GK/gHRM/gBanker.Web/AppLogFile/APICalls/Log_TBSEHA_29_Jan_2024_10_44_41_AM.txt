@@ -1,0 +1,2 @@
+http://103.26.136.124:9191/api/v1/health-center/api-id/204
+{"status":200,"object":{"id":433,"apiOfficeId":204,"name":"Mukhi school bazar health center (HC)","centerCode":"064","address":"PS: ????? ??????, PS-EN:N/A, District:????? ????????, District-EN:N/A","officeLevel":4,"firstLevel":"1000","secondLevel":"01010","thirdLevel":"07","fourthLevel":"064","fifthLevel":null,"officeTypeId":6,"createdAt":null,"lastUpdatedAt":[2022,5,25,10,45,12,347000000],"active":true}}

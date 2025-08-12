@@ -1,0 +1,63 @@
+﻿@model gHRM.Web.ViewModels.Inventory.ItemManufacturersViewModel
+
+@{
+    ViewBag.Title = "Item Manufacturers";
+    Layout = "~/Views/Shared/_AdminLteLayout.cshtml";
+}
+
+<h2 class="page-title">Item Manufacturers</h2>
+<br />
+@using (Html.BeginForm("ItemManufacturers", "Common", FormMethod.Post, new { enctype = "multipart/form-data", @class = "form-horizontal global-submit-form" }))
+{
+    @Html.AntiForgeryToken()
+    @Html.HiddenFor(model=> model.Id)
+    <div class="container-fluid">       
+        <div class="row">
+            <div class="col-sm-6">
+                <div class="form-group">
+                    @Html.LabelFor(model => model.Code, new { @class = "control-label col-md-4 required" })
+                    <div class="col-md-6">
+                        @Html.TextBoxFor(model => model.Code, new { @class = "form-control" })
+                        @Html.ValidationMessageFor(model => model.Code, "", new { @class = "text-danger" })
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-sm-6">
+                <div class="form-group">
+                    @Html.LabelFor(model => model.Name, new { @class = "control-label col-md-4 required" })
+                    <div class="col-md-6">
+                        @Html.TextBoxFor(model => model.Name, new { @class = "form-control" })
+                        @Html.ValidationMessageFor(model => model.Name, "", new { @class = "text-danger" })
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-sm-6">
+                <div class="form-group">
+                    @Html.LabelFor(model => model.Description, new { @class = "control-label col-md-4" })
+                    <div class="col-md-6">
+                        @Html.TextAreaFor(model => model.Description, new { @class = "form-control" })
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-sm-12">
+                <div class="form-group form-action" style="padding:10px;margin:5px;">
+                    <input type="button" value="Save" id="btnSave" class="btn btn-success" onclick="AddItemManufacturer('/Common/ItemManufacturers')" />
+                    <input type="button" value="Update" id="btnUpdate" class="btn btn-success" style="display:none" onclick="UpdateItemManufacturer()" />
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="grid"></div>
+}
+
+@section Scripts {
+    @Scripts.Render("~/bundles/jqueryui")
+    @Scripts.Render("~/bundles/jtable")
+    <script src="~/Assets/js/app/inventory/itemManufacturersManager.js?v=@gHRM.Core.Utilities.CommonHelper.DEV_VERSION()"></script>
+}

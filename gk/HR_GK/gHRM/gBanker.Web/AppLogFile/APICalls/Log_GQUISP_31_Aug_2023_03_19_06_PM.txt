@@ -1,0 +1,2 @@
+http://158.178.224.106:9191/api/v1/patient/patient-ids/pid/0175-202/1
+{"status":200,"collection":[{"pid":"0175-202110566","mobileNumber":"01724353453","fullName":"tesfr","id":566}]}

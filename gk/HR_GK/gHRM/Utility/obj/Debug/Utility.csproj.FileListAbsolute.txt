@@ -1,0 +1,17 @@
+E:\Mahbub\HR_GK\gHRM\Utility\bin\Debug\Utility.dll
+E:\Mahbub\HR_GK\gHRM\Utility\bin\Debug\Utility.pdb
+E:\Mahbub\HR_GK\gHRM\Utility\obj\Debug\Utility.csproj.CoreCompileInputs.cache
+E:\Mahbub\HR_GK\gHRM\Utility\obj\Debug\Utility.dll
+E:\Mahbub\HR_GK\gHRM\Utility\obj\Debug\Utility.pdb
+F:\Mahbub\HR_GK\gHRM\Utility\bin\Debug\Utility.dll
+F:\Mahbub\HR_GK\gHRM\Utility\bin\Debug\Utility.pdb
+F:\Mahbub\HR_GK\gHRM\Utility\obj\Debug\Utility.csproj.AssemblyReference.cache
+F:\Mahbub\HR_GK\gHRM\Utility\obj\Debug\Utility.csproj.CoreCompileInputs.cache
+F:\Mahbub\HR_GK\gHRM\Utility\obj\Debug\Utility.dll
+F:\Mahbub\HR_GK\gHRM\Utility\obj\Debug\Utility.pdb
+H:\TFS\HR_GK\gHRM\Utility\bin\Debug\Utility.dll
+H:\TFS\HR_GK\gHRM\Utility\bin\Debug\Utility.pdb
+H:\TFS\HR_GK\gHRM\Utility\obj\Debug\Utility.csproj.AssemblyReference.cache
+H:\TFS\HR_GK\gHRM\Utility\obj\Debug\Utility.csproj.CoreCompileInputs.cache
+H:\TFS\HR_GK\gHRM\Utility\obj\Debug\Utility.dll
+H:\TFS\HR_GK\gHRM\Utility\obj\Debug\Utility.pdb

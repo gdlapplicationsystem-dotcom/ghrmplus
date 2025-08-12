@@ -1,0 +1,2 @@
+http://158.178.224.106:9191/api/v1/health-center/api-id/117
+{"status":200,"object":{"id":277,"apiOfficeId":117,"name":"Nimpura  Health Centre (HC)","centerCode":"0601","address":"PS: ??????, PS-EN:Chargat, District:???????, District-EN:Rajshahi","officeLevel":4,"firstLevel":"1000","secondLevel":"1001","thirdLevel":"06","fourthLevel":"0601","fifthLevel":null,"officeTypeId":6,"createdAt":null,"lastUpdatedAt":[2022,4,24,14,28,56,556000000],"active":true}}

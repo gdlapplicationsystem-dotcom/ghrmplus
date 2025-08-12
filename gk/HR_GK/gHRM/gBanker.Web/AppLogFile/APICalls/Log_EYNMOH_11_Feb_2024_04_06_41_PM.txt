@@ -1,0 +1,2 @@
+http://103.26.136.124:9191/api/v1/health-center/api-id/202
+{"status":200,"object":{"id":431,"apiOfficeId":202,"name":"Kalibari Health Center (HC)","centerCode":"088","address":null,"officeLevel":4,"firstLevel":"1000","secondLevel":"01010","thirdLevel":"07","fourthLevel":"088","fifthLevel":null,"officeTypeId":6,"createdAt":null,"lastUpdatedAt":[2024,1,17,15,48,15,649000000],"active":true}}

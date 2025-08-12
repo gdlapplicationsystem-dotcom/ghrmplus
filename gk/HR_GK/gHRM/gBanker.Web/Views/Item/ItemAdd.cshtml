@@ -1,0 +1,177 @@
+﻿@model gHRM.Web.ViewModels.Inventory.ItemsViewModel
+
+@{
+    ViewBag.Title = "Item Entry";
+    Layout = "~/Views/Shared/_AdminLteLayout.cshtml";
+}
+<style type="text/css">
+    th {
+        height: 40px;
+        vertical-align: top;
+        margin-top: 0px !important;
+        padding-top: 0px !important;
+    }
+
+    span.jtable-column-header-text {
+        margin-top: 0px !important;
+    }
+</style>
+
+<script>
+    $(document).ready(function () {
+        $("#TypeId").change(function () {
+            $("#CategoryId").html('<option value="">Please Select</option>')
+            if ($(this).val()) {
+                var data = GenerateAjaxRequist('/Common/GetAllProductLebelWise', JSON.stringify({ lebelNo: 2, parentID: $(this).val() }), "POST");
+
+                for (var i = 0; i < data.Records.length; i++) {
+                    //alert(data.Records[i].CateorSubCateCode.length)
+                    $("#CategoryId").append('<option value=' + data.Records[i].MultiCategoryID + '>' +
+                        data.Records[i].CategoryName
+                        + (data.Records[i].CategoryCode === null ? '' : ' (' + data.Records[i].CategoryCode + ')') + '</option>')
+                }
+            }
+            $("#CategoryId").change();
+        });
+
+        $("#CategoryId").change(function () {
+            $("#SubCategoryId").html('<option value="">Please Select</option>')
+            if ($(this).val()) {
+                var data = GenerateAjaxRequist('/Common/GetAllProductLebelWise', JSON.stringify({ lebelNo: 3, parentID: $(this).val() }), "POST");
+
+                for (var i = 0; i < data.Records.length; i++) {
+                    $("#SubCategoryId").append('<option value=' + data.Records[i].MultiCategoryID + '>' +
+                        data.Records[i].CategoryName
+                        + (data.Records[i].CategoryCode === null ? '' : ' (' + data.Records[i].CategoryCode + ')') + '</option>')
+                }
+            }
+
+        });
+    });
+
+
+</script>
+
+
+
+@Html.ActionLink("Back to Item List", "ItemDetails", null, new { @class = "btn btn-success btn-sm pull-right" })
+&nbsp;
+<h2 class="page-title">Item Entry</h2>
+<br />
+@using (Html.BeginForm("ItemAdd", "Item", FormMethod.Post, new { enctype = "multipart/form-data", @class = "form-horizontal global-submit-form" }))
+{
+    @Html.AntiForgeryToken()
+    @Html.HiddenFor(model => model.Id)
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-sm-6">
+                <div class="form-group">
+                    @Html.LabelFor(model => model.TypeId, new { @class = "control-label col-md-4 required" })
+                    <div class="col-md-6">
+                        @Html.DropDownListFor(model => model.TypeId, Model.ItemTypeList, new { @class = "form-control" })
+                        @Html.ValidationMessageFor(model => model.TypeId, "", new { @class = "text-danger" })
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-6">
+                <div class="form-group">
+                    @Html.LabelFor(model => model.CategoryId, new { @class = "control-label col-md-4 required" })
+                    <div class="col-md-6">
+                        @Html.DropDownListFor(model => model.CategoryId, Model.CategoryList, new { @class = "form-control" })
+                        @Html.ValidationMessageFor(model => model.CategoryId, "", new { @class = "text-danger" })
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-sm-6">
+                <div class="form-group">
+                    @Html.LabelFor(model => model.SubCategoryId, new { @class = "control-label col-md-4 required" })
+                    <div class="col-md-6">
+                        @Html.DropDownListFor(model => model.SubCategoryId, Model.SubCategoryList, new { @class = "form-control" })
+                        @Html.ValidationMessageFor(model => model.SubCategoryId, "", new { @class = "text-danger" })
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-6">
+                <div class="form-group">
+                    @*@Html.LabelFor(model => model.ManufacturerId, new { @class = "control-label col-md-4 required" })*@
+                    <label class="control-label col-md-4 required">Brand</label>
+                    <div class="col-md-6">
+                        @Html.DropDownListFor(model => model.ManufacturerId, Model.ManufacturerList, new { @class = "form-control" })
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-sm-6">
+                <div class="form-group">
+                    @Html.LabelFor(model => model.UnitId, new { @class = "control-label col-md-4 required" })
+                    <div class="col-md-6">
+                        @Html.DropDownListFor(model => model.UnitId, Model.ItemUnitList, new { @class = "form-control" })
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-6">
+                <div class="form-group">
+                    @Html.LabelFor(model => model.ItemName, new { @class = "control-label col-md-4 required" })
+                    <div class="col-md-6">
+                        @Html.TextBoxFor(model => model.ItemName, new { @class = "form-control" })
+                    </div>
+                </div>
+            </div>
+            @*<div class="col-sm-6">
+            <div class="form-group">
+                @Html.LabelFor(model => model.SalePrice, new { @class = "control-label col-md-4" })
+                <div class="col-md-6">
+                    @Html.TextBoxFor(model => model.SalePrice, new { @class = "form-control" })
+                </div>
+            </div>
+        </div>*@
+        </div>
+        <div class="row">
+            @*<div class="col-sm-6">
+                <div class="form-group">
+                    @Html.LabelFor(model => model.ItemCode, new { @class = "control-label col-md-4 required" })
+                    <div class="col-md-6">
+                        @Html.TextBoxFor(model => model.ItemCode, new { @class = "form-control" })
+                    </div>
+                </div>
+            </div>*@
+           
+
+        </div>
+        <div class="row">
+            <div class="col-sm-6">
+                <div class="form-group">
+                    @Html.LabelFor(model => model.MinStockLevel, new { @class = "control-label col-md-4" })
+                    <div class="col-md-6">
+                        @Html.TextBoxFor(model => model.MinStockLevel, new { @class = "form-control" })
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-6">
+                <div class="form-group">
+                    @Html.LabelFor(model => model.MaxStockLevel, new { @class = "control-label col-md-4" })
+                    <div class="col-md-6">
+                        @Html.TextBoxFor(model => model.MaxStockLevel, new { @class = "form-control" })
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-sm-12">
+                <div class="form-group form-action" style="padding:10px;margin:5px;">
+                    <input type="submit" value="Save" id="btnSave" class="btn btn-primary" />
+                    <input type="button" value="Update" id="btnUpdate" class="btn btn-primary" style="display:none" onclick="UpdateItemManufacturer()" />
+                </div>
+            </div>
+        </div>
+    </div>
+}
+
+@section Scripts {
+    <script src="~/Assets/js/app/CommonMethod.js?v=@gHRM.Core.Utilities.CommonHelper.DEV_VERSION()"></script>
+    @Scripts.Render("~/bundles/jqueryui")
+    @Scripts.Render("~/bundles/jtable")
+}

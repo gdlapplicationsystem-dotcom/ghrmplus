@@ -1,0 +1,2 @@
+http://103.26.136.124:9191/api/v1/patient/patient-ids/card/668/341
+{"status":200,"collection":[{"pid":"001-20230398293","fullName":"abdur Rahman(001-20230328668)","mobileNumber":"01712265660","id":98293}]}

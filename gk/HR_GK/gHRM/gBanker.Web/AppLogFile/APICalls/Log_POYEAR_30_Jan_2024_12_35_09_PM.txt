@@ -1,0 +1,2 @@
+http://103.26.136.124:9191/api/v1/health-center/api-id/37
+{"status":200,"object":{"id":354,"apiOfficeId":37,"name":"Balia  Health Centre (HC)","centerCode":"011","address":null,"officeLevel":4,"firstLevel":"1000","secondLevel":"01010","thirdLevel":"02","fourthLevel":"011","fifthLevel":null,"officeTypeId":6,"createdAt":null,"lastUpdatedAt":[2022,6,5,11,39,10,429000000],"active":true}}

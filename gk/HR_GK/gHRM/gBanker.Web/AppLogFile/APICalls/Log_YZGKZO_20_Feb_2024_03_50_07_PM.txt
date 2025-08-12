@@ -1,0 +1,2 @@
+http://103.26.136.33:9191/api/v1/patient/patient-ids/card/176-2622/370
+{"status":200,"collection":[{"pid":"176-202402242525","fullName":"Laily begum(176-2622)","mobileNumber":"01761898534","id":242525}]}

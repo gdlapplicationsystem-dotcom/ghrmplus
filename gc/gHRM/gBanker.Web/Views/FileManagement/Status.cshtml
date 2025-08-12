@@ -1,0 +1,118 @@
+﻿@model gHRM.Web.ViewModels.FeedBack.FileManagementRegisterViewModel
+@{
+    ViewBag.Title = "Create";
+    Layout = "~/Views/Shared/_AdminLteLayout.cshtml";
+    var empList = Model == null ? null : Model.EmployeeList;
+}
+<style>
+    .jtable > thead > tr {
+        height: 50px;
+    }
+</style>
+
+
+<script type="text/javascript">
+    function reloadGrid() {
+
+        $('#grid').jtable('load', { EmployeeId : 1 });
+
+    }
+
+        function GetDownloadFile(FileUploadId) {
+        //alert("Do");
+        window.location.href = '@Url.Action("DownloadFile", "FileManagement")?FileUploadId=' + FileUploadId;
+    }
+
+        function GetViewFile(FileUploadId) {
+        //alert("Do");
+        window.location.href = '@Url.Action("ViewFile", "FileManagement")?FileUploadId=' + FileUploadId;
+    }
+
+    $(document).ready(function () {
+
+        $('#grid').jtable({
+            paging: true,
+            pageSize: 100,
+            sorting: false,
+            defaultSorting: 'id',
+            actions: {
+                listAction: function (postData, jtParams) {
+
+                    return $.Deferred(function ($dfd) {
+                        $.ajax({
+                            url: '/FileManagement/FileRegisterStatus?jtStartIndex=' + jtParams.jtStartIndex + '&jtPageSize=' + jtParams.jtPageSize + '&jtSorting=' + jtParams.jtSorting,
+                            type: 'POST',
+                            dataType: 'json',
+                            data: postData,
+                            success: function (data) {
+                                $dfd.resolve(data);
+                            },
+                            error: function () {
+                                $dfd.reject();
+                            }
+                        });
+                    });
+                }
+            },
+
+
+            fields: {
+                OrderId: {
+                    key: true,
+                    list: false,
+                    create: false,
+                    edit: false
+                },
+                EmployeeCode: {
+                    title: 'From',
+                    width: '20%'
+                },
+                EmployeeName: {
+                    title: 'To',
+                    width: '20%'
+                },
+                ChkStatus: {
+                    title: 'Status',
+                    width: '15%'
+                },
+                FeedbackDateMsg: {
+                    title: 'Date',
+                    width: '15%'
+                },
+                DownloadLink: {
+                    title: "Download",
+                    sorting: false,
+                    display: function (data) {
+                        return "<div class='text-center'><a href='#' OnClick= GetDownloadFile('" + data.record.FeedbackRegisterID + "'" + ");><i class='fa fa-download'></i></a></div>";
+                    }
+                },
+                DownloadLink2: {
+                    title: "View",
+                    sorting: false,
+                    display: function (data) {
+                        return "<div class='text-center'><a href='#' OnClick= GetViewFile('" + data.record.FeedbackRegisterID + "'" + ");><i class='fa fa-eye'></i></a></div>";
+                    }
+                }
+            }
+        });
+
+        reloadGrid();
+    });
+</script>
+
+&nbsp;
+<h2 class="page-title">File Management</h2>
+&nbsp;
+
+@using (Html.BeginForm("Index", "FileManagement", FormMethod.Post, new { enctype = "multipart/form-data", @class = "form-horizontal", @id = "Index" }))
+{
+    <div class="form-horizontal">
+        <h4>File Status</h4>
+        <hr />
+    
+        <div id="grid">
+
+        </div>
+    </div>
+}
+

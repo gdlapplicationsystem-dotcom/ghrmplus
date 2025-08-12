@@ -1,0 +1,2 @@
+http://158.178.224.106:9191/api/v1/health-center/api-id/252
+{"status":200,"object":{"id":456,"apiOfficeId":252,"name":"ধানখালী স্বাস্থ্য কেন্দ্র (HC)","centerCode":"1407","address":"PS: ???????, PS-EN:N/A, District:?????????, District-EN:N/A","officeLevel":4,"firstLevel":"1000","secondLevel":"01010","thirdLevel":"14","fourthLevel":"1407","fifthLevel":null,"officeTypeId":6,"createdAt":null,"lastUpdatedAt":[2023,11,6,14,54,11,754000000],"active":true}}

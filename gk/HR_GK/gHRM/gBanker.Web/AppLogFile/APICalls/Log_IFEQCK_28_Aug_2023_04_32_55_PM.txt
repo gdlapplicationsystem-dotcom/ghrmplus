@@ -1,0 +1,2 @@
+http://103.26.136.33:9191/api/v1/health-center/api-id/34
+{"status":200,"object":{"id":351,"apiOfficeId":34,"name":"Saharail  Health Centre (HC)","centerCode":"007","address":null,"officeLevel":4,"firstLevel":"1000","secondLevel":"01010","thirdLevel":"02","fourthLevel":"007","fifthLevel":null,"officeTypeId":6,"createdAt":null,"lastUpdatedAt":[2022,6,5,11,57,53,750000000],"active":false}}

@@ -1,0 +1,224 @@
+﻿@model gHRM.Web.ViewModels.Inventory.ItemsViewModel
+
+@{
+    ViewBag.Title = "Index";
+    Layout = "~/Views/Shared/_AdminLteLayout.cshtml";
+    List<Dictionary<string, object>> ManufacturerList = ViewBag.ManufacturerList;
+}
+
+<style type="text/css">
+    .jtable > thead > tr {
+        height: 50px;
+        background: #12b8ee !important;
+        color: #FFFFFF !important;
+    }
+</style>
+
+
+<script type="text/javascript">
+    $(document).ready(function () {
+        LoadItemTypes();
+        $("#btn-stock-in-manufacturer").click(function (e) {
+            e.preventDefault();
+            $("#btn-stock-in-manufacturer, #btn-stock-in").hide();
+            $("#manufacturer-container").show();
+        });
+        $("#manufacturer").change(function () {
+            var Id = $(this).val();
+            if (Id == 0) return;
+            window.location.href = "/Stock/StockIn?ManufacturerId=" + Id;
+        });
+    });
+    function LoadItemTypes() {
+        var dataSource = new kendo.data.DataSource({
+            type: "aspnetmvc-ajax",
+            pageSize: 25,
+            schema: {
+                data: "data", // records are returned in the "data" field of the response
+                total: "total" // total number of records is in the "total" field of the response
+            },
+            serverPaging: true,   // enable server paging
+            serverSorting: true,
+            serverFiltering: true,
+            transport: {
+                read: {
+                    url: '@Url.Action("LoadStockItems", "Stock", "http")',
+                    dataType: 'json',
+                    //data: { FilterBy: filterBy, FilterValue: filterValue }
+                }
+            }
+        });
+
+        $("#grid").kendoGrid({
+            dataSource: dataSource,
+            //height: 600,
+            groupable: false,
+            reorderable: true,
+            filterable: true,
+            sortable: true,
+
+            selectable: false,
+            resizable: true,
+            pageable: {
+                refresh: true,
+                pageSizes: true,
+                buttonCount: 5
+            },
+            columns: [
+                 //{
+                 //    field: "Id",
+                 //    hidden: true,
+                 //    filterable: false
+                 //},
+                 //{
+                 //    field: "rowSl",
+                 //    title: "Sl No.",
+                 //    width: "40px",
+                 //    filterable: false,
+                 //    columnMenu: false,
+                 //    groupable: false,
+                 //    reorderable: false,
+                 //    sortable: false
+                 //},
+                 {
+                     field: "Stock_In_Id",
+                     hidden: true,
+                     filterable: false
+                 },
+                 {
+                     width: "120px",
+                     field: "Receive_Number",
+                     title: "Receive Number"
+                 },
+                {
+                    width: "80px",
+                    field: "ReceiveDate",
+                    title: "Receive Date"
+                },
+
+                {
+                    width: "80px",
+                    field: "Receive_Reference",
+                    title: "Receive Reference"
+                },
+                {
+                    width: "80px",
+                    field: "Receive_Reference_Number",
+                    title: "Receive Reference Number"
+                },
+                {
+                    width: "80px",
+                    field: "ReceiveReferenceDate",
+                    title: "Receive Reference Date"
+                }, {
+                    width: "80px",
+                    field: "Total_Price",
+                    title: "Total Price"
+                },
+                {
+                    width: "20px",
+                    template: function (data) {
+                        return "<a title='Edit' href='/Stock/StockIn_Admin?Id=" + data.Stock_In_Id + "'><i class='fa fa-pencil'</i></a>";
+                    }
+                },
+                //{
+                //    width: "20px",
+                //    template: function (data) {
+                //        return "<a title='Adjustment' href='/PurchaseAdjustment/Index?Id=" + data.Stock_In_Id + "'><i class='fa fa-calculator'</i></a>";
+                //    }
+                //},
+                //{
+                //    width: "50px",
+                //    title: 'Details Report',
+                //    template: function (data) {
+                //        debugger;
+                //        //return "<a href='/Stock/StockDetails/" + data.Stock_In_Id + "'><i class='fa-solid fa-align-justify'</i></a>";
+                //        return "<a href='#' Onclick='GetItemDetailReport(" + '"' + data.Stock_In_Id + '"' + ");'><i class='fa fa-print'</i></a>";
+                //    }
+                //},
+                //{
+                //    title: "Delete",
+                //    width: "50px",
+                //    template: function (data) {
+                //        return "<a href='#' OnClick='ItemDelete(" + '"' + data.Id + '"' + ");'><i class='fa fa-trash-o'></i></a>";
+                //    }
+                //},
+            ]
+        });
+    }
+    function GetItemDetailReport(Stock_In_Id) {
+        var url;
+        if (Stock_In_Id != "" || Stock_In_Id != 0) {
+            url = '/Stock/GetItemDetailReport?Stock_In_Id=' + Stock_In_Id;
+            PrintReport(url);
+        } else {
+            $.alert.open("Error", "Please Select Date");
+            return false;
+        }
+    }
+
+    function PrintReport(printUrl) {
+        window.open(printUrl, 'mywindow', 'fullscreen=yes, scrollbars=auto');
+    }
+
+    @*function ItemDelete(Id) {
+        $.alert.open('confirm', 'Are you sure you want to delete this record?', function (button) {
+            if (button == 'yes') {
+                $.ajax({
+                    type: 'GET',
+                    contentType: "application/json; charset=utf-8",
+                    url: '@Url.Action("ItemDelete", "Item", "http")',
+                    data: { itemId: Id },
+                    dataType: 'json',
+                    async: true,
+                    success: function (response) {
+                        if (response.result = 1) {
+                            $.alert.open("Success", response.message);
+                            LoadItemTypes();
+                        }
+                        else {
+                            alert(response.message);
+                            $.alert.open("Error", response.message);
+                        }
+                    },
+                    error: function (request, status, error) {
+                        alert(request.statusText + "/" + request.statusText + "/" + error);
+                    }
+                });
+                return true;
+            }
+            else {
+                hiddenField.value = 'false';
+                return false;
+            }
+        });
+    }*@
+
+</script>
+
+<div id="manufacturer-container" class="pull-right" style="display: none;">
+    <label class="control-label" style="display: inline-block; padding-right: 10px;">Manufacturer</label>
+    <select id="manufacturer" class="form-control" style="display: inline-block; width: 300px;">
+        <option value="0">Please Select</option>
+        @foreach (Dictionary<string, object> MItem in ManufacturerList)
+        {
+            <option value="@MItem["Id"]">@MItem["Name"]</option>
+        }
+    </select>
+</div>
+@*@Html.ActionLink("Add Stock", "StockIn", null, new { id = "btn-stock-in", @class = "btn btn-success btn-sm pull-right" })
+&nbsp;
+@Html.ActionLink("Add Manufacturer Wise Stock", null, null, new { id = "btn-stock-in-manufacturer", @class = "btn btn-success btn-sm pull-right", style = "margin-right: 10px;" })*@
+&nbsp;
+<h2 class="page-title">Stock In Master</h2>
+&nbsp;
+
+@using (Html.BeginForm())
+{
+    @Html.AntiForgeryToken()
+    <div id="grid">
+    </div>
+}
+@section Scripts {
+    @Scripts.Render("~/bundles/jqueryui")
+}

@@ -1,0 +1,223 @@
+﻿@model gHRM.Web.ViewModels.LeaveReportViewModel
+
+@{
+    ViewBag.Title = "Index";
+    Layout = "~/Views/Shared/_AdminLteLayout.cshtml";
+
+    var pvOfficeNevigation = new gHRM.Web.ViewModels.OfficeNevigationPartialViewModel();
+    pvOfficeNevigation.OfficeTypeList = Model.OfficeTypeList;
+    pvOfficeNevigation.ZoneList = Model.ZoneList;
+    pvOfficeNevigation.AreaList = Model.AreaList;
+    pvOfficeNevigation.UnitList = Model.UnitList;
+}
+
+<script>
+    $(document).ready(function () {
+        $("#officeNav").hide();
+        $("#yearDiv").hide();
+        $("#monthDiv").hide();
+        $("#btnPrint").hide();
+        $("#empCode").hide();
+
+        $("#ReportType").change(function () {
+            var reportType = $("#ReportType").val();
+            if (reportType != "") {
+                if (reportType == "LSY") {
+                    $("#yearDiv").show();
+                    $("#monthDiv").hide();
+                    $("#empCode").hide();
+                    $("#btnPrint").show();
+                    $("#officeNav").show();
+                } else if (reportType == 'LSM') {
+                    $("#yearDiv").show();
+                    $("#monthDiv").show();
+                    $("#empCode").hide();
+                    $("#btnPrint").show();
+                    $("#officeNav").show();
+                } else if (reportType == 'ELS') {
+                    $("#yearDiv").show();
+                    $("#monthDiv").hide();
+                    $("#empCode").show();
+                    $("#btnPrint").show();
+                    $("#officeNav").hide();
+                }
+                else if (reportType == 'ELE') {
+                    $("#yearDiv").hide();
+                    $("#monthDiv").hide();
+                    $("#empCode").hide();
+                    $("#btnPrint").show();
+                    $("#officeNav").hide();
+                }
+                else if (reportType == 'EWLSUM' || reportType == 'EWLSUMALL' || reportType == 'EWLSUMD') {
+                    $("#yearDiv").hide();
+                    $("#monthDiv").hide();
+                    $("#empCode").hide();
+                    $("#officeNav").hide();
+                    $("#btnPrint").show();
+                    $(".emp-status-container").hide();
+                }
+            } else {
+                $("#yearDiv").hide();
+                $("#monthDiv").hide();
+                $("#empCode").hide();
+                $("#btnPrint").hide();
+                $("#officeNav").hide();
+            }
+        });
+
+        $("#btnPrint").click(function () {
+            var reportType = $("#ReportType").val();
+            if (reportType != "") {
+
+                var officeId = "";
+                var officeTypeId = $("#OfficeTypeId").val();
+                if (officeTypeId != "") {
+                    if (officeTypeId == 1) {
+                        officeId = $("#PVHeadOfficeId").val();
+                    }
+                    else if (officeTypeId == 3) {
+                        officeId = $("#PVProjectId").val();
+                    }
+                    else if (officeTypeId == 4) {
+                        officeId = $("#ZoneId").val();
+                    }
+                    else if (officeTypeId == 5) {
+                        officeId = $("#AreaId").val();
+                    }
+                    else if (officeTypeId == 6) {
+                        officeId = $("#UnitId").val();
+                    }
+                }
+                if (officeId == "") { officeId = 0 };
+                if (officeTypeId == "") { officeTypeId = 0 };
+
+                var year = $("#LeaveStatusYear").val();
+                var month = $("#LeaveStatusMonth").val();
+
+                if (reportType == "LSY") {
+
+                    if (year != "") {
+                        url = '/LeaveReport/LeaveStatementYearlyReportPrint?Year=' + year + '&officeId=' + officeId + '&OfficeTypeId=' + officeTypeId;
+                        PrintReport(url);
+                    } else {
+                        $.alert.open('error', "Please Select Year");
+                    }
+
+                } else if (reportType == 'LSM') {
+
+
+                    if (year != "" && month != "") {
+                        url = '/LeaveReport/LeaveStatementMonthlyReportPrint?Year=' + year + '&Month=' + month + '&officeId=' + officeId + '&OfficeTypeId=' + officeTypeId;
+                        PrintReport(url);
+                    } else {
+                        $.alert.open('error', "Please Select Year And Month");
+                    }
+
+                } else if (reportType == 'ELS') {
+
+                    var year = $("#LeaveStatusYear").val();
+                    var empCode = $("#EmployeeCode").val();
+                    if (empCode != "" && year != "") {
+                        url = '/LeaveReport/EmployeeWiseLeaveStatement?Year=' + year + '&EmployeeCode=' + empCode;
+                        PrintReport(url);
+                    } else {
+                        $.alert.open('error', "Please Select EmployeeCode And Year");
+                    }
+
+                }
+                else if (reportType == 'ELE') {
+
+                    url = '/LeaveReport/EmployeeELEncashmentListReportPrint';
+                    PrintReport(url);
+
+                }
+                else if (reportType == 'EWLSUMD') {
+                    window.location.href = '/LeaveReport/EmployeeWiseLeave2';
+                }
+                else if (reportType == 'EWLSUMALL') {
+
+                    window.location.href = '/LeaveReport/EmployeeWiseLeaveList';
+
+                    //  url = '/LeaveReport/EmployeeWiseLeaveReportPrintALL?dateFrom=11-Jan-1996&dateTo=31-Dec-2023&employeeCode=0000';
+                    //  PrintReport(url);
+
+                }
+            } else {
+                return false;
+            }
+        });
+    });
+    function PrintReport(PrintUrl) {
+        debugger;
+        var url;
+        url = PrintUrl;
+        window.open(url, 'mywindow', 'fullscreen=yes, scrollbars=auto');
+    }
+</script>
+
+<h2 class="page-title">Leave Report</h2>
+@Html.AntiForgeryToken()
+@Html.ValidationSummary(true, "", new { @class = "text-danger" })
+<br /><br />
+<div id="AjaxLoader" class="ajaxLoader"></div>
+<div class="row">
+    <div class="col-sm-6">
+        <div class="form-group">
+            <label class="control-label col-sm-4">Leave Report</label>
+            <div class="col-sm-8">
+                @Html.DropDownListFor(model => model.ReportType, Model.ReportTypeList, new { @class = "form-control required" })
+            </div>
+        </div>
+    </div>
+</div>
+<br />
+
+<div id="officeNav">
+    @Html.Partial("~/Views/Shared/_OfficeNevigationPane.cshtml", pvOfficeNevigation)
+</div>
+
+
+<div class="row" id="empCode">
+    <div class="col-sm-6">
+        <div class="form-group">
+            <label class="control-label col-sm-4">Employee Code</label>
+            <div class="col-sm-8">
+                @Html.EditorFor(model => model.EmployeeCode, new { htmlAttributes = new { @class = "form-control" } })
+            </div>
+        </div>
+    </div>
+</div>
+<br />
+<div class="row" id="yearDiv">
+    <div class="col-sm-6">
+        <div class="form-group">
+            <label class="control-label col-sm-4">Year</label>
+            <div class="col-sm-8">
+                @Html.DropDownListFor(model => model.LeaveStatusYear, Model.YearList, new { @class = "form-control required" })
+            </div>
+        </div>
+    </div>
+</div>
+<br />
+<div class="row" id="monthDiv">
+    <div class="col-sm-6">
+        <div class="form-group">
+            <label class="control-label col-sm-4">Month</label>
+            <div class="col-sm-8">
+                @Html.DropDownListFor(model => model.LeaveStatusMonth, Model.MonthList, new { @class = "form-control required" })
+            </div>
+        </div>
+    </div>
+</div>
+<br />
+<div class="row">
+    <div class="col-sm-6 col-sm-offset-2">
+        <div class="form-group">
+            <div class="col-sm-8">
+                <input type="button" value="Print" id="btnPrint" class="btn btn-primary" />
+            </div>
+        </div>
+    </div>
+</div>
+
+

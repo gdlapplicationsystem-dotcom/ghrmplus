@@ -1,0 +1,147 @@
+﻿
+@{
+    ViewBag.Title = "Stock Out- Transfer";
+    Layout = "~/Views/Shared/_AdminLteLayout.cshtml";
+}
+
+<style type="text/css">
+    .jtable > thead > tr {
+        height: 50px;
+        background: #12b8ee !important;
+        color: #FFFFFF !important;
+    }
+</style>
+
+
+<script type="text/javascript">
+    function LoadCustomer() {
+        var dataSource = new kendo.data.DataSource({
+            type: "aspnetmvc-ajax",
+            pageSize: 25,
+            schema: {
+                data: "data", // records are returned in the "data" field of the response
+                total: "total" // total number of records is in the "total" field of the response
+            },
+            serverPaging: true,   // enable server paging
+            serverSorting: true,
+            serverFiltering: true,
+            transport: {
+                read: {
+                    url: '@Url.Action("LoadStockOut_Transfer", "Stock", "http")',
+                    dataType: 'json',
+                    //data: { FilterBy: filterBy, FilterValue: filterValue }
+                }
+            }
+        });
+
+        $("#grid").kendoGrid({
+            dataSource: dataSource,
+            //height: 600,
+            groupable: false,
+            reorderable: true,
+            filterable: true,
+            sortable: true,
+
+            selectable: false,
+            resizable: true,
+            pageable: {
+                refresh: true,
+                pageSizes: true,
+                buttonCount: 5
+            },
+            columns: [
+                 {
+                     field: "Id",
+                     hidden: true,
+                     filterable: false
+                 },
+                 //{
+                //    Invoice_Number
+                 //    title: "Sl No.",
+                 //    width: "40px",
+                 //    filterable: false,
+                 //    columnMenu: false,
+                 //    groupable: false,
+                 //    reorderable: false,
+                 //    sortable: false
+                 //},
+                 {
+                     width: "120px",
+                     field: "Invoice_Number",
+                     filterable: true,
+                     title: "Transfer No"
+                 },
+                 {
+                     width: "80px",
+                     field: "Store_Out_Date",
+                     template: "#= kendo.toString(kendo.parseDate(Store_Out_Date, 'yyyy-MM-dd'), 'dd-MMM-yyyy') #",
+                     title: "Date"
+                 },
+                {
+                    width: "120px",
+                    field: "CustomerName",
+                    title: "Transfer to HealthCenter"
+                },
+
+                //{
+                //    width: "80px",
+                //    field: "Contact_Number",
+                //    title: "Contact Number"
+                //},
+                {
+                    width: "80px",
+                    field: "Paid_Amount",
+                    title: "Total Price"
+                },
+                //{
+                //    width: "80px",
+                //    field: "Paid_Amount",
+                //    title: "Paid"
+                //},
+                //{
+                //    width: "80px",
+                //    field: "Dues_Amount",
+                //    title: "Dues"
+                //},
+                //{
+                //    width: "80px",
+                //    field: "Return_Amount",
+                //    title: "Return"
+                //},
+                {
+                    title: "Command",
+                    width: "70px",
+                    filterable: false,
+                    template: function (dataItem) {
+                        return '<a href="#" data-toggle="tooltip" title="Print" class="k-button k-button-icontext k-grid-Edit" onclick="GetPrint(' + dataItem.Id + ')"><i class="fa fa-print"></i></a>';
+                 }
+             }
+            ]
+        });
+    }
+
+    function GetPrint(id) {
+        window.open("/Stock/GetStoreOutInvoiceReport_transfer?id=" + id + "", 'mywindow', 'fullscreen=yes, scrollbars=auto');
+    }
+    
+    $(document).ready(function () {
+        LoadCustomer();
+    });
+
+
+</script>
+
+@Html.ActionLink("Add Transfer", "StockOut_transfer", null, new { @class = "btn btn-success btn-sm pull-right" })
+&nbsp;
+<h2 class="page-title">Transfer List</h2>
+&nbsp;
+
+@using (Html.BeginForm())
+{
+    @Html.AntiForgeryToken()
+    <div id="grid">
+    </div>
+}
+@section Scripts {
+    @Scripts.Render("~/bundles/jqueryui")
+}

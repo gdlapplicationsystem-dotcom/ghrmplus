@@ -1,0 +1,2 @@
+http://103.26.136.33:9191/api/v1/health-center/api-id/195
+{"status":200,"object":{"id":426,"apiOfficeId":195,"name":"Kumargata  Health Centre (HC)","centerCode":"042","address":null,"officeLevel":4,"firstLevel":"1000","secondLevel":"01010","thirdLevel":"07","fourthLevel":"042","fifthLevel":null,"officeTypeId":6,"createdAt":null,"lastUpdatedAt":[2022,6,5,12,15,29,224000000],"active":true}}

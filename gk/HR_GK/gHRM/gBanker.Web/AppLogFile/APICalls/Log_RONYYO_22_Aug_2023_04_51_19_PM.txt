@@ -1,0 +1,2 @@
+http://103.26.136.33:9191/api/v1/health-center/api-id/70
+{"status":200,"object":{"id":373,"apiOfficeId":70,"name":"Ardda  Health Centre (HC)","centerCode":"020","address":null,"officeLevel":4,"firstLevel":"1000","secondLevel":"01010","thirdLevel":"04","fourthLevel":"020","fifthLevel":null,"officeTypeId":6,"createdAt":null,"lastUpdatedAt":[2022,6,5,12,48,37,827000000],"active":false}}

@@ -1,0 +1,2 @@
+http://158.178.224.106:9191/api/v1/health-center/api-id/101
+{"status":200,"object":{"id":405,"apiOfficeId":101,"name":"চুয়াডাঙ্গা ইউনিট (HC)","centerCode":"0158","address":"PS: চুয়াডাঙ্গা, PS-EN:N/A, District:চুয়াডাঙ্গা, District-EN:N/A","officeLevel":4,"firstLevel":"1000","secondLevel":"1001","thirdLevel":"0005","fourthLevel":"0158","fifthLevel":null,"officeTypeId":6,"createdAt":null,"lastUpdatedAt":[2022,4,24,14,28,56,127000000],"active":true}}

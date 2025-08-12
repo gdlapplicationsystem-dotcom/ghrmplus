@@ -1,0 +1,57 @@
+﻿USE [gHRMPlus_V3_Live_GK]
+GO
+/****** Object:  StoredProcedure [dbo].[GetEmployeePersonalInfo]    Script Date: 1/9/2022 5:08:25 PM ******/
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+-- =============================================
+-- Author:		<Sabet Bin Mukter>
+-- Create date: <'3 Nov 2020'>
+-- Description:	<Description,,>
+-- [GetEmployeePersonalInfo] 4
+-- [GetEmployeePersonalInfo] 0
+-- =============================================
+ALTER PROCEDURE [dbo].[GetEmployeePersonalInfo] 		
+	@OfficeTypeID INT		
+AS
+BEGIN	
+	SET NOCOUNT ON;
+SELECT 
+	e.EmployeeCode
+	,e.EmployeeName
+	,ed.DesignationName	
+	,ISNULL((SELECT TOP 1 [Name] From EmployeeFamilyInfo  where EmployeeId=e.EmployeeId and IsActive=1and Relation='F'),'') AS FatherName
+	,ISNULL((SELECT TOP 1 [Name] From EmployeeFamilyInfo  where EmployeeId=e.EmployeeId and IsActive=1 and Relation='M'),'') AS MotherName	 	
+	,ISNULL((SELECT TOP 1 AddressDetail from EmployeeAddress where EmployeeId = e.EmployeeId and IsActive =1 and AddressType = 'Pe'), '') AS PermanentAddress
+	,ISNULL((SELECT TOP 1 AddressDetail from EmployeeAddress where EmployeeId = e.EmployeeId and IsActive =1 and AddressType = 'Pr'), '') AS PresentAddress
+	,ISNULL((SELECT TOP 1 district_name_eng from EmployeeAddress ea
+	   	LEFT JOIN District d ON d.district_id = ea.DistrictId where EmployeeId = e.EmployeeId AND DistrictId = d.district_id AND AddressType='Pe' and e.IsActive =1),'') AS district_name_eng
+	,e.DateOfBirth
+	,ISNULL((SELECT TOP 1 DegreeTitle From EmployeeEducation where EmployeeId=e.EmployeeId and IsActive =1 ORDER BY PassingYear DESC),'') AS Education
+
+	,CASE WHEN e.MaritalStatus = 'M' THEN 'Married'
+		  WHEN e.MaritalStatus = 'U' THEN 'Unmarried' ELSE '' END AS MaritalStatus
+	,e.Religion
+	,(
+		CASE 
+			WHEN e.DateOfBirth IS NULL THEN 'N/A' 
+			ELSE [dbo].[fn_DateDifferenceInYearMonthDay](e.DateOfBirth, GETDATE()) END 
+	)AS Age	
+	,e.NationalId	
+	,o.OfficeName	
+	,c.CompanyName
+	,c.CompanyAddress
+	,CASE WHEN e.Gender = 'M' THEN 'Male'
+		  WHEN e.Gender = 'F' THEN 'Female' ELSE '' END AS Gender		
+	FROM Employee e
+	LEFT JOIN Office o ON e.OfficeId = o.OfficeId
+	LEFT JOIN OfficeType ot ON o.OfficeTypeId = ot.OfficeTypeId
+	LEFT JOIN Company c ON c.CompanyId = e.CompanyId	
+	LEFT JOIN EmployeeDesignation ed on ed.DesignationId = e.DesignationId
+	WHERE e.IsActive = 1
+	AND e.EmployeeStatusId NOT IN(SELECT StatusId FROM EmployeeStatus WHERE IsActive = 1 AND IsValid = 0)	
+	AND (@OfficeTypeID IS NULL OR @OfficeTypeID = 0 OR ot.OfficeTypeId = @OfficeTypeID)	
+	AND e.EmployeeName<>'Super Admin'	--and e.EmployeeId=2033
+	ORDER BY e.EmployeeId 
+END

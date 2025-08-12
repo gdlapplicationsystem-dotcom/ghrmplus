@@ -1,0 +1,121 @@
+﻿@model gHRM.Web.ViewModels.Inventory.ItemsViewModel
+
+@{
+    ViewBag.Title = "Sales Return";
+    Layout = "~/Views/Shared/_AdminLteLayout.cshtml";
+}
+
+<style type="text/css">
+    .jtable > thead > tr {
+        height: 50px;
+        background: #12b8ee !important;
+        color: #FFFFFF !important;
+    }
+</style>
+
+
+<script type="text/javascript">
+    $(document).ready(function () {
+        LoadItemTypes();
+    });
+    function LoadItemTypes() {
+        var dataSource = new kendo.data.DataSource({
+            type: "aspnetmvc-ajax",
+            pageSize: 25,
+            schema: {
+                data: "data", // records are returned in the "data" field of the response
+                total: "total" // total number of records is in the "total" field of the response
+            },
+            serverPaging: true,   // enable server paging
+            serverSorting: true,
+            serverFiltering: true,
+            transport: {
+                read: {
+                    url: '/SalesReturn/LoadSalesReturn',
+                    dataType: 'json',
+                }
+            }
+        });
+
+        $("#grid").kendoGrid({
+            dataSource: dataSource,
+            //height: 600,
+            groupable: false,
+            reorderable: true,
+            filterable: true,
+            sortable: true,
+
+            selectable: false,
+            resizable: true,
+            pageable: {
+                refresh: true,
+                pageSizes: true,
+                buttonCount: 5
+            },
+            columns: [
+                {
+                    field: "Id",
+                    hidden: true,
+                    filterable: false
+                },
+                {
+                    width: "120px",
+                    field: "SalesReturnNo",
+                    title: "Sales Return No"
+                },
+                {
+                    width: "80px",
+                    field: "ReturnDate",
+                    title: "Return Date"
+                },
+
+                {
+                    width: "80px",
+                    field: "InvoiceNo",
+                    title: "Invoice No"
+                },
+                {
+                    width: "80px",
+                    field: "SaleDate",
+                    title: "Sale Date"
+                },
+                {
+                    width: "80px",
+                    field: "ReturnAmount",
+                    title: "Return Amount"
+                }, 
+                {
+                    width: "50px",
+                    title: 'Details Report',
+                    template: function (data) {
+                        return "<a href='#' Onclick='GetItemDetailReport(" + '"' + data.Id + '"' + ");'><i class='fa fa-print'</i></a>";
+                    }
+                },
+            ]
+        });
+    }
+    function GetItemDetailReport(Id) {
+        var url = '/InventoryReport/SalesReturnReport?SalesReturnId=' + Id;
+        PrintReport(url);
+    }
+
+    function PrintReport(printUrl) {
+        window.open(printUrl, 'mywindow', 'fullscreen=yes, scrollbars=auto');
+    }
+
+</script>
+
+@Html.ActionLink("Add Sales Return", "Create", null, new { @class = "btn btn-success btn-sm pull-right" })
+&nbsp;
+<h2 class="page-title">Sales Return</h2>
+&nbsp;
+
+@using (Html.BeginForm())
+{
+    @Html.AntiForgeryToken()
+    <div id="grid">
+    </div>
+}
+@section Scripts {
+    @Scripts.Render("~/bundles/jqueryui")
+}

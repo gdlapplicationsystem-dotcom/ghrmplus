@@ -1,0 +1,243 @@
+﻿@model gHRM.Web.ViewModels.PackageDetailsViewModel
+
+@{
+    ViewBag.Title = "Package Details";
+    Layout = "~/Views/Shared/_AdminLteLayout.cshtml";
+    var pvOfficeNevigation = new gHRM.Web.ViewModels.OfficeNevigationPartialViewModel();
+    pvOfficeNevigation.OfficeTypeList = Model.OfficeTypeList;
+    pvOfficeNevigation.ZoneList = Model.ZoneList;
+    pvOfficeNevigation.AreaList = Model.AreaList;
+    pvOfficeNevigation.UnitList = Model.UnitList;
+}
+
+<script type="text/javascript">
+
+    function GridLoad(status, officeId, packageID) {
+        $("#grid").html("");
+        var dataSource = new kendo.data.DataSource({
+            type: "aspnetmvc-ajax",
+            pageSize: 25,
+            schema: {
+                data: "data", // records are returned in the "data" field of the response
+                total: "total" // total number of records is in the "total" field of the response
+            },
+            serverPaging: true,   // enable server paging
+            serverSorting: true,
+            serverFiltering: true,
+            transport: {
+                read: {
+                    url: '@Url.Action("GetPackageDetails", "LeaveConfig", "http")',
+                    dataType: 'json',
+                    data: { status: status, officeId: officeId, packageID: packageID}
+                }
+            }
+        });
+
+
+        $("#grid").kendoGrid({
+            dataSource: dataSource,
+            groupable: false,
+            reorderable: true,
+            filterable: true,
+            sortable: true,
+
+            selectable: false,
+            resizable: true,
+            pageable: {
+                refresh: true,
+                pageSizes: true,
+                buttonCount: 5
+            },
+            columns: [
+
+                 {
+                    field: "OffcDesignName",
+                    title: "Office Designation",
+                     width: "70px",
+                     filterable: true
+
+                 },
+                 {
+                     width: "80px",
+                     field: "EmployeeName",
+                     title: "Name",
+                     filterable: true
+
+                 },
+                  {
+                      width: "50px",
+                      field: "EmployeeCode",
+                      title: "Employee Code",
+                      filterable: true
+
+                  },
+                   {
+                       width: "50px",
+                       field: "OfficeTypeName",
+                       title: "Office Type Name",
+                       filterable: true
+
+                },
+                {
+                    width: "50px",
+                    field: "OfficeCode",
+                    title: "Office Code",
+                    filterable: true
+
+                },
+                {
+                    width: "50px",
+                    field: "OfficeName",
+                    title: "Office Name",
+                    filterable: true
+
+                }
+
+            ]
+        });
+    }
+    $(document).ready(function () {
+
+
+        $("#btnShow").click(function () {
+
+            var officeId = 0;
+            var officeLevelId = 0;
+            var status = $('input[name="radioType"]:checked').val();
+            var packageID = $("#ProjectId").val();
+            var officeTypeId = $("#OfficeTypeId").val();
+
+            if (officeTypeId != "") {
+                if (officeTypeId == 1) {
+                    officeId = $("#PVHeadOfficeId").val();
+                }
+                else if (officeTypeId == 3) {
+                    officeId = $("#PVProjectId").val();
+                }
+                else if (officeTypeId == 4) {
+                    officeId = $("#ZoneId").val();
+                }
+                else if (officeTypeId == 5) {
+                    officeId = $("#AreaId").val();
+                }
+                else if (officeTypeId == 6) {
+                    officeId = $("#UnitId").val();
+                }
+            }
+
+            if (officeTypeId != "") {
+
+                if ($("#UnitId").val() != "") {
+                    officeLevelId = $("#UnitId").val();
+                }
+                else if ($("#AreaId").val() != "") {
+                    officeLevelId = $("#AreaId").val();
+                }
+                else if ($("#ZoneId").val() != "") {
+                    officeLevelId = $("#ZoneId").val();
+                }
+            }
+
+            GridLoad(status, officeId, packageID);
+        });
+
+        $("#DepartmentId").change(function () {
+            var deptId = $("#DepartmentId").val();
+            var ddlSection = $("#Section");
+            if (deptId != "") {
+                $.ajax({
+                    type: 'GET',
+                    contentType: "application/json; charset=utf-8",
+                    url: '@Url.Action("GetDepartmentWiseSection", "Employee", "http")',
+                    data: { deptId: deptId },
+                    dataType: 'json',
+                    async: true,
+                    success: function (data) {
+                        if (data.length > 0) {
+                            ddlSection.html("");
+                            $.each(data, function (id, option) {
+                                ddlSection.append($('<option></option>').val(option.Value).html(option.Text));
+                            });
+                        } else {
+                            ddlSection.html("<option value='0'>Please Select</option>");
+                        }
+                    },
+                });
+            } else {
+
+                ddlSection.html("<option value='0'>Please Select</option>");
+            }
+        });
+
+
+    });
+
+</script>
+
+
+<h2 class="page-title">Package Details</h2>
+<br />
+@Html.ActionLink("Back to List", "Index", null, new { @class = "pull-right   btn btn-success" })
+<br />
+<div class="row" style="font-size: 14px;">
+    <div class="col-md-3">
+        <div>Package Name:&nbsp; <b>@ViewData["PackageName"]</b></div>
+    </div>
+    <div class="col-md-3">
+        <div>Approver Office Type:&nbsp; <b>@ViewData["AprOfficeTypeName"]</b></div>
+    </div>
+    <div class="col-md-3">
+        <div>Applicant Office Type:&nbsp; <b>@ViewData["AplOfficeTypeName"]</b></div>
+    </div>
+</div>
+<div class="row" style="margin-top: 20px;">
+    @Html.HiddenFor(m => m.ProjectId)
+    <div class="col-md-12">
+        <div class="col-md-2" style="float:left">
+            <input type="radio" name="radioType" id="chkApplicant" value="Applicant" />&nbsp;&nbsp;&nbsp;<label>Applicant</label><br />
+        </div>
+        <div class="col-md-2" style="float:left">
+            <input type="radio" name="radioType" id="chkApprover" value="Approval" />&nbsp;&nbsp;&nbsp;<label>Approver</label><br />
+        </div>
+        <div>
+        </div>
+    </div>
+</div>
+&nbsp;
+<div class="row">
+
+    <div class="form-horizontal">
+        @Html.ValidationSummary(true, "", new { @class = "text-danger" })
+        <div class="container-fluid">
+            <div class="reportOffice">
+                @Html.Partial("~/Views/Shared/_OfficeNevigationPane.cshtml", pvOfficeNevigation)
+            </div>
+
+
+        </div>
+    </div>
+</div>
+<div class="row">
+    <div class="col-sm-8">
+        <hr />
+        <div class="form-group">
+            <div class="col-md-3">
+            </div>
+            <div class="col-md-3">
+                <input type="button" id="btnShow" value="Show" class="btn btn-primary" />
+            </div>
+        </div>
+    </div>
+</div>
+&nbsp;
+<div class="row">
+    <div class="col-md-12">
+        <div class="table-responsive">
+            <div id="grid"></div>
+        </div>
+    </div>
+</div>
+
+
+
+

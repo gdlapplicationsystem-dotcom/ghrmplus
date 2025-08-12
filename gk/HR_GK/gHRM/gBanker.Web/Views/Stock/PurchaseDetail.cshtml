@@ -1,0 +1,151 @@
+﻿@model gHRM.Web.ViewModels.Inventory.ItemsViewModel
+
+@{
+    Layout = "~/Views/Shared/_AdminLteLayout.cshtml";
+}
+
+<style type="text/css">
+    .jtable > thead > tr {
+        height: 50px;
+        background: #12b8ee !important;
+        color: #FFFFFF !important;
+    }
+</style>
+
+
+<script type="text/javascript">
+    $(document).ready(function () {
+        LoadItemTypes();
+    });
+    function LoadItemTypes() {
+        var dataSource = new kendo.data.DataSource({
+            type: "aspnetmvc-ajax",
+            pageSize: 25,
+            schema: {
+                data: "data", // records are returned in the "data" field of the response
+                total: "total" // total number of records is in the "total" field of the response
+            },
+            serverPaging: true,   // enable server paging
+            serverSorting: true,
+            serverFiltering: true,
+            transport: {
+                read: {
+                    url: '@Url.Action("LoadPurchase", "Stock", "http")',
+                    dataType: 'json',
+                    //data: { FilterBy: filterBy, FilterValue: filterValue }
+                }
+            }
+        });
+
+        $("#grid").kendoGrid({
+            dataSource: dataSource,
+            //height: 600,
+            groupable: false,
+            reorderable: true,
+            filterable: true,
+            sortable: true,
+
+            selectable: false,
+            resizable: true,
+            pageable: {
+                refresh: true,
+                pageSizes: true,
+                buttonCount: 5
+            },
+            columns: [
+                
+                 {
+                    field: "Id",
+                     hidden: true,
+                     filterable: false
+                 },
+                 {
+                     width: "30px",
+                     field: "ReceiveNumber",
+                     title: "Receive No"
+                 },
+                {
+                    width: "30px",
+                    field: "ReceiveDate",
+                    title: "Receive Date",
+                    //template: "#= kendo.toString(kendo.parseDate(ReceiveDate, 'yyyy-MM-dd'), 'dd-MMM-yyyy') #"
+                },
+
+                {
+                    width: "30px",
+                    field: "ReferenceNo",
+                    title: "ReferenceNo"
+                },
+                {
+                    width: "30px",
+                    field: "ReferenceDate",
+                    title: "ReferenceDate",
+                    //template: "#= kendo.toString(kendo.parseDate(ReferenceDate, 'yyyy-MM-dd'), 'dd-MMM-yyyy') #"
+                }, {
+                    width: "30px",
+                    field: "TotalPrice",
+                    title: "TotalPrice Price"
+                },
+                {
+                    width: "30px",
+                    field: "Paid",
+                    title: "Paid"
+                },
+                {
+                    width: "30px",
+                    field: "SupplierCode",
+                    title: "SupplierCode"
+                },
+                {
+                    width: "30px",
+                    field: "SupplierName",
+                    title: "SupplierName"
+                }, 
+                 {
+                    width: "10px",
+                    title: 'Edit',
+                    template: function (data) {
+                        return "<a href='/Stock/PurchaseEdit?id="+data.Id+"'><i class='fa fa-pencil-square-o'</i></a>";
+                    }
+                },
+                {
+                    width: "10px",
+                    title: 'Details Report',
+                    template: function (data) {
+                        return "<a href='#' Onclick='GetItemDetailReport(" + '"' + data.Id + '"' + ");'><i class='fa fa-print'</i></a>";
+                    }
+                },
+            ]
+        });
+    }
+    function GetItemDetailReport(id) {
+        var url;        
+        if (id != "" || id != 0) {
+            url = '/InventoryReport/GetPurchaseReport?id=' + id;
+            PrintReport(url);
+        } else {
+            $.alert.open("Error", "Please Select Date");
+            return false;
+        }
+    }
+
+    function PrintReport(printUrl) {
+        window.open(printUrl, 'mywindow', 'fullscreen=yes, scrollbars=auto');
+    }
+
+</script>
+
+@Html.ActionLink("Purchase", "Purchase", null, new { @class = "btn btn-success btn-sm pull-right" })
+&nbsp;
+<h2 class="page-title">Purchase</h2>
+&nbsp;
+
+@using (Html.BeginForm())
+{
+    @Html.AntiForgeryToken()
+    <div id="grid">
+    </div>
+}
+@section Scripts {
+    @Scripts.Render("~/bundles/jqueryui")
+}

@@ -1,0 +1,2 @@
+http://103.26.136.33:9191/api/v1/patient/patient-ids/card/0408-25369874/370
+{"status":200,"collection":[]}

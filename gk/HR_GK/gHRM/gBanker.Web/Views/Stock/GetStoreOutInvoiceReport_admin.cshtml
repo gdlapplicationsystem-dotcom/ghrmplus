@@ -1,0 +1,220 @@
+﻿@model IEnumerable<gHRM.Web.ViewModels.StoreOutInvoiceReportViewModel>
+
+@{
+    ViewBag.Title = "Stock Out";
+    Layout = "~/Views/Shared/_AdminLteLayout.cshtml";
+
+    string id = null == ViewData["id"] ? "" : ViewData["id"].ToString();
+
+    string Invoice_Number = null == ViewData["Invoice_Number"] ? "" : ViewData["Invoice_Number"].ToString();
+    string Paid_Amount = null == ViewData["Paid_Amount"] ? "" : ViewData["Paid_Amount"].ToString();
+    string Payable_Amount = null == ViewData["Payable_Amount"] ? "" : ViewData["Payable_Amount"].ToString();
+    string Sub_Total = null == ViewData["Sub_Total"] ? "" : ViewData["Sub_Total"].ToString();
+    string Subtotal_Discount = null == ViewData["Subtotal_Discount"] ? "" : ViewData["Subtotal_Discount"].ToString();
+    string Dues_Amount = null == ViewData["Dues_Amount"] ? "" : ViewData["Dues_Amount"].ToString();
+
+    string Less_Amount = null == ViewData["Less_Amount"] ? "" : ViewData["Less_Amount"].ToString();
+
+    string Adjustment_Amount = null == ViewData["Adjustment_Amount"] ? "" : ViewData["Adjustment_Amount"].ToString();
+
+    string Balance = null == ViewData["Balance"] ? "" : ViewData["Balance"].ToString();
+
+    string Return_Amount = null == ViewData["Return_Amount"] ? "" : ViewData["Return_Amount"].ToString();
+
+
+
+}
+
+
+
+<style type="text/css">
+    #tblGrid {
+        border-collapse: collapse;
+        width: 100%;
+    }
+
+    th, td {
+        padding: -8px 0px;
+    }
+
+    th {
+        background: #edf4ff;
+    }
+
+    textarea {
+        resize: none;
+    }
+
+    .stockin-auto-code {
+        display: inline-block;
+        width: 40px;
+    }
+</style>
+
+
+<div class="container">
+
+    <div class="row">
+        <div class="col-sm-6">
+            <div class="form-group">
+                <label class="control-label col-sm-4 required">Id </label>
+                <div class="col-sm-6">
+                    <input type="text" id="id" class="form-control" autocomplete="off" value="@id" />
+                </div>
+            </div>
+        </div>
+        <div class="col-sm-6">
+            <div class="form-group">
+                <label class="control-label col-sm-4 required">Invoice Number </label>
+                <div class="col-sm-6">
+                    <input type="text" id="Invoice_Number" class="form-control" autocomplete="off" value="@Invoice_Number" />
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="row">
+        <div class="col-sm-6">
+            <div class="form-group">
+                <label class="control-label col-sm-4 required">Paid_Amount </label>
+                <div class="col-sm-6">
+                    <input type="text" id="Paid_Amount" class="form-control" autocomplete="off" value="@Paid_Amount" />
+                </div>
+            </div>
+        </div>
+        <div class="col-sm-6">
+            <div class="form-group">
+                <label class="control-label col-sm-4 required">Payable_Amount </label>
+                <div class="col-sm-6">
+                    <input type="text" id="Payable_Amount" class="form-control" autocomplete="off" value="@Payable_Amount" />
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="row">
+        <div class="col-sm-6">
+            <div class="form-group">
+                <label class="control-label col-sm-4 required">Dues_Amount </label>
+                <div class="col-sm-6">
+                    <input type="text" id="Dues_Amount" class="form-control" autocomplete="off" value="@Dues_Amount" />
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+
+    <div class="row">
+        <div class="col-sm-6">
+            <div class="form-group">
+                <label class="control-label col-sm-4 required">Return_Amount </label>
+                <div class="col-sm-6">
+                    <input type="text" id="Return_Amount" class="form-control" autocomplete="off" value="@Return_Amount" />
+                </div>
+            </div>
+        </div>
+        <div class="col-sm-6">
+            <div class="form-group">
+                <label class="control-label col-sm-4 required">Less_Amount </label>
+                <div class="col-sm-6">
+                    <input type="text" id="Less_Amount" class="form-control" autocomplete="off" value="@Less_Amount" />
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col-sm-6">
+            <div class="form-group">
+                <label class="control-label col-sm-4 required">Adjustment_Amount </label>
+                <div class="col-sm-6">
+                    <input type="text" id="Adjustment_Amount" class="form-control" autocomplete="off" value="@Adjustment_Amount" />
+                </div>
+            </div>
+        </div>
+        <div class="col-sm-6">
+            <div class="form-group">
+                <label class="control-label col-sm-4 required">Balance </label>
+                <div class="col-sm-6">
+                    <input type="text" id="Balance" class="form-control" autocomplete="off" value="@Balance" />
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col-sm-6">
+            <div class="form-group">
+                <label class="control-label col-sm-4 required">Subtotal_Discount </label>
+                <div class="col-sm-6">
+                    <input type="text" id="Subtotal_Discount" class="form-control" autocomplete="off" value="@Subtotal_Discount" />
+                </div>
+            </div>
+        </div>
+        <div class="col-sm-6">
+            <div class="form-group">
+                <label class="control-label col-sm-4 required">Sub_Total  </label>
+                <div class="col-sm-6">
+                    <input type="text" id="Sub_Total" class="form-control" autocomplete="off" value="@Sub_Total" />
+                </div>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<div class="row" style="margin-top: 10px; display:none;">
+    <table class="table table-striped responsive-utilities jambo_table bulk_action" id="tblGrid">
+        <thead>
+            <tr class="headings">
+                <th class="column-title">Sl.</th>
+                <th class="column-title required" style="text-align:center;">Item Name</th>
+                <th class="column-title required" style="text-align:center;">Quantity</th>
+                <th class="column-title required" style="text-align:center;">Purchase Price</th>
+                <th class="column-title required" style="text-align:center;">Sale Price</th>
+                <th class="column-title" style="text-align:center;">Mfg.Date</th>
+                <th class="column-title required" style="text-align:center;">Exp.Date</th>
+                <th class="column-title"><a href='javascript:;' id='btnAddRow'><i class='fa fa-plus fa-2x'></i></a></th>
+            </tr>
+        </thead>
+        <tbody id="tbody"></tbody>
+    </table>
+</div>
+<div class="row">
+    <div class="pull-right">
+        <label class="control-label" style="padding-right: 50px; font-size: 18px; display:none; ">Total: <span id="PurchaseTotal" style="padding-left: 10px; display:none;">0.00</span></label>
+        @if (ViewBag.Id > 0)
+        {
+            <button type="button" id="btnSave" class="btn btn-success" onclick="Page.Save()">Update</button>
+        }
+        else
+        {
+            <button type="button" id="btnClear" class="btn btn-warning" onclick="Page.Clear()">Clear</button>@Html.Raw("&nbsp;&nbsp;")
+            <button type="button" id="btnSave" class="btn btn-success" onclick="Page.Save()">Stock In</button>
+        }
+    </div>
+</div>
+<br />
+<div class="row">
+    <div class="col-md-12">
+        <div></div>
+    </div>
+</div>
+<br />
+<br />
+<div class="row">
+    <div class="col-md-12">
+        <iframe id="ifrReport" width="520" height="300" frameBorder="0"></iframe>
+    </div>
+</div>
+@section Scripts {
+ 
+    @Scripts.Render("~/bundles/jqueryval")
+    @Scripts.Render("~/bundles/jqueryui")
+    @Scripts.Render("~/bundles/gbUtility")
+    <script src="~/Assets/js/app/CommonMethod.js?v=@gHRM.Core.Utilities.CommonHelper.DEV_VERSION()"></script>
+    @Scripts.Render("/Scripts/Inventory/GetStoreOutInvoiceReport_admin.js?v=" + @gHRM.Core.Utilities.CommonHelper.DEV_VERSION())+@DateTime.Now
+}

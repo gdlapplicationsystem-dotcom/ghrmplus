@@ -1,0 +1,50 @@
+﻿@model gHRM.Web.ViewModels.Inventory.ItemsViewModel
+
+@{
+    ViewBag.Title = "Manufacturer Duplicate Delete Page";
+    Layout = "~/Views/Shared/_AdminLteLayout.cshtml";
+    string ErrStat = null != ViewBag.IsSuccess && ViewBag.IsSuccess ? "Success" : "error";
+    string ManuRemoveCode = ViewData.ContainsKey("ManuRemoveCode") ? ViewData["ManuRemoveCode"].ToString() : "";
+    string ManuExpandCode = ViewData.ContainsKey("ManuExpandCode") ? ViewData["ManuExpandCode"].ToString() : "";
+}
+
+<h2 class="page-title">Manufacturer Duplicate Delete Page</h2>
+&nbsp;
+@using (Html.BeginForm("Create", "TempDeleteLater", FormMethod.Post, new { enctype = "multipart/form-data", @class = "form-horizontal", id = "GratuityProcessForm", onsubmit = "return Page.IsValid()" }))
+{
+    @Html.AntiForgeryToken()
+    <div class="row">
+        <div class="col-sm-9">
+            <div class="form-group">
+                <label class="control-label col-sm-4">Code of Manufacturer to Remove</label>
+                <div class="col-sm-6">
+                    <input type="text" id="ManuRemoveCode" name="ManuRemoveCode" class="form-control" value="@ManuRemoveCode" style="width: 100px;" />
+                </div>
+            </div>
+        </div>
+        <div class="col-sm-9" style="margin-top: 10px;">
+            <div class="form-group">
+                <label class="control-label col-sm-4">Code of Manufacturer to move Items to</label>
+                <div class="col-sm-6">
+                    <input type="text" id="ManuExpandCode" name="ManuExpandCode" class="form-control" value="@ManuExpandCode" style="width: 100px;" />
+                </div>
+            </div>
+        </div>
+    </div>
+    <div style="margin-top: 10px;">
+        <input class="btn btn-success" type="submit" value="Save" style="width: 80px;" />
+    </div>
+}
+
+@section Scripts {
+    @Scripts.Render("~/bundles/jqueryui")
+    <script type="text/javascript">
+        var ServerMessage = "@ViewBag.Message";
+
+        $(function () {
+            if (![null, ""].includes(ServerMessage)) {
+                $.alert.open("@ErrStat", ServerMessage);
+            }
+        });
+    </script>
+}

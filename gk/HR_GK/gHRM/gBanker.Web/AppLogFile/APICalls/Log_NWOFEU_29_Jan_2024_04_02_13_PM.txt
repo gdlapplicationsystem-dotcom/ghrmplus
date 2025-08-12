@@ -1,0 +1,2 @@
+http://103.26.136.124:9191/api/v1/health-center/api-id/269
+{"status":200,"object":{"id":480,"apiOfficeId":269,"name":"Sholla Bazar Health Center (HC)","centerCode":"224","address":"N/A","officeLevel":4,"firstLevel":"1000","secondLevel":"01010","thirdLevel":"03","fourthLevel":"224","fifthLevel":null,"officeTypeId":6,"createdAt":null,"lastUpdatedAt":[2023,9,21,15,25,51,803000000],"active":true}}

@@ -1,0 +1,6 @@
+E:\Mahbub\HR_GK\gHRM\gBanker.Core\bin\Release\gHRM.Core.dll
+E:\Mahbub\HR_GK\gHRM\gBanker.Core\bin\Release\gHRM.Core.pdb
+E:\Mahbub\HR_GK\gHRM\gBanker.Core\obj\Release\gHRM.Core.csproj.AssemblyReference.cache
+E:\Mahbub\HR_GK\gHRM\gBanker.Core\obj\Release\gHRM.Core.csproj.CoreCompileInputs.cache
+E:\Mahbub\HR_GK\gHRM\gBanker.Core\obj\Release\gHRM.Core.dll
+E:\Mahbub\HR_GK\gHRM\gBanker.Core\obj\Release\gHRM.Core.pdb

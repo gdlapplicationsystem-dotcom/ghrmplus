@@ -1,0 +1,202 @@
+﻿@*
+    This partial controls the top menu of the AdminLTE Template, being called automatically by _AdminLteLayout
+       TODO: All of the content in here is stand-in that must be replaced by the real behavior of your app
+*@
+
+@{
+    ViewBag.Layout = null;
+}
+<style type="text/css">
+    .navbar-nav > .user-menu > .dropdown-menu > .user-footer {
+        background-color: #607D8B;
+        padding: 10px;
+    }
+</style>
+<header class="main-header">
+
+    @*<a href="/home/index" class="logo"><img style="top:-10px;margin:0px;padding:0px;width:220px;height:50px;" src="~/Images/Icon.png" /></a>*@
+    <div class="logo" style="top: -10px; margin: 0px; padding: 0px; width: 230px; height: 50px; background-color: #0052d0;text-align:center">
+        @gHRM.Web.Helpers.SessionHelper.ActiveApp
+    </div>
+
+    <!-- Header Navbar: style can be found in header.less -->
+    <nav class="navbar navbar-static-top" role="navigation" style="top:0;">
+        <!-- Sidebar toggle button-->
+        <a href="#" class="sidebar-toggle" data-toggle="offcanvas" role="button">
+            <span class="sr-only">Toggle navigation</span>
+        </a>
+
+        <ul class="collapse navbar-collapse nav navbar-nav top-menu">
+                <li class="dropdown">
+                    <a href="#" data-toggle="dropdown"><i class="glyphicon glyphicon-download-alt"></i> <b>Build Capacity</b></a>
+                    <ul class="dropdown-menu" role="menu">
+                        <li><a target="_blank" href="/Home/Demovideo?filename=ghrmplus_employee_Profile"><i class="glyphicon glyphicon-facetime-video"></i>Employee Profile</a></li>
+                        <li><a target="_blank" href="/Home/Demovideo?filename=ghrmplus_leave_module"><i class="glyphicon glyphicon-facetime-video"></i>Leave Module</a></li>
+                        <li><a target="_blank" href="/Home/Demovideo?filename=ghrmplus_Basic_payroll"><i class="glyphicon glyphicon-facetime-video"></i>Basic Payroll</a></li>
+                        <li><a target="_blank" href="/Home/Demovideo?filename=ghrmplus_ deduct_salary_for_joining_month"><i class="glyphicon glyphicon-facetime-video"></i>How to deduct salary for joining month</a></li>
+                        <li><a target="_blank" href="/Home/Demovideo?filename=ghrmplus_componant_and_salary"><i class="glyphicon glyphicon-facetime-video"></i>How to generate componant and salary</a></li>
+                    </ul>
+                </li>
+            </ul>
+
+        <!-- Navbar Right Menu -->
+        <div class="navbar-custom-menu">
+            <ul class="nav navbar-nav">
+
+                <!-- User Account: style can be found in dropdown.less -->
+                <li class="dropdown user user-menu">
+                    <a href="#" class="dropdown-toggle" data-toggle="dropdown">
+                        <i class="fa fa-bell">  <label id="notificatinCount"></label></i>
+                    </a>
+                    <ul class="dropdown-menu" id="notificationTypeddl"></ul>
+                </li>
+                @if (SessionHelper.EnabledSSOLogin)
+                {
+                    var heathCenterBaseUrl = System.Configuration.ConfigurationManager.AppSettings["SSOCLIENT.HEALTHCENTER"].ToString();
+                    var accountsBaseUrl = System.Configuration.ConfigurationManager.AppSettings["SSOCLIENT.ACCOUNTS"].ToString();
+                    <li class="dropdown user user-menu">
+                        <a href="#" class="dropdown-toggle" data-toggle="dropdown">
+                            <i class="fa fa-th"></i> <span class="hidden-xs">@*Switch App*@</span>
+                        </a>
+                        <ul class="dropdown-menu" style="width: auto;">
+                            <li>
+                                <div class="color-swatches">
+                                    <div>
+                                        <a target="_blank" class="switchable-app" href="@heathCenterBaseUrl"><span class="fa fa-th-large"></span>&nbsp;&nbsp; Health Center</a>
+                                    </div>
+                                    <div>
+                                        <a target="_blank" class="switchable-app" href="/App/HRM"><span class="fa fa-th-large"></span>&nbsp;&nbsp; HRM</a>
+                                    </div>
+                                    <div>
+                                        <a target="_blank" class="switchable-app" href="/App/Pharmacy"><span class="fa fa-th-large"></span>&nbsp;&nbsp; Pharmacy</a>
+                                    </div>
+                                    <div>
+                                        <a target="_blank" class="switchable-app" href="/App/FixedAsset"><span class="fa fa-th-large"></span>&nbsp;&nbsp; Fixed Asset</a>
+                                    </div>
+                                    <div>
+                                        <a target="_blank" class="switchable-app" href="@accountsBaseUrl"><span class="fa fa-th-large"></span>&nbsp;&nbsp; Accounting</a>
+                                    </div>
+                                </div>
+                            </li>
+                        </ul>
+                    </li>
+                }
+                <li class="dropdown user user-menu" style=" padding: 0.5rem 1.25rem">
+                    <a href="#" class="dropdown-toggle" data-toggle="dropdown">
+                        @*<img src="/Content/AdminLTE/img/man-dummy.png" class="user-image" alt="User Image" />*@
+                        <img src="/Content/AdminLTE/img/222.png" class="user-image" alt="User Image" />
+                        @*<span class="hidden-xs">Welcome @gHRM.Web.Helpers.SessionHelper.UserFullName</span>*@
+                        <span class="hidden-xs"> </span>
+                    </a>
+                    <ul class="dropdown-menu">
+                        <!-- User image -->
+                        <li>
+                        <li><a style="padding:10px;"> @gHRM.Web.Helpers.SessionHelper.EmployeeFullName</a></li>
+                        <li><a href="/Account/Manage" style="padding: 10px;">Change Password</a></li>
+                        <li> <a href="javascript:void(0);" onclick="app.logoutForSSOLogin()" class="btn btn-default btn-flat" style="background: none; text-align: left; padding: 10px;">Log out</a></li>
+                </li>
+
+
+
+
+        </div>
+    </nav>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-SJ3F989PEF"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+
+        gtag('config', 'G-SJ3F989PEF');
+    </script>
+
+
+</header>
+
+<script>
+    function logout() {
+        window.keycloak.logout();
+    }
+    $("[data-toggle='tooltip']").tooltip();
+
+    function GetNotifications() {
+        var item = '';
+        $.ajax({
+            type: 'GET',
+            contentType: "application/json; charset=utf-8",
+            url: '@Url.Action("GetNotifications", "Home")',
+            dataType: 'json',
+            async: true,
+            success: function (Result) {
+                $("#notificatinCount").html(Result.result);
+                //alert(Result.result);
+                $.each(Result.data, function (i, v) {
+
+                    var url = v.ControllerName + '/' + v.ActionName;
+                    item = item + '<li><a href="/'+url+'">' + v.LinkText + '</a></li>';
+                });
+                $("#notificationTypeddl").html(item);
+            },
+            error: function (request, status, error) {
+                alert("Error occured.");
+            }
+        });
+    }
+    function GetNotificationsCar() {
+        var item = '';
+        $.ajax({
+            type: 'GET',
+            contentType: "application/json; charset=utf-8",
+            url: '@Url.Action("GetNotificationsCar", "Home")',
+            dataType: 'json',
+            async: true,
+            success: function (Result) {
+                $("#notificatinCountCar").html(Result.result);
+                //alert(Result.result);
+                $.each(Result.data, function (i, v) {
+
+                    var url = v.ControllerName + '/' + v.ActionName;
+                    item = item + '<li><a href="/' + url + '">' + v.LinkText + '</a></li>';
+                });
+                $("#notificationTypeCarddl").html(item);
+            },
+            error: function (request, status, error) {
+                alert("Error occured.");
+            }
+        });
+    }
+    $(document).ready(function () {
+        GetNotifications();
+        //GetNotificationsCar();
+        window.setInterval(GetNotifications, 300000);
+        //window.setInterval(GetNotificationsCar, 300000);
+
+        $("#leave_module").click(function () {
+            alert("The paragraph was clicked.");
+        });
+
+        $(".switchable-app").click(function (e) {
+            e.preventDefault();
+            var url = $(this).attr("href");
+            var callback = function () {
+                window.location.href = url;
+            };
+            $.ajax({
+                url: '/Account/ClearLoginSession',
+                type: 'GET',
+                data: {},
+                dataType: 'json',
+                async: true,
+                contentType: 'application/json',
+                success: function (response) {
+                    callback();
+                },
+                error: function (data, textStatus, jqXHR) {
+                    callback();
+                }
+            });
+        });
+    });
+</script>

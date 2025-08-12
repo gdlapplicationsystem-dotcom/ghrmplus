@@ -1,0 +1,9 @@
+E:\Mahbub\HR_GK\gHRM\BasicDataAccess\bin\Release\BasicDataAccess.dll
+E:\Mahbub\HR_GK\gHRM\BasicDataAccess\bin\Release\BasicDataAccess.pdb
+E:\Mahbub\HR_GK\gHRM\BasicDataAccess\bin\Release\Utility.dll
+E:\Mahbub\HR_GK\gHRM\BasicDataAccess\bin\Release\Utility.pdb
+E:\Mahbub\HR_GK\gHRM\BasicDataAccess\obj\Release\BasicDataAccess.csproj.AssemblyReference.cache
+E:\Mahbub\HR_GK\gHRM\BasicDataAccess\obj\Release\BasicDataAccess.csproj.CoreCompileInputs.cache
+E:\Mahbub\HR_GK\gHRM\BasicDataAccess\obj\Release\BasicDataAccess.csproj.CopyComplete
+E:\Mahbub\HR_GK\gHRM\BasicDataAccess\obj\Release\BasicDataAccess.dll
+E:\Mahbub\HR_GK\gHRM\BasicDataAccess\obj\Release\BasicDataAccess.pdb
